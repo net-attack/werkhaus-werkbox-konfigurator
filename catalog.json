@@ -1,0 +1,3000 @@
+{
+  "source": "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf",
+  "shop": "https://www.werkhaus.de/shop/werkbox-regalsystem/",
+  "anchoring": "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=50",
+  "supplement": "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=43",
+  "products": [
+    {
+      "id": "wh5008",
+      "name": "WERKBOX",
+      "category": "box",
+      "w": 300,
+      "h": 385,
+      "d": 360,
+      "side": 1,
+      "top": 1,
+      "url": "https://www.werkhaus.de/shop/wohnen/regalsystem-werkbox.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5008-29",
+          "color": "Fichte Grau",
+          "price": 4490
+        },
+        {
+          "sku": "WH 5008-49",
+          "color": "Fichte Weiß",
+          "price": 4490,
+          "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/boxen/regalsystem-werkbox-weiss.html"
+        },
+        {
+          "sku": "WH 5008-03",
+          "color": "Fichte Natur",
+          "price": 4490,
+          "url": "https://www.werkhaus.de/shop/holzkiste-werkbox-natur.html"
+        },
+        {
+          "sku": "WH 5008-44",
+          "color": "pastellblau",
+          "price": 4790
+        },
+        {
+          "sku": "WH 5008-62",
+          "color": "pastellgelb",
+          "price": 4790
+        },
+        {
+          "sku": "WH 5008-65",
+          "color": "pastellgrün",
+          "price": 4790
+        },
+        {
+          "sku": "WH 5008-77",
+          "color": "pastellrot",
+          "price": 4790
+        },
+        {
+          "sku": "WH 5008-57",
+          "color": "himbeerrot",
+          "price": 4790
+        },
+        {
+          "sku": "WH 5008-15",
+          "color": "grasgrün",
+          "price": 4790
+        },
+        {
+          "sku": "WH 5008-16",
+          "color": "orange",
+          "price": 4790
+        },
+        {
+          "sku": "WH 5008-75",
+          "color": "gelb",
+          "price": 4790
+        }
+      ]
+    },
+    {
+      "id": "wh5133",
+      "name": "WERKBOX 1.2",
+      "category": "box",
+      "w": 300,
+      "h": 770,
+      "d": 360,
+      "side": null,
+      "top": null,
+      "url": "https://www.werkhaus.de/shop/moebel/regale/Regalsystem-WERKBOX-1-2-grau.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5133",
+          "color": "Fichte Grau",
+          "price": 9490
+        },
+        {
+          "sku": "WH 5134",
+          "color": "Fichte Weiß",
+          "price": 9490
+        }
+      ]
+    },
+    {
+      "id": "wh5135",
+      "name": "WERKBOX 1.3",
+      "category": "box",
+      "w": 300,
+      "h": 1155,
+      "d": 360,
+      "side": 3,
+      "top": 1,
+      "url": "https://www.werkhaus.de/shop/holzkiste-regalsystem-box-lang.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5135",
+          "color": "Fichte Grau",
+          "price": 14490
+        },
+        {
+          "sku": "WH 5136",
+          "color": "Fichte Weiß",
+          "price": 14490
+        }
+      ]
+    },
+    {
+      "id": "wh5127",
+      "name": "WERKBOX 2.1",
+      "category": "box",
+      "w": 600,
+      "h": 385,
+      "d": 360,
+      "side": 1,
+      "top": 1,
+      "url": "https://www.werkhaus.de/shop/neuheiten-561/regalsystem-werkbox-2-1-grau.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5127",
+          "color": "Fichte Grau",
+          "price": 9490
+        },
+        {
+          "sku": "WH 5128",
+          "color": "Fichte Weiß",
+          "price": 9490
+        },
+        {
+          "sku": "WH 5157",
+          "color": "Fichte Natur",
+          "price": 9490
+        }
+      ]
+    },
+    {
+      "id": "wh5174",
+      "name": "WERKBOX 3.1",
+      "category": "box",
+      "w": 900,
+      "h": 385,
+      "d": 360,
+      "side": 1,
+      "top": 3,
+      "url": "https://www.werkhaus.de/shop/grosses-buecherregal-grau.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5174",
+          "color": "Fichte Grau",
+          "price": 15990
+        },
+        {
+          "sku": "WH 5173",
+          "color": "Fichte Weiß",
+          "price": 15990
+        }
+      ]
+    },
+    {
+      "id": "wh5129",
+      "name": "WERKBOX 2.2",
+      "category": "box",
+      "w": 600,
+      "h": 770,
+      "d": 360,
+      "side": 2,
+      "top": 2,
+      "url": "https://www.werkhaus.de/shop/neuheiten-561/regalsystem-werkbox-2-2-grau.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5129",
+          "color": "Fichte Grau",
+          "price": 16990
+        },
+        {
+          "sku": "WH 5130",
+          "color": "Fichte Weiß",
+          "price": 16990
+        }
+      ]
+    },
+    {
+      "id": "wh5131",
+      "name": "WERKBOX 2.3",
+      "category": "box",
+      "w": 600,
+      "h": 1155,
+      "d": 360,
+      "side": 3,
+      "top": 2,
+      "url": "https://www.werkhaus.de/shop/neuheiten-561/regalsystem-werkbox-2-3-grau.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5131",
+          "color": "Fichte Grau",
+          "price": 22990
+        },
+        {
+          "sku": "WH 5132",
+          "color": "Fichte Weiß",
+          "price": 22990
+        }
+      ]
+    },
+    {
+      "id": "half",
+      "name": "WERKBOX EINHALB",
+      "category": "box",
+      "w": 150,
+      "h": 385,
+      "d": 360,
+      "side": 1,
+      "top": 1,
+      "url": "https://www.werkhaus.de/shop/neuheiten-561/regalsystem-werkbox-einhalb-grau.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5152",
+          "color": "Fichte Grau",
+          "price": 4490
+        },
+        {
+          "sku": "WH 5126",
+          "color": "Fichte Weiß",
+          "price": 4490
+        }
+      ]
+    },
+    {
+      "id": "wh5137",
+      "name": "WERKBOX HALBHOCH",
+      "category": "box",
+      "w": 300,
+      "h": 192,
+      "d": 360,
+      "side": null,
+      "top": 1,
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/halbhoch-fw.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5137",
+          "color": "Fichte Grau",
+          "price": 4490
+        },
+        {
+          "sku": "WH 5138",
+          "color": "Fichte Weiß",
+          "price": 4490
+        }
+      ]
+    },
+    {
+      "id": "wh5009",
+      "name": "WERKBOX BÜCHER",
+      "category": "box",
+      "w": 300,
+      "h": 385,
+      "d": 225,
+      "side": 1,
+      "top": 1,
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/boxen/buecherregal-werkbox-5088.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5009",
+          "color": "Fichte Grau",
+          "price": 3990
+        },
+        {
+          "sku": "WH 5084",
+          "color": "Fichte Weiß",
+          "price": 3990
+        },
+        {
+          "sku": "WH 5166",
+          "color": "Fichte Natur",
+          "price": 3990,
+          "url": "https://www.werkhaus.de/shop/holzkiste-buecherregale.html"
+        }
+      ]
+    },
+    {
+      "id": "wh5172",
+      "name": "WERKBOX BÜCHER 2.1",
+      "category": "box",
+      "w": 600,
+      "h": 385,
+      "d": 225,
+      "side": 1,
+      "top": 2,
+      "url": "https://www.werkhaus.de/shop/buecherregal-2-1-weiss.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5172",
+          "color": "Fichte Grau",
+          "price": 8990
+        },
+        {
+          "sku": "WH 5171",
+          "color": "Fichte Weiß",
+          "price": 8990
+        }
+      ]
+    },
+    {
+      "id": "wh5123",
+      "name": "WERKBOX TRAPEZ",
+      "category": "box",
+      "w": 300,
+      "h": 385,
+      "d": 360,
+      "side": 1,
+      "top": 1,
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/regalsystem-werkbox-trapez-weiss.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5123",
+          "color": "Fichte Grau",
+          "price": 5490
+        },
+        {
+          "sku": "WH 5124",
+          "color": "Fichte Weiß",
+          "price": 5490
+        }
+      ],
+      "sideType": "short"
+    },
+    {
+      "id": "wh5139",
+      "name": "WERKBOX KONVEX",
+      "category": "box",
+      "w": 300,
+      "h": 385,
+      "d": 360,
+      "side": 1,
+      "top": 1,
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/konvex-fw.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5139",
+          "color": "Fichte Grau",
+          "price": 5490
+        },
+        {
+          "sku": "WH 5140",
+          "color": "Fichte Weiß",
+          "price": 5490
+        }
+      ]
+    },
+    {
+      "id": "wh5121",
+      "name": "WERKBOX ECKE",
+      "category": "box",
+      "w": 360,
+      "h": 385,
+      "d": 360,
+      "side": 1,
+      "top": 1,
+      "url": "https://www.werkhaus.de/shop/neuheiten-561/regalsystem-werkbox-ecke-weiss.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5121",
+          "color": "Fichte Grau",
+          "price": 4490
+        },
+        {
+          "sku": "WH 5122",
+          "color": "Fichte Weiß",
+          "price": 4490
+        }
+      ]
+    },
+    {
+      "id": "wh5158",
+      "name": "WERKBOX ECKREGAL",
+      "category": "box",
+      "w": 635,
+      "h": 385,
+      "d": 385,
+      "side": 1,
+      "top": 2,
+      "url": "https://www.werkhaus.de/shop/holzkiste-eckregal-weiss-werkbox.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5158",
+          "color": "Fichte Grau",
+          "price": 11990
+        },
+        {
+          "sku": "WH 5159",
+          "color": "Fichte Weiß",
+          "price": 11990
+        }
+      ]
+    },
+    {
+      "id": "wh5115",
+      "name": "WERKBOX PULT-AUFSATZ",
+      "category": "box",
+      "w": 500,
+      "h": 390,
+      "d": 360,
+      "side": null,
+      "top": null,
+      "url": "https://www.werkhaus.de/shop/ordnen/stehpult/werkbox-pult-fichte-weiss.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5115",
+          "color": "Fichte Grau",
+          "price": 9990
+        },
+        {
+          "sku": "WH 5116",
+          "color": "Fichte Weiß",
+          "price": 9990
+        }
+      ]
+    },
+    {
+      "id": "wh5119",
+      "name": "WERKBOX HOCKER",
+      "category": "box",
+      "w": 300,
+      "h": 460,
+      "d": 360,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5119",
+          "color": "Fichte Grau",
+          "price": 6490
+        },
+        {
+          "sku": "WH 5120",
+          "color": "Fichte Weiß",
+          "price": 6490
+        }
+      ]
+    },
+    {
+      "id": "wh5010",
+      "name": "Verbinderset (1 kurz + 1 lang)",
+      "category": "hardware",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/boxen/werkbox-verbinder-set.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5010",
+          "color": null,
+          "price": 390
+        }
+      ]
+    },
+    {
+      "id": "wh6357",
+      "name": "5er-Verbinderset (5 kurz + 5 lang)",
+      "category": "hardware",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6357",
+          "color": null,
+          "price": 1790
+        }
+      ]
+    },
+    {
+      "id": "wh6302",
+      "name": "10er-Set Verbinder kurz",
+      "category": "hardware",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6302",
+          "color": null,
+          "price": 1790
+        }
+      ]
+    },
+    {
+      "id": "wh6301",
+      "name": "10er-Set Verbinder lang",
+      "category": "hardware",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6301",
+          "color": null,
+          "price": 1790
+        }
+      ]
+    },
+    {
+      "id": "wh5112",
+      "name": "2er-Set Abstandhalter",
+      "category": "hardware",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": "https://www.werkhaus.de/shop/wohnen/regale/2er-set-abstandshalter.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5112",
+          "color": null,
+          "price": 290
+        }
+      ]
+    },
+    {
+      "id": "wh5101",
+      "name": "10er-Set Abstandhalter",
+      "category": "hardware",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5101",
+          "color": null,
+          "price": 1290
+        }
+      ]
+    },
+    {
+      "id": "wh5109",
+      "name": "2er Sockel",
+      "category": "extra",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5109",
+          "color": "Fichte Grau",
+          "price": 3290
+        },
+        {
+          "sku": "WH 5108",
+          "color": "Fichte Weiß",
+          "price": 3290
+        }
+      ]
+    },
+    {
+      "id": "wh5111",
+      "name": "3er Sockel",
+      "category": "extra",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5111",
+          "color": "Fichte Grau",
+          "price": 3990
+        },
+        {
+          "sku": "WH 5110",
+          "color": "Fichte Weiß",
+          "price": 3990
+        }
+      ]
+    },
+    {
+      "id": "wh6360",
+      "name": "1er-Regalsockel | 2er-Set",
+      "category": "base",
+      "w": 285,
+      "h": 25,
+      "d": 360,
+      "side": null,
+      "top": null,
+      "url": "https://www.werkhaus.de/shop/regalsockel-werkbox.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6360",
+          "color": "Fichte Grau",
+          "price": 3690
+        },
+        {
+          "sku": "WH 6361",
+          "color": "Fichte Weiß",
+          "price": 3690
+        }
+      ]
+    },
+    {
+      "id": "wh6313",
+      "name": "2er Rollboden",
+      "category": "extra",
+      "w": 588,
+      "h": null,
+      "d": 361,
+      "side": null,
+      "top": null,
+      "url": "https://www.werkhaus.de/shop/rollboden-rollregale.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6313",
+          "color": "natur",
+          "price": 2963
+        }
+      ]
+    },
+    {
+      "id": "wh6314",
+      "name": "3er Rollboden",
+      "category": "extra",
+      "w": 885,
+      "h": null,
+      "d": 361,
+      "side": null,
+      "top": null,
+      "url": "https://www.werkhaus.de/shop/rollboden-rollregale.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6314",
+          "color": "natur",
+          "price": 3790
+        }
+      ]
+    },
+    {
+      "id": "wb8530",
+      "name": "Rollhocker-Set",
+      "category": "extra",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WB 8530-29",
+          "color": "Fichte Grau",
+          "price": 4510
+        },
+        {
+          "sku": "WB 8530-49",
+          "color": "Fichte Weiß",
+          "price": 4510
+        }
+      ]
+    },
+    {
+      "id": "wh6297",
+      "name": "4er-Set Tente-Rollen Ø 50 mm (Höhe 7 cm)–",
+      "category": "extra",
+      "w": null,
+      "h": 70,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6297",
+          "color": null,
+          "price": 1890
+        }
+      ]
+    },
+    {
+      "id": "wh6298",
+      "name": "4er-Set Tente-Rollen Ø 75 mm (Höhe 10 cm)–",
+      "category": "extra",
+      "w": null,
+      "h": 100,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6298",
+          "color": null,
+          "price": 2990
+        }
+      ]
+    },
+    {
+      "id": "wh6299",
+      "name": "4er-Set Tente-Rollen Ø 125 mm (Höhe 15,5 cm)–",
+      "category": "extra",
+      "w": null,
+      "h": 155,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6299",
+          "color": null,
+          "price": 5990
+        }
+      ]
+    },
+    {
+      "id": "wh5098",
+      "name": "Couchtisch-Set WERKBOX",
+      "category": "extra",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5098",
+          "color": "Fichte Grau",
+          "price": 9990
+        },
+        {
+          "sku": "WH 5097",
+          "color": "Fichte Weiß",
+          "price": 9990
+        }
+      ]
+    },
+    {
+      "id": "wh5096",
+      "name": "Schreibtisch-Set (inkl. 4 WERKBOXEN)",
+      "category": "extra",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5096",
+          "color": "Fichte Grau",
+          "price": 31990
+        },
+        {
+          "sku": "WH 5095",
+          "color": "Fichte Weiß",
+          "price": 31990
+        }
+      ]
+    },
+    {
+      "id": "wh5160",
+      "name": "Eckschreibtisch-Platte",
+      "category": "extra",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5160",
+          "color": "Fichte Grau",
+          "price": 15990
+        },
+        {
+          "sku": "WH 5161",
+          "color": "Fichte Weiß",
+          "price": 15990
+        }
+      ]
+    },
+    {
+      "id": "wh5147",
+      "name": "[PRAK]TISCH – kleiner Anbau-Schreibtisch",
+      "category": "extra",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5147",
+          "color": "Fichte Grau",
+          "price": 8990
+        },
+        {
+          "sku": "WH 5148",
+          "color": "Fichte Weiß",
+          "price": 8990
+        }
+      ]
+    },
+    {
+      "id": "wh6328",
+      "name": "Steckablage WERKBOX",
+      "category": "extra",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6328",
+          "color": "Fichte Grau",
+          "price": 1590
+        },
+        {
+          "sku": "WH 6329",
+          "color": "Fichte Weiß",
+          "price": 1590
+        }
+      ]
+    },
+    {
+      "id": "wh5117",
+      "name": "Offene Rückwand WERKBOX",
+      "category": "extra",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5117",
+          "color": "Fichte Grau",
+          "price": 1590
+        },
+        {
+          "sku": "WH 5118",
+          "color": "Fichte Weiß",
+          "price": 1590
+        }
+      ]
+    },
+    {
+      "id": "wh6330",
+      "name": "Hakenleiste",
+      "category": "extra",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6330",
+          "color": "Grau",
+          "price": 1190
+        },
+        {
+          "sku": "WH 6333",
+          "color": "Weiß",
+          "price": 1190
+        }
+      ]
+    },
+    {
+      "id": "wh6296",
+      "name": "5er-Set Klemmen",
+      "category": "extra",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6296",
+          "color": "schwarz",
+          "price": 590
+        }
+      ]
+    },
+    {
+      "id": "wh6326",
+      "name": "Kleiderstange kurz 2,25 cm",
+      "category": "extra",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6326",
+          "color": null,
+          "price": 690
+        }
+      ]
+    },
+    {
+      "id": "wh6327",
+      "name": "Kleiderstange lang 55,5 cm",
+      "category": "extra",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6327",
+          "color": null,
+          "price": 990
+        }
+      ]
+    },
+    {
+      "id": "wh5164",
+      "name": "4er-Set Möbelfüße 20 cm",
+      "category": "extra",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5164",
+          "color": "schwarz",
+          "price": 2790
+        }
+      ]
+    },
+    {
+      "id": "wh5165",
+      "name": "4er-Set Möbelfüße 40 cm",
+      "category": "extra",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5165",
+          "color": "schwarz",
+          "price": 2790
+        }
+      ]
+    },
+    {
+      "id": "wh5149",
+      "name": "1er Solitär-Sockel",
+      "category": "extra",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5149",
+          "color": "Fichte Grau",
+          "price": 2490
+        },
+        {
+          "sku": "WH 5150",
+          "color": "Fichte Weiß",
+          "price": 2490
+        }
+      ]
+    },
+    {
+      "id": "wh6340",
+      "name": "2er-Set Schaniere",
+      "category": "extra",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6340",
+          "color": "schwarz",
+          "price": 990
+        }
+      ]
+    },
+    {
+      "id": "wh6337",
+      "name": "WERKBOX Wandhalterung",
+      "category": "extra",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6337",
+          "color": "Fichte Weiß",
+          "price": 2490
+        }
+      ]
+    },
+    {
+      "id": "wh6341",
+      "name": "3er-Set Bügel",
+      "category": "extra",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6341",
+          "color": "natur",
+          "price": 590
+        }
+      ]
+    },
+    {
+      "id": "wh6464",
+      "name": "Katzenbett",
+      "category": "extra",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6464-29",
+          "color": "Fichte Grau",
+          "price": 6290
+        },
+        {
+          "sku": "WH 6464-49",
+          "color": "Fichte Weiß",
+          "price": 6290
+        }
+      ]
+    },
+    {
+      "id": "wh6303",
+      "name": "1er Regalboden",
+      "category": "board",
+      "w": 300,
+      "h": 15,
+      "d": 361,
+      "side": null,
+      "top": null,
+      "url": "https://www.werkhaus.de/shop/wohnen/regalsystem-regalboden.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6303",
+          "color": "Fichte Grau",
+          "price": 1990
+        },
+        {
+          "sku": "WH 6304",
+          "color": "Fichte Weiß",
+          "price": 1990
+        },
+        {
+          "sku": "WH 6342",
+          "color": "Fichte Natur",
+          "price": 1990
+        }
+      ]
+    },
+    {
+      "id": "wh5086",
+      "name": "2er Regalboden",
+      "category": "board",
+      "w": 600,
+      "h": 15,
+      "d": 361,
+      "side": null,
+      "top": null,
+      "url": "https://www.werkhaus.de/shop/wohnen/regalsystem-regalboden.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5086",
+          "color": "Fichte Grau",
+          "price": 3290
+        },
+        {
+          "sku": "WH 5085",
+          "color": "Fichte Weiß",
+          "price": 3290
+        },
+        {
+          "sku": "WH 6343",
+          "color": "Fichte Natur",
+          "price": 3290
+        }
+      ]
+    },
+    {
+      "id": "wh6344",
+      "name": "2,5er Regalboden",
+      "category": "board",
+      "w": 750,
+      "h": 15,
+      "d": 361,
+      "side": null,
+      "top": null,
+      "url": "https://www.werkhaus.de/shop/wohnen/regalsystem-regalboden.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6344",
+          "color": "Fichte Natur",
+          "price": 2789
+        }
+      ]
+    },
+    {
+      "id": "wh5090",
+      "name": "3er Regalboden",
+      "category": "board",
+      "w": 900,
+      "h": 15,
+      "d": 361,
+      "side": null,
+      "top": null,
+      "url": "https://www.werkhaus.de/shop/wohnen/regalsystem-regalboden.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5090",
+          "color": "Fichte Grau",
+          "price": 4790
+        },
+        {
+          "sku": "WH 5089",
+          "color": "Fichte Weiß",
+          "price": 4790
+        },
+        {
+          "sku": "WH 6345",
+          "color": "Fichte Natur",
+          "price": 4790
+        }
+      ]
+    },
+    {
+      "id": "wh5094",
+      "name": "4er Regalboden",
+      "category": "board",
+      "w": 1200,
+      "h": 15,
+      "d": 361,
+      "side": null,
+      "top": null,
+      "url": "https://www.werkhaus.de/shop/wohnen/regalsystem-regalboden.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5094",
+          "color": "Fichte Grau",
+          "price": 5990
+        },
+        {
+          "sku": "WH 5093",
+          "color": "Fichte Weiß",
+          "price": 5990
+        },
+        {
+          "sku": "WH 6347",
+          "color": "Fichte Natur",
+          "price": 5990
+        }
+      ]
+    },
+    {
+      "id": "wh6305",
+      "name": "5er Regalboden",
+      "category": "board",
+      "w": 1500,
+      "h": 15,
+      "d": 361,
+      "side": null,
+      "top": null,
+      "url": "https://www.werkhaus.de/shop/wohnen/regalsystem-regalboden.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6305",
+          "color": "Fichte Grau",
+          "price": 7790
+        },
+        {
+          "sku": "WH 6306",
+          "color": "Fichte Weiß",
+          "price": 7790
+        },
+        {
+          "sku": "WH 6348",
+          "color": "Fichte Natur",
+          "price": 7790
+        }
+      ]
+    },
+    {
+      "id": "wh6307",
+      "name": "6er Regalboden",
+      "category": "board",
+      "w": 1800,
+      "h": 15,
+      "d": 361,
+      "side": null,
+      "top": null,
+      "url": "https://www.werkhaus.de/shop/wohnen/regalsystem-regalboden.html",
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6307",
+          "color": "Fichte Grau",
+          "price": 9490
+        },
+        {
+          "sku": "WH 6308",
+          "color": "Fichte Weiß",
+          "price": 9490
+        },
+        {
+          "sku": "WH 6349",
+          "color": "Fichte Natur",
+          "price": 9490
+        }
+      ]
+    },
+    {
+      "id": "wh5151",
+      "name": "1er Regalboden BÜCHER",
+      "category": "board",
+      "w": null,
+      "h": 15,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5151",
+          "color": "Fichte Grau",
+          "price": 1790
+        },
+        {
+          "sku": "WH 5152",
+          "color": "Fichte Weiß",
+          "price": 1790
+        },
+        {
+          "sku": "WH 5167",
+          "color": "Fichte Natur",
+          "price": 1790
+        }
+      ]
+    },
+    {
+      "id": "wh5170",
+      "name": "4er Regalboden BÜCHER",
+      "category": "board",
+      "w": null,
+      "h": 15,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5170",
+          "color": "Fichte Grau",
+          "price": 3990
+        },
+        {
+          "sku": "WH 5169",
+          "color": "Fichte Weiß",
+          "price": 3990
+        },
+        {
+          "sku": "WH 5168",
+          "color": "Fichte Natur",
+          "price": 3990
+        }
+      ]
+    },
+    {
+      "id": "wh6309",
+      "name": "ECKE-Deckplatte",
+      "category": "cover",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6309",
+          "color": "Fichte Grau",
+          "price": 1590
+        },
+        {
+          "sku": "WH 6310",
+          "color": "Fichte Weiß",
+          "price": 1590
+        }
+      ]
+    },
+    {
+      "id": "wh5145",
+      "name": "KONVEX-Deckplatte",
+      "category": "cover",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 5145",
+          "color": "Fichte Grau",
+          "price": 1890
+        },
+        {
+          "sku": "WH 5146",
+          "color": "Fichte Weiß",
+          "price": 1890
+        }
+      ]
+    },
+    {
+      "id": "wh6358",
+      "name": "Eckregal Deckplatte",
+      "category": "cover",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WH 6358",
+          "color": "Fichte Grau",
+          "price": 2490
+        },
+        {
+          "sku": "WH 6359",
+          "color": "Fichte Weiß",
+          "price": 2490
+        }
+      ]
+    },
+    {
+      "id": "wb8563",
+      "name": "3er-Einsatz quer",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8563",
+          "color": null,
+          "price": 1290
+        }
+      ]
+    },
+    {
+      "id": "wb8564",
+      "name": "4er-Einsatz quer",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8564",
+          "color": null,
+          "price": 1490
+        }
+      ]
+    },
+    {
+      "id": "wb8560",
+      "name": "3er-Einsatz längs",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8560",
+          "color": null,
+          "price": 1290
+        }
+      ]
+    },
+    {
+      "id": "wb8567",
+      "name": "Kreuz-Einsatz",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8567",
+          "color": null,
+          "price": 990
+        }
+      ]
+    },
+    {
+      "id": "wb8565",
+      "name": "Einsatz 2x2",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8565",
+          "color": null,
+          "price": 1495
+        }
+      ]
+    },
+    {
+      "id": "wb8566",
+      "name": "Einsatz 2x3",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8566",
+          "color": null,
+          "price": 1790
+        }
+      ]
+    },
+    {
+      "id": "wb8526",
+      "name": "Schublade 2x3 MDF",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8526-22",
+          "color": "goldgelb",
+          "price": 4990
+        },
+        {
+          "sku": "WB 8526-27",
+          "color": "dunkelrot",
+          "price": 4990
+        },
+        {
+          "sku": "WB 8526-29",
+          "color": "dunkelgrau",
+          "price": 4990
+        },
+        {
+          "sku": "WB 8526-49",
+          "color": "weiß",
+          "price": 4990
+        },
+        {
+          "sku": "WB 8526-99",
+          "color": "Tafellack",
+          "price": 4990
+        }
+      ]
+    },
+    {
+      "id": "wb8556",
+      "name": "Schublade 2x3 PET",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8556",
+          "color": null,
+          "price": 5990
+        }
+      ]
+    },
+    {
+      "id": "wb8522",
+      "name": "Schubladen 1x2 MDF",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/module/WerkBox-Modul-Schublade-1x2-3587.html",
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8522",
+          "color": null,
+          "price": 2990
+        }
+      ]
+    },
+    {
+      "id": "wb8552",
+      "name": "Schubladen 1x2 PET",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8552",
+          "color": null,
+          "price": 3990
+        }
+      ]
+    },
+    {
+      "id": "wb8523",
+      "name": "Schubladen 1x3 MDF",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Schublade-1x3-3586.html",
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8523-22",
+          "color": "goldgelb",
+          "price": 3490
+        },
+        {
+          "sku": "WB 8523-27",
+          "color": "dunkelrot",
+          "price": 3490
+        },
+        {
+          "sku": "WB 8523-29",
+          "color": "dunkelgrau",
+          "price": 3490
+        },
+        {
+          "sku": "WB 8523-49",
+          "color": "weiß",
+          "price": 3490
+        },
+        {
+          "sku": "WB 8523-99",
+          "color": "Tafellack",
+          "price": 3490
+        }
+      ]
+    },
+    {
+      "id": "wb8553",
+      "name": "Schubladen 1x3 PET",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8553",
+          "color": null,
+          "price": 4490
+        }
+      ]
+    },
+    {
+      "id": "wb8524",
+      "name": "Schubladen 1x4 MDF",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Schublade-1x4-3585.html",
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8524-22",
+          "color": "goldgelb",
+          "price": 3990
+        },
+        {
+          "sku": "WB 8524-27",
+          "color": "dunkelrot",
+          "price": 3990
+        },
+        {
+          "sku": "WB 8524-29",
+          "color": "dunkelgrau",
+          "price": 3990
+        },
+        {
+          "sku": "WB 8524-49",
+          "color": "weiß",
+          "price": 3990
+        },
+        {
+          "sku": "WB 8524-99",
+          "color": "Tafellack",
+          "price": 3990
+        }
+      ]
+    },
+    {
+      "id": "wb8554",
+      "name": "Schubladen 1x4 PET",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8554",
+          "color": null,
+          "price": 4990
+        }
+      ]
+    },
+    {
+      "id": "wb8572",
+      "name": "Tür MDF",
+      "category": "insert",
+      "w": 255,
+      "h": 335,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Tuer-MDF.html",
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8572-22",
+          "color": "goldgelb",
+          "price": 1090
+        },
+        {
+          "sku": "WB 8572-27",
+          "color": "dunkelrot",
+          "price": 1090
+        },
+        {
+          "sku": "WB 8572-29",
+          "color": "dunkelgrau",
+          "price": 1090
+        },
+        {
+          "sku": "WB 8572-49",
+          "color": "weiß",
+          "price": 1090
+        },
+        {
+          "sku": "WB 8572-99",
+          "color": "Tafellack",
+          "price": 1090
+        }
+      ]
+    },
+    {
+      "id": "wb8574",
+      "name": "Tür PET",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8574",
+          "color": null,
+          "price": 1490
+        }
+      ]
+    },
+    {
+      "id": "wb8573",
+      "name": "Tür Birke",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8573",
+          "color": null,
+          "price": 1490
+        }
+      ]
+    },
+    {
+      "id": "wb8570",
+      "name": "Klappe 3er-Fach MDF",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8570-27",
+          "color": "dunkelrot",
+          "price": 1990
+        },
+        {
+          "sku": "WB 8570-29",
+          "color": "dunkelgrau",
+          "price": 1990
+        },
+        {
+          "sku": "WB 8570-49",
+          "color": "weiß",
+          "price": 1990
+        }
+      ]
+    },
+    {
+      "id": "wb8540",
+      "name": "Rollo 2er-Fach MDF",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8540-27",
+          "color": "dunkelrot",
+          "price": 2990
+        },
+        {
+          "sku": "WB 8540-29",
+          "color": "dunkelgrau",
+          "price": 2990
+        },
+        {
+          "sku": "WB 8540-49",
+          "color": "weiß",
+          "price": 2990
+        }
+      ]
+    },
+    {
+      "id": "wb8531",
+      "name": "Papierkorb Einsatz",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8531-15",
+          "color": "grasgrün",
+          "price": 1990
+        },
+        {
+          "sku": "WB 8531-22",
+          "color": "goldgelb",
+          "price": 1990
+        },
+        {
+          "sku": "WB 8531-27",
+          "color": "dunkelrot",
+          "price": 1990
+        },
+        {
+          "sku": "WB 8531-29",
+          "color": "dunkelgrau",
+          "price": 1990
+        },
+        {
+          "sku": "WB 8531-49",
+          "color": "weiß",
+          "price": 1990
+        }
+      ]
+    },
+    {
+      "id": "wb8598",
+      "name": "Sorter 1x5 Trapez",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WB 8598",
+          "color": null,
+          "price": 1990
+        }
+      ]
+    },
+    {
+      "id": "son8515",
+      "name": "Sorter 1x5",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "SON-8515-01",
+          "color": null,
+          "price": 1990
+        }
+      ]
+    },
+    {
+      "id": "son8517",
+      "name": "Sorter 1x7",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "SON-8517-01",
+          "color": null,
+          "price": 2490
+        }
+      ]
+    },
+    {
+      "id": "son8519",
+      "name": "Sorter 1x9",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "SON-8519-01",
+          "color": null,
+          "price": 2990
+        }
+      ]
+    },
+    {
+      "id": "wb8558",
+      "name": "WERKBOX 2.1 Schublade 1x3 MDF (A3)",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5127"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8558-15",
+          "color": "grasgrün",
+          "price": 4990
+        },
+        {
+          "sku": "WB 8558-22",
+          "color": "goldgelb",
+          "price": 4990
+        },
+        {
+          "sku": "WB 8558-27",
+          "color": "dunkelrot",
+          "price": 4990
+        },
+        {
+          "sku": "WB 8558-29",
+          "color": "dunkelgrau",
+          "price": 4990
+        },
+        {
+          "sku": "WB 8558-49",
+          "color": "weiß",
+          "price": 4990
+        }
+      ]
+    },
+    {
+      "id": "wb8559",
+      "name": "WERKBOX 2.1 3er-Einsatz quer (A3)",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5127"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8559",
+          "color": null,
+          "price": 2190
+        }
+      ]
+    },
+    {
+      "id": "wb8577",
+      "name": "WERKBOX 2.1 Tür MDF",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5127"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8577-15",
+          "color": "grasgrün",
+          "price": 1990
+        },
+        {
+          "sku": "WB 8577-22",
+          "color": "goldgelb",
+          "price": 1990
+        },
+        {
+          "sku": "WB 8577-27",
+          "color": "dunkelrot",
+          "price": 1990
+        },
+        {
+          "sku": "WB 8577-29",
+          "color": "dunkelgrau",
+          "price": 1990
+        },
+        {
+          "sku": "WB 8577-49",
+          "color": "weiß",
+          "price": 1990
+        }
+      ]
+    },
+    {
+      "id": "wb8568",
+      "name": "WERKBOX 2.1 Sorter 1x5 quer (A3)",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5127"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8568",
+          "color": null,
+          "price": 3990
+        }
+      ]
+    },
+    {
+      "id": "wb8581",
+      "name": "WERKBOX BÜCHER 2er-Einsatz quer",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5009"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8581",
+          "color": null,
+          "price": 990
+        }
+      ]
+    },
+    {
+      "id": "wb8586",
+      "name": "WERKBOX BÜCHER 3er-Einsatz quer",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5009"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8586",
+          "color": null,
+          "price": 1290
+        }
+      ]
+    },
+    {
+      "id": "wb8541",
+      "name": "Sortierbox 2x2",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WB 8541-27",
+          "color": "dunkelrot",
+          "price": 1990
+        },
+        {
+          "sku": "WB 8541-29",
+          "color": "dunkelgrau",
+          "price": 1990
+        },
+        {
+          "sku": "WB 8541-49",
+          "color": "weiß",
+          "price": 1990
+        }
+      ]
+    },
+    {
+      "id": "wb8581set",
+      "name": "2er-Set Ordnungsbox WERKBOX BÜCHER",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5009"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8581-27",
+          "color": "dunkelrot",
+          "price": 1990
+        },
+        {
+          "sku": "WB 8581-29",
+          "color": "dunkelgrau",
+          "price": 1990
+        },
+        {
+          "sku": "WB 8581-49",
+          "color": "weiß",
+          "price": 1990
+        }
+      ]
+    },
+    {
+      "id": "wb8585",
+      "name": "Gewürzregal-Einsatz",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WB 8585-27",
+          "color": "dunkelrot",
+          "price": 990
+        },
+        {
+          "sku": "WB 8585-29",
+          "color": "dunkelgrau",
+          "price": 990
+        },
+        {
+          "sku": "WB 8585-49",
+          "color": "weiß",
+          "price": 990
+        }
+      ]
+    },
+    {
+      "id": "wb8582",
+      "name": "Lagerbox klein 2er-Pack",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WB 8582-27",
+          "color": "dunkelrot",
+          "price": 1490
+        },
+        {
+          "sku": "WB 8582-29",
+          "color": "dunkelgrau",
+          "price": 1490
+        },
+        {
+          "sku": "WB 8582-49",
+          "color": "weiß",
+          "price": 1490
+        }
+      ]
+    },
+    {
+      "id": "wb8583",
+      "name": "Lagerbox groß 2er-Pack",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WB 8583-27",
+          "color": "dunkelrot",
+          "price": 2490
+        },
+        {
+          "sku": "WB 8583-29",
+          "color": "dunkelgrau",
+          "price": 2490
+        },
+        {
+          "sku": "WB 8583-49",
+          "color": "weiß",
+          "price": 2490
+        }
+      ]
+    },
+    {
+      "id": "son1069",
+      "name": "Briefablage stapelbar 4er-Set",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "SON 1069-Set",
+          "color": null,
+          "price": 3990
+        }
+      ]
+    },
+    {
+      "id": "wb8513",
+      "name": "Tütchen-Sortierbox klein",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WB 8513-15",
+          "color": "grasgrün",
+          "price": 990
+        },
+        {
+          "sku": "WB 8513-22",
+          "color": "goldgelb",
+          "price": 990
+        },
+        {
+          "sku": "WB 8513-27",
+          "color": "dunkelrot",
+          "price": 990
+        },
+        {
+          "sku": "WB 8513-29",
+          "color": "dunkelgrau",
+          "price": 990
+        },
+        {
+          "sku": "WB 8513-49",
+          "color": "weiß",
+          "price": 990
+        }
+      ]
+    },
+    {
+      "id": "wb8512",
+      "name": "Tütchen/Postkarten-Sortierbox groß",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WB 8512-15",
+          "color": "grasgrün",
+          "price": 1290
+        },
+        {
+          "sku": "WB 8512-22",
+          "color": "goldgelb",
+          "price": 1290
+        },
+        {
+          "sku": "WB 8512-27",
+          "color": "dunkelrot",
+          "price": 1290
+        },
+        {
+          "sku": "WB 8512-29",
+          "color": "dunkelgrau",
+          "price": 1290
+        },
+        {
+          "sku": "WB 8512-49",
+          "color": "weiß",
+          "price": 1290
+        }
+      ]
+    },
+    {
+      "id": "wb8514",
+      "name": "Lagerkiste",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WB 8514-15",
+          "color": "grasgrün",
+          "price": 1590
+        },
+        {
+          "sku": "WB 8514-22",
+          "color": "goldgelb",
+          "price": 1590
+        },
+        {
+          "sku": "WB 8514-27",
+          "color": "dunkelrot",
+          "price": 1590
+        },
+        {
+          "sku": "WB 8514-29",
+          "color": "dunkelgrau",
+          "price": 1590
+        },
+        {
+          "sku": "WB 8514-49",
+          "color": "weiß",
+          "price": 1590
+        }
+      ]
+    },
+    {
+      "id": "wb8589",
+      "name": "Stapelbare Aufbewahrungsbox niedrig",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WB 8589-15",
+          "color": "grasgrün",
+          "price": 990
+        },
+        {
+          "sku": "WB 8589-22",
+          "color": "goldgelb",
+          "price": 990
+        },
+        {
+          "sku": "WB 8589-27",
+          "color": "dunkelrot",
+          "price": 990
+        },
+        {
+          "sku": "WB 8589-29",
+          "color": "dunkelgrau",
+          "price": 990
+        },
+        {
+          "sku": "WB 8589-49",
+          "color": "weiß",
+          "price": 990
+        }
+      ]
+    },
+    {
+      "id": "wb8590",
+      "name": "Aufbewahrungsbox mit PET-Fenster",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WB 8590-15",
+          "color": "grasgrün",
+          "price": 1490
+        },
+        {
+          "sku": "WB 8590-22",
+          "color": "goldgelb",
+          "price": 1490
+        },
+        {
+          "sku": "WB 8590-27",
+          "color": "dunkelrot",
+          "price": 1490
+        },
+        {
+          "sku": "WB 8590-29",
+          "color": "dunkelgrau",
+          "price": 1490
+        },
+        {
+          "sku": "WB 8590-49",
+          "color": "weiß",
+          "price": 1490
+        }
+      ]
+    },
+    {
+      "id": "wb8597",
+      "name": "Deckel für Aufbewahrungsboxen",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WB 8597-15",
+          "color": "grasgrün",
+          "price": 290
+        },
+        {
+          "sku": "WB 8597-22",
+          "color": "goldgelb",
+          "price": 290
+        },
+        {
+          "sku": "WB 8597-27",
+          "color": "dunkelrot",
+          "price": 290
+        },
+        {
+          "sku": "WB 8597-29",
+          "color": "dunkelgrau",
+          "price": 290
+        },
+        {
+          "sku": "WB 8597-49",
+          "color": "weiß",
+          "price": 290
+        }
+      ]
+    },
+    {
+      "id": "wb8550",
+      "name": "Stapelbox Knick",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WB 8550-27",
+          "color": "dunkelrot",
+          "price": 1490
+        },
+        {
+          "sku": "WB 8550-29",
+          "color": "dunkelgrau",
+          "price": 1490
+        },
+        {
+          "sku": "WB 8550-49",
+          "color": "weiß",
+          "price": 1490
+        }
+      ]
+    },
+    {
+      "id": "wb8578",
+      "name": "Lagerbox 1x1",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WB 8578-15",
+          "color": "grasgrün",
+          "price": 1690
+        },
+        {
+          "sku": "WB 8578-22",
+          "color": "goldgelb",
+          "price": 1690
+        },
+        {
+          "sku": "WB 8578-27",
+          "color": "dunkelrot",
+          "price": 1690
+        },
+        {
+          "sku": "WB 8578-29",
+          "color": "dunkelgrau",
+          "price": 1690
+        },
+        {
+          "sku": "WB 8578-49",
+          "color": "weiß",
+          "price": 1690
+        }
+      ]
+    },
+    {
+      "id": "son8584",
+      "name": "Sortierturm",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "SON 8584-15",
+          "color": "grasgrün",
+          "price": 1490
+        },
+        {
+          "sku": "SON 8584-22",
+          "color": "goldgelb",
+          "price": 1490
+        },
+        {
+          "sku": "SON 8584-27",
+          "color": "dunkelrot",
+          "price": 1490
+        },
+        {
+          "sku": "SON 8584-29",
+          "color": "dunkelgrau",
+          "price": 1490
+        },
+        {
+          "sku": "SON 8584-49",
+          "color": "weiß",
+          "price": 1490
+        }
+      ]
+    },
+    {
+      "id": "son8687",
+      "name": "Sortierturm breit",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "SON 8687-15",
+          "color": "grasgrün",
+          "price": 1990
+        },
+        {
+          "sku": "SON 8687-22",
+          "color": "goldgelb",
+          "price": 1990
+        },
+        {
+          "sku": "SON 8687-27",
+          "color": "dunkelrot",
+          "price": 1990
+        },
+        {
+          "sku": "SON 8687-29",
+          "color": "dunkelgrau",
+          "price": 1990
+        },
+        {
+          "sku": "SON 8687-49",
+          "color": "weiß",
+          "price": 1990
+        }
+      ]
+    },
+    {
+      "id": "wb8520",
+      "name": "Kiste 1x1",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8520-22",
+          "color": "goldgelb",
+          "price": 2490
+        },
+        {
+          "sku": "WB 8520-27",
+          "color": "dunkelrot",
+          "price": 2490
+        },
+        {
+          "sku": "WB 8520-29",
+          "color": "dunkelgrau",
+          "price": 2490
+        },
+        {
+          "sku": "WB 8520-49",
+          "color": "weiß",
+          "price": 2490
+        },
+        {
+          "sku": "WB 8520-99",
+          "color": "Tafellack",
+          "price": 2490
+        }
+      ]
+    },
+    {
+      "id": "wb8599",
+      "name": "Kiste 2.1",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5127"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8599-27",
+          "color": "dunkelrot",
+          "price": 3490
+        },
+        {
+          "sku": "WB 8599-29",
+          "color": "dunkelgrau",
+          "price": 3490
+        },
+        {
+          "sku": "WB 8599-49",
+          "color": "weiß",
+          "price": 3490
+        }
+      ]
+    },
+    {
+      "id": "wb8613",
+      "name": "Kiste halbhoch",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": null,
+      "variants": [
+        {
+          "sku": "WB 8613-27",
+          "color": "dunkelrot",
+          "price": 1290
+        },
+        {
+          "sku": "WB 8613-29",
+          "color": "dunkelgrau",
+          "price": 1290
+        },
+        {
+          "sku": "WB 8613-49",
+          "color": "weiß",
+          "price": 1290
+        }
+      ]
+    },
+    {
+      "id": "wb8562",
+      "name": "2er-Einsatz quer",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/werkbox-modul-einsatz-2er-quer.html",
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8562",
+          "color": null,
+          "price": 1090
+        }
+      ]
+    },
+    {
+      "id": "wb8579",
+      "name": "2er-Einsatz quer für Tür",
+      "category": "insert",
+      "w": null,
+      "h": null,
+      "d": null,
+      "side": null,
+      "top": null,
+      "url": null,
+      "fits": [
+        "wh5008",
+        "wh5133",
+        "wh5135"
+      ],
+      "variants": [
+        {
+          "sku": "WB 8579",
+          "color": null,
+          "price": 1090
+        }
+      ]
+    }
+  ]
+}

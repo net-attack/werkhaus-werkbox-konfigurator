@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regalplaner · WERKBOX</title>
+<link rel="stylesheet" href="/style.css">
+<header><svg width="30" height="32" viewBox="0 0 30 32" fill="none" stroke="#182921" stroke-width="2"><path d="M2 8 15 1 28 8V24L15 31 2 24Z M2 8 15 15 28 8M15 15V31M9 12V20L15 23 22 20V12"/></svg>
+<strong>WERKBOX <span>Regalplaner</span></strong><small>Inoffiziell</small>
+<div class="space"></div><button id="sample">Beispiel laden</button><span id="saved">Lokal gespeichert</span>
+<button id="open">Importieren</button><input id="file" type="file" accept=".json" hidden>
+<button id="save">JSON exportieren</button><button id="clear">Leeren</button></header>
+<main>
+<aside id="left">
+<section><h2>Bauteile</h2><input id="query" placeholder="Name oder Artikelnummer suchen" type="search">
+<select id="category" aria-label="Kategorie"></select></section>
+<div id="library"></div>
+</aside>
+<article>
+<nav><button id="panels" aria-expanded="true" aria-controls="left right">Seitenleisten ausblenden</button><button id="flat" class="active">2D</button><button id="solid">3D</button>
+<div class="space"></div>
+<div id="edit"><button id="undo" title="Rückgängig">↶</button><button id="redo" title="Wiederholen">↷</button>
+<button id="duplicate">Duplizieren</button><button id="remove">Löschen</button></div>
+<div id="views" hidden><button data-mode="front">Vorne</button><button data-mode="side">Seite</button><button data-mode="iso">Iso</button><button data-mode="projection">Orthogonal</button></div>
+<button id="full" title="Vollbild">⛶</button></nav>
+<div id="stage">
+<svg id="drawing" width="100%" height="100%"></svg><canvas hidden></canvas>
+<div id="empty"><b>Dein Regal beginnt hier</b><br>Bauteil anklicken oder hierher ziehen</div>
+<div id="zoom"><span id="scale"></span><button id="minus">−</button><button id="plus">+</button><button id="fit">Einpassen</button></div>
+</div>
+<footer><span id="size"></span><span id="hint">Raster 300 × 385 mm · Alt für freie Position</span></footer>
+</article>
+<aside id="right">
+<h2 id="total"></h2><section id="properties"></section>
+<section id="notes"></section><section id="shopping"><h2>Einkaufsliste</h2><div id="rows"></div>
+<small id="prices"></small>
+<div class="actions"><button id="csv">CSV</button><button id="print">Drucken</button><button id="copy">Kopieren</button></div></section>
+
+</aside></main>
+<script type="module" src="/main.js"></script>
+</html>

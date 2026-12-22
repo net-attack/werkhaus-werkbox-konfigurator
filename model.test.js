@@ -1,0 +1,61 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import {readFileSync} from 'node:fs'
+import {products,validate,snap,analyze,bounds,collision,placeable} from './model.js'
+import {panels} from './panels.js'
+import {readOffers} from './prices.js'
+
+const catalog=JSON.parse(readFileSync('catalog.json'))
+for(const p of catalog.products)products.set(p.id,p)
+const a={id:'wh5008',v:0,x:0,y:0}
+test('catalog and panel envelopes',()=>{
+  assert.equal(products.size,catalog.products.length)
+  for(const p of products.values()){
+    for(const v of p.variants)assert.ok(v.sku && Number.isInteger(v.price))
+    if(!placeable(p))continue
+    for(const part of panels({...a,id:p.id})){
+      assert.ok(part.x+part.w<=p.w && part.y+part.h<=p.h && part.z+part.d<=p.d)
+    }
+  }
+})
+test('actual edges, free positioning, grid and collisions',()=>{
+  const half={...a,id:'half'}
+  const b=snap({...a,x:143,y:3},[half])
+  assert.equal(b.x,150)
+  assert.ok(!collision(half,b))
+  assert.ok(collision(a,b))
+  assert.equal(snap({...a,y:201},[{...a,id:'wh5137'}]).y,192)
+  assert.equal(snap({...a,x:594},[]).x,600)
+  assert.equal(snap({...a,x:594},[],true).x,594)
+  assert.deepEqual(bounds([half,b]),{x:0,w:450,h:385,d:360})
+})
+test('two boxes and a mixed connector pack',()=>{
+  const r=analyze([a,{...a,x:300}])
+  assert.equal(r.need.long,1)
+  assert.equal(r.rows[0].count,2)
+  assert.equal(r.total,9370)
+  assert.equal(analyze([a,{...a,x:300,v:1}]).rows.length,3)
+})
+test('stack and board contacts',()=>{
+  const vertical=analyze([a,{...a,y:385}])
+  assert.equal(vertical.need.short,1)
+  assert.ok(vertical.warnings.some(w=>w.includes('Wand')))
+  const shelf=analyze([a,{...a,y:385,id:'wh6303'},{...a,y:400}])
+  assert.equal(shelf.need.spacer,2)
+  assert.equal(shelf.rows.at(-1).count,1)
+  assert.equal(shelf.d,361)
+  assert.equal(shelf.h,785)
+})
+test('partial contacts, missing support, overlap and invalid variants',()=>{
+  assert.ok(analyze([a,{...a,x:150,y:385}]).warnings.some(w=>w.includes('ungeprüft')))
+  assert.ok(analyze([{...a,y:2}]).warnings.length)
+  assert.ok(analyze([a,a]).warnings.length)
+  assert.throws(()=>validate([{...a,v:99}]))
+  assert.throws(()=>validate([{...a,x:0.1}]))
+})
+test('offer parsing ignores conflicts and wrong currency',()=>{
+  const tag=(price,currency='EUR')=>`<script type="application/ld+json">{"@type":"Product","sku":"WH 5008-29","offers":{"@type":"Offer","price":"${price}","priceCurrency":"${currency}"}}</script>`
+  assert.equal(readOffers(tag(39.9)).get('WH5008-29'),3990)
+  assert.equal(readOffers(tag(39.9)+tag(41)).get('WH5008-29'),null)
+  assert.equal(readOffers(tag(39,'USD')).size,0)
+})
