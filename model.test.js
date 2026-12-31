@@ -147,3 +147,19 @@ test('visible seat pad contributes to height and collision while preserving cata
   assert.throws(()=>validate([{...padded,cushion:{h:50.5}}]))
   assert.throws(()=>validate([{...box,cushion:{h:50}}]))
 })
+
+test('three-bay floor plinth supports a 520 mm bench without invented plinth connectors',()=>{
+  const base={id:'wh5111',v:0,x:23,y:0}
+  const boxes=[0,1,2].map(i=>({...a,x:i*300,y:100}))
+  const board={id:'wh5086',v:2,x:0,y:485,cushion:{h:20}}
+  const items=[base,...boxes,board]
+  assert.deepEqual(validate(items),items)
+  assert.equal(bounds(items).h,520)
+  const result=analyze(items)
+  assert.ok(!result.warnings.some(w=>w.includes('ohne Auflage')))
+  assert.ok(!result.warnings.some(w=>w.includes('Sockel')))
+  assert.equal(result.customParts[0].seatHeight,520)
+  assert.equal(result.rows.find(row=>row.item.id==='wh5111').count,1)
+  assert.ok(result.connections.every(c=>!c.items.includes(0)))
+  assert.deepEqual(validate([{id:'wh5111',v:0}]),[{id:'wh5111',v:0}])
+})

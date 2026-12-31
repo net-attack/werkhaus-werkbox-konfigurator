@@ -4,13 +4,13 @@ Generated with `npm run audit:catalog`. This is a local catalog inventory, not a
 
 A selectable product requires positive integer outer width, height and depth in millimeters plus a schematic illustration and no unresolved dimensional conflict. Compartment sizes do not substitute for outer dimensions. Insert diagrams require a known compatible box. Unpositioned top-level list-only entries are removed from loaded projects. Automatically calculated connectors remain in plans and shopping exports. Products also require supported visible placement or a compatible host.
 
-Current inventory: **47 of 112 products selectable; 65 excluded**.
+Current inventory: **49 of 112 products selectable; 63 excluded**.
 
 | Category | Total | Selectable | Missing outer dimensions | No schematic |
 | --- | ---: | ---: | ---: | ---: |
 | box | 17 | 17 | 0 | 0 |
 | hardware | 6 | 0 | 6 | 6 |
-| extra | 25 | 0 | 12 | 12 |
+| extra | 25 | 2 | 12 | 12 |
 | base | 1 | 1 | 0 | 0 |
 | board | 9 | 7 | 2 | 2 |
 | cover | 3 | 0 | 1 | 1 |
@@ -28,8 +28,6 @@ Dimension keys: w = width, h = height, d = depth. A compatible-box sketch counts
 | wh6301 | 10er-Set Verbinder lang | w, h, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/10er-verbinderset-lang.html) |
 | wh5112 | 2er-Set Abstandhalter | w, h, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/wohnen/regale/2er-set-abstandshalter.html) |
 | wh5101 | 10er-Set Abstandhalter | w, h, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/moebel/regale/10er-set-abstandshalter.html) |
-| wh5109 | 2er Sockel | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/wohnen/sockel-html.html) |
-| wh5111 | 3er Sockel | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/wohnen/regal-sockel-html.html) |
 | wh6313 | 2er Rollboden | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/rollboden-rollregale.html) |
 | wh6314 | 3er Rollboden | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/rollboden-rollregale.html) |
 | wb8530 | Rollhocker-Set | none | available | — | Published kit dimensions do not unambiguously describe the completed rolling stool. | [Product page](https://www.werkhaus.de/shop/werkbox-rollhocker-set.html) |
@@ -109,6 +107,8 @@ Dimension keys: w = width, h = height, d = depth. A compatible-box sketch counts
 | wh5158 | WERKBOX ECKREGAL | 635 × 385 × 385 |
 | wh5115 | WERKBOX PULT-AUFSATZ | 500 × 390 × 360 |
 | wh5119 | WERKBOX HOCKER | 300 × 460 × 360 |
+| wh5109 | 2er Sockel | 555 × 100 × 345 |
+| wh5111 | 3er Sockel | 855 × 100 × 345 |
 | wh6360 | 1er-Regalsockel / 2er-Set | 285 × 25 × 360 |
 | wh6303 | 1er Regalboden | 300 × 15 × 361 |
 | wh5086 | 2er Regalboden | 600 × 15 × 361 |

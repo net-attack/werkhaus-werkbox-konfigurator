@@ -17,3 +17,9 @@ Unknown compatibility on legacy catalog rows remains unknown. The complete missi
 ## Cross insert and separate doors
 
 WB 8567 supports separately planned standard doors WB 8572, WB 8574 and WB 8573 in a compatible host. The [manufacturer cross-insert page](https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-Kreuz-3577.html), checked 2026-12-31, permits combinations of doors and compartments, excluding drawer and flap inserts. Door thickness remains unknown; this compatibility record does not make incomplete doors selectable in the catalog. Existing door-first plans retain their door when the cross insert is added.
+
+## Floor plinth support and bench height
+
+The [3-bay plinth page](https://www.werkhaus.de/shop/wohnen/regal-sockel-html.html), checked 2026-12-31, identifies a support for three standard boxes, dimensions H × W × D = 100 × 855 × 345 mm, gray/white finishes, and explicitly states that no additional connectors are needed for the plinth. The [2-bay plinth](https://www.werkhaus.de/shop/wohnen/sockel-html.html) is 100 × 555 × 345 mm. Existing IDs and variant ordering are retained. The renderer can place these products on the floor; approximate centering under 900/600 mm box runs uses integer-rounded insets. No connector count is inferred for the plinth. This does not certify the assembly for seating loads.
+
+The local 520 mm seat-height variant uses two 3-bay plinths, six 385 mm boxes, a 15 mm board and a separately planned 20 mm seat pad. The unchanged side cabinets create vertically offset side contacts: their connector counts remain unknown and are flagged for review.

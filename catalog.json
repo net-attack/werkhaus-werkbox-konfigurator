@@ -693,9 +693,10 @@
           "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=37",
           "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
         ],
-        "notes": "10 × 55,5 × 34,5 cm (H × B × T). Assembled two-bay plinth."
+        "notes": "10 × 55,5 × 34,5 cm (H × B × T). Assembled two-bay plinth. Floor-standing support for two/three standard boxes respectively. Manufacturer states no additional connectors are needed for the plinth. The plan centers the 45 mm narrower base under the supported box run, rounded to integer millimeters; the inset is a graphic placement choice."
       },
-      "schematic": "envelope"
+      "schematic": "envelope",
+      "floorPlinth": true
     },
     {
       "id": "wh5111",
@@ -728,9 +729,10 @@
           "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=37",
           "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
         ],
-        "notes": "10 × 85,5 × 34,5 cm (H × B × T). Assembled three-bay plinth."
+        "notes": "10 × 85,5 × 34,5 cm (H × B × T). Assembled three-bay plinth. Floor-standing support for two/three standard boxes respectively. Manufacturer states no additional connectors are needed for the plinth. The plan centers the 45 mm narrower base under the supported box run, rounded to integer millimeters; the inset is a graphic placement choice."
       },
-      "schematic": "envelope"
+      "schematic": "envelope",
+      "floorPlinth": true
     },
     {
       "id": "wh6360",

@@ -3,7 +3,7 @@ import {validateStorage} from './storage.js'
 export const products = new Map()
 export const product = item => products.get(item.id)
 export const variant = item => product(item).variants[item.v]
-export const placeable = p => p.w && p.h && p.d && ['box','board','base'].includes(p.category)
+export const placeable = p => p.w && p.h && p.d && (['box','board','base'].includes(p.category)||p.floorPlinth)
 export const canConfigure = p => !!(placeable(p) || p.category==='insert' && (p.storageBox || p.fits?.length))
 export const hasDimensions = p => [p.w,p.h,p.d].every(n=>Number.isInteger(n) && n>0)
 export const positioned = item => item.x !== undefined
@@ -31,7 +31,7 @@ export function validate(data) {
     return item && Number.isInteger(item.v) && !!products.get(item.id)?.variants[item.v]
   }
   if (!Array.isArray(data) || data.length > 5000 || !data.every(a =>
-    valid(a) && (!!placeable(product(a)) === positioned(a)) &&
+    valid(a) && (!!placeable(product(a)) === positioned(a) || product(a).floorPlinth && !positioned(a)) &&
     (positioned(a) ? [a.x,a.y].every(n=>Number.isInteger(n) && Math.abs(n)<1e7) && a.y>=0 : a.y===undefined) &&
     (a.cushion===undefined || (product(a).category==='board' && a.cushion && Number.isInteger(a.cushion.h) && a.cushion.h>=10 && a.cushion.h<=150)) &&
     (a.insert===undefined || (valid(a.insert) && product(a.insert).category==='insert')) &&
@@ -86,6 +86,8 @@ export function connectionPlan(items) {
     const side=overlapY(a,b)>0 && (right(a)===b.x || right(b)===a.x)
     const stack=overlapX(a,b)>0 && (top(a)===b.y || top(b)===a.y)
     if(!side && !stack) continue
+    // Manufacturer specifies that floor plinths need no additional connectors.
+    if(stack && (p.floorPlinth && q.category==='box' || q.floorPlinth && p.category==='box'))continue
 
     const start=side?Math.max(a.y,b.y):Math.max(a.x,b.x)
     const span=side?overlapY(a,b):overlapX(a,b)

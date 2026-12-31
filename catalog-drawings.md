@@ -31,8 +31,8 @@ Catalog photographs and the 2027 PDF reference images are held outside the repos
 | wh6301 | 10er-Set Verbinder lang | withheld | No drawing | [Product](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/10er-verbinderset-lang.html) |
 | wh5112 | 2er-Set Abstandhalter | withheld | No drawing | [Product](https://www.werkhaus.de/shop/wohnen/regale/2er-set-abstandshalter.html) |
 | wh5101 | 10er-Set Abstandhalter | withheld | No drawing | [Product](https://www.werkhaus.de/shop/moebel/regale/10er-set-abstandshalter.html) |
-| wh5109 | 2er Sockel | withheld | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/sockel_stapelkiste_2er_macchiato_500px.jpg) |
-| wh5111 | 3er Sockel | withheld | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/sockel_stapelkiste_3er_macchiato_500px.jpg) |
+| wh5109 | 2er Sockel | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/sockel_stapelkiste_2er_macchiato_500px.jpg) |
+| wh5111 | 3er Sockel | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/sockel_stapelkiste_3er_macchiato_500px.jpg) |
 | wh6360 | 1er-Regalsockel / 2er-Set | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/regalsockel-hoehenausgleich-verstellfuesse-regalsystem-werkbox.jpg) |
 | wh6313 | 2er Rollboden | withheld | Envelope sketch | [Product](https://www.werkhaus.de/shop/rollboden-rollregale.html) |
 | wh6314 | 3er Rollboden | withheld | Envelope sketch | [Product](https://www.werkhaus.de/shop/rollboden-rollregale.html) |
