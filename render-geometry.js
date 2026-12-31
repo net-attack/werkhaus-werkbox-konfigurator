@@ -53,7 +53,7 @@ export function panelGeometry({w,h,d,grain,material,shape,slots,profilePlane,pro
   const extruded=shape==='profile'||slots?.length
   const depthAxis=shape==='profile'?['yz','xz','xy'].indexOf(profilePlane):thin
   const g=extruded?extrudedPanel(size,depthAxis,profile,slots):
-    new RoundedBoxGeometry(w,h,d,2,Math.min(1.15,size[thin]*.17))
+    new RoundedBoxGeometry(w,h,d,2,Math.min(material==='fabric'?9:1.15,size[thin]*.17))
   const {uv,position,normal}=g.attributes
   function project(axis,start,count){
     const edge=axis!==thin&&material==='spruce'

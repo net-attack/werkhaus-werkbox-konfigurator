@@ -55,7 +55,7 @@ export function storagePanels(a){
 }
 
 // Local lower-left origin, back at z=0. Panel thicknesses are visual estimates.
-export function panels(a) {
+function basePanels(a) {
   if(product(a).storageBox)return storagePanels(a)
   const special=productShape(product(a),color(a))
   if(special)return special.map(p=>({...p,finish:surface(a).finish}))
@@ -168,6 +168,16 @@ export function panels(a) {
       parts.push({...p,x:p.x+entry.x,y:p.y+entry.y,z:p.z+entry.z})
   }
   return parts
+}
+// A made-to-measure seat pad is a visible planned accessory, not a catalog SKU.
+export function panels(a){
+  const result=basePanels(a)
+  if(a.cushion){
+    const {w,h,d}=product(a)
+    result.push({x:0,y:h,z:0,w,h:a.cushion.h,d,fill:'#d7c8b3',opacity:1,
+      material:'fabric',finish:'natural',grain:'x',role:'cushion'})
+  }
+  return result
 }
 export function face(a,{back=false}={}) {
   const faces=panels(a).flatMap(p=>panelFaces(p).map(points=>({p,points,normal:surfaceNormal(points)})))

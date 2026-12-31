@@ -11,7 +11,9 @@ function swatch(kind,anisotropy){
   for(let y=0;y<h;y++)for(let x=0;x<w;x++){
     const u=x/w,v=(y+.5)/h,a=tau*u,b=tau*v
     let relief=noise()*.05
-    if(edge){
+    if(kind==='fabric'){
+      relief-=.035+.055*(Math.cos(tau*u*192)*Math.cos(tau*v*128))
+    }else if(edge){
       const core=v>.26&&v<.74
       const end=(kind==='end')!==core
       const ring=end?u*133+1.6*Math.sin(a*7)+v*2:5*v+.16*Math.sin(a*3)
@@ -65,9 +67,9 @@ export function finishLibrary(renderer){
     if(!materials.has(key)){
       const steel=family==='metal',glass=family==='glass',rubber=family==='rubber'
       const clear=glass||family==='plastic'||family==='pet'
-      const kind=edge||(['spruce','birch'].includes(family)?family:'mdf')
+      const kind=edge||(['spruce','birch','fabric'].includes(family)?family:'mdf')
       const options={color:fill,opacity,transparent:opacity<1,depthWrite:opacity===1,
-        metalness:steel?.78:0,roughness:rubber?.84:steel?.32:clear?.21:family==='mdf'?.76:.59}
+        metalness:steel?.78:0,roughness:family==='fabric'?.96:rubber?.84:steel?.32:clear?.21:family==='mdf'?.76:.59}
       if(!clear&&!steel&&!rubber){
         if(!textures.has(kind))textures.set(kind,swatch(kind,Math.min(8,renderer.capabilities.getMaxAnisotropy())))
         const strength=finish==='white'||finish==='gray'?.22:.38

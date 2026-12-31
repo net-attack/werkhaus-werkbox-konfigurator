@@ -72,3 +72,11 @@ Rendering uses on-demand Three.js, cached geometry and materials, procedural spr
 Each warning lists the affected instances with article numbers and shop links. Select an instance to highlight it in the tree and center positioned furniture in the 2D editor. Loose top-level shopping entries are no longer supported: every editable item must be placed in the scene or belong to a box. Legacy loose entries are removed on load. Automatically derived rear connectors remain visible and purchasable.
 
 Use the checkbox to mark a warning as reviewed and accepted, or clear it to reopen the check. Acknowledgements persist in browser storage and project JSON. Projects with acknowledgements use the versioned `werkbox-project` envelope; legacy arrays remain supported. Editing the configuration invalidates acknowledgements. Accepting a warning never invents missing connector counts or changes purchasing calculations.
+
+## Natural spruce examples and seat pads
+
+Use **Korpusse natur** to convert the current plan’s boxes and boards to the existing natural-spruce variants without changing front colors or placement. The action supports undo. Saved plans retain their selected finishes until explicitly changed.
+
+The small example uses natural spruce boxes with open shelf/cross inserts, predominantly white doors/flaps and a restrained gold-yellow accent. Front colors use existing catalog variants; no custom product colors are invented.
+
+A board can carry a made-to-measure seat pad, stored as `cushion: { h: 50 }` in integer millimeters. The pad is visible in 2D and 3D, contributes to bounds and collisions, appears in the tree and CSV as an unpriced custom part, and can be removed or resized in the board properties. It does not alter catalog dimensions or connector requirements. Nominal seat height is box height plus board thickness plus pad thickness; compression is not simulated. The local window-wall example uses 385 + 15 + 50 = 450 mm. The [federal accessible-building guide](https://www.bmwsb.bund.de/SharedDocs/downloads/DE/veroeffentlichungen/bauen/leitfaden-barrierefreies-bauen.pdf?__blob=publicationFile&v=2#page=137) gives 450–470 mm as a seat-height planning range. This does not verify the furniture's load capacity.

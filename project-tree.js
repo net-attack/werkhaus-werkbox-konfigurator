@@ -41,6 +41,12 @@ export function renderProjectTree(container,{
     host.setAttribute('aria-label',title)
     const select=()=>onSelect(index)
     button(host,title,title,select)
+    if(item.cushion){
+      const custom=node(host,'ul','group'),row=node(custom,'li','treeitem')
+      host.setAttribute('aria-expanded','true')
+      button(row,'Sitzpolster · '+item.cushion.h+' mm · Sonderteil','Sitzpolster auswählen',select)
+      button(row,'×','Sitzpolster entfernen',()=>onRemove(index,'cushion'))
+    }
     if(!box)return
 
     // Only the parent knows whether the drag source belongs to this editor.

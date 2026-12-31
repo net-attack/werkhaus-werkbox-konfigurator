@@ -132,3 +132,18 @@ test('warning details reference exact affected instances, including every loose 
   assert.deepEqual(result.warningDetails.map(d=>d.message),result.warnings)
   assert.ok(result.warningDetails.every(d=>d.items.every(i=>Number.isInteger(i)&&i>=0&&i<items.length)))
 })
+
+test('visible seat pad contributes to height and collision while preserving catalog purchases',()=>{
+  const box={...a},board={id:'wh6303',v:2,x:0,y:385},padded={...board,cushion:{h:50}}
+  assert.deepEqual(validate([box,padded]),[box,padded])
+  assert.equal(bounds([box,padded]).h,450)
+  assert.equal(Math.max(...panels(padded).map(p=>p.y+p.h)),65)
+  const plain=analyze([box,board]),result=analyze([box,padded])
+  assert.equal(result.total,plain.total)
+  assert.deepEqual(result.need,plain.need)
+  assert.deepEqual(result.customParts,[{kind:'cushion',index:1,w:300,h:50,d:361,seatHeight:450}])
+  assert.ok(collision(padded,{...board,y:440}))
+  assert.throws(()=>validate([{...padded,cushion:{h:0}}]))
+  assert.throws(()=>validate([{...padded,cushion:{h:50.5}}]))
+  assert.throws(()=>validate([{...box,cushion:{h:50}}]))
+})

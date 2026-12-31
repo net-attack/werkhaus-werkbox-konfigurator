@@ -9,6 +9,8 @@ export const hasDimensions = p => [p.w,p.h,p.d].every(n=>Number.isInteger(n) && 
 export const positioned = item => item.x !== undefined
 export const right = item => item.x + product(item).w
 export const top = item => item.y + product(item).h
+export const visualHeight = item => product(item).h+(item.cushion?.h||0)
+export const visualTop = item => item.y+visualHeight(item)
 export const fits = (host, child) => product(child).fits?.includes(host.id)
 export const isDoor = item => !!product(item)?.isDoor
 export function canAddDoor(host, door) {
@@ -31,6 +33,7 @@ export function validate(data) {
   if (!Array.isArray(data) || data.length > 5000 || !data.every(a =>
     valid(a) && (!!placeable(product(a)) === positioned(a)) &&
     (positioned(a) ? [a.x,a.y].every(n=>Number.isInteger(n) && Math.abs(n)<1e7) && a.y>=0 : a.y===undefined) &&
+    (a.cushion===undefined || (product(a).category==='board' && a.cushion && Number.isInteger(a.cushion.h) && a.cushion.h>=10 && a.cushion.h<=150)) &&
     (a.insert===undefined || (valid(a.insert) && product(a.insert).category==='insert')) &&
     (a.door===undefined || (valid(a.door) && canAddDoor(a,a.door)))))
     throw Error('Ungültige Projektdaten')
@@ -40,11 +43,11 @@ export function validate(data) {
 export function bounds(items) {
   const boxes = items.filter(positioned)
   const x = boxes.length ? Math.min(...boxes.map(a=>a.x)) : 0
-  return {x,w:Math.max(x,...boxes.map(right))-x,h:Math.max(0,...boxes.map(top)),d:Math.max(0,...boxes.map(a=>product(a).d))}
+  return {x,w:Math.max(x,...boxes.map(right))-x,h:Math.max(0,...boxes.map(visualTop)),d:Math.max(0,...boxes.map(a=>product(a).d))}
 }
 const overlapX = (a,b) => Math.min(right(a),right(b))-Math.max(a.x,b.x)
 const overlapY = (a,b) => Math.min(top(a),top(b))-Math.max(a.y,b.y)
-export const collision = (a,b) => overlapX(a,b)>0 && overlapY(a,b)>0
+export const collision = (a,b) => overlapX(a,b)>0 && Math.min(visualTop(a),visualTop(b))-Math.max(a.y,b.y)>0
 export function snap(a,others,free=false) {
   const {w,h}=product(a)
   let x=Math.round(a.x), y=Math.max(0,Math.round(a.y))
@@ -119,7 +122,7 @@ export function connectionPlan(items) {
 export function analyze(items) {
   const boxes=items.filter(positioned), warnings=new Map(), rows=new Map()
   const warn=(message,indices)=>warnings.set(message,[...new Set([...(warnings.get(message)||[]),...indices])])
-  const need={long:0,short:0,spacer:0}
+  const need={long:0,short:0,spacer:0},customParts=[]
   function add(item,count=1,automatic=false) {
     if (!count) return
     const key=item.id+'-'+item.v
@@ -130,6 +133,7 @@ export function analyze(items) {
   }
   for(const [index,a] of items.entries()){
     add(a)
+    if(a.cushion)customParts.push({kind:'cushion',index,w:product(a).w,h:a.cushion.h,d:product(a).d,seatHeight:visualTop(a)})
     if(a.insert){
       add(a.insert)
       if(!fits(a,a.insert)) warn('Unpassender Einsatz bei '+product(a).name,[index])
@@ -150,5 +154,5 @@ export function analyze(items) {
   add({id:'wh5112',v:0},Math.ceil(need.spacer/2),true)
   let total=0
   for(const row of rows.values()) total+=variant(row.item).price*row.count
-  return {rows:[...rows.values()],total,warnings:[...warnings.keys()],warningDetails:[...warnings].map(([message,items])=>({message,items})),need,connections:plan.connections,...bounds(items)}
+  return {rows:[...rows.values()],total,warnings:[...warnings.keys()],warningDetails:[...warnings].map(([message,items])=>({message,items})),need,customParts,connections:plan.connections,...bounds(items)}
 }

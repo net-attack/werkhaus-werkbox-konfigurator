@@ -4,7 +4,7 @@ import studioEnvironment from './assets/environments/studio_small_03_1k.hdr?url'
 import {readPlan,planFilename,readReviews,writePlan,visiblePlan} from './projects.js'
 import offers from './offers.json'
 import catalog from './catalog.json'
-import {products,product,variant,positioned,placeable,validate,right,bounds,snap,collision,analyze,fits,canAddDoor,isDoor,withInsert,hasDimensions,canConfigure} from './model.js'
+import {products,product,variant,positioned,placeable,validate,right,bounds,snap,collision,analyze,fits,canAddDoor,isDoor,withInsert,hasDimensions,canConfigure,visualHeight,visualTop} from './model.js'
 import {face,illustration,connectionMarkers,thumbnail} from './panels.js'
 
 const $=id=>document.getElementById(id)
@@ -17,11 +17,14 @@ const money=cents=>(cents/100).toLocaleString('de-DE',{style:'currency',currency
 const dimensions=p=>[p.w,p.h,p.d].map(n=>n??'?').join(' × ')+' mm'
 const categories={box:'Boxen',board:'Regalböden',insert:'Einsätze',base:'Sockel',cover:'Deckplatten',hardware:'Verbinder',extra:'Zubehör'}
 const demo=[0,1,2,3,4,5,6].map(i=>({id:'wh5008',v:2,x:i%4*300,y:i<4?0:385}))
-demo[0].insert={id:'wb8523',v:1}
-demo[2].insert={id:'wb8572',v:3}
-demo[4].insert={id:'wb8563',v:0}
-demo[5].v=1
-demo[6].insert={id:'wb8572',v:0}
+demo[0].door={id:'wb8572',v:3}
+demo[1].door={id:'wb8572',v:0}
+demo[2].insert={id:'wb8570',v:2}
+demo[3].insert={id:'wb8567',v:0}
+demo[4].insert={id:'wb8579',v:0}
+demo[5].insert={id:'wb8567',v:0}
+demo[6].insert={id:'wb8579',v:0}
+demo[6].door={id:'wb8572',v:3}
 let items=[],selected=-1,history=[],future=[],report,viewer,solid=false,rear=false
 let connectorsVisible=true,backCamera=false,environmentLoad=null,roomPhotoURL=null,photoRequest=0
 const key='werkbox-plan-v1'
@@ -66,7 +69,7 @@ function fit(){
 function draw(ghost){
   const {w,h,x}=bounds(items),mirror=2*x+w
   const shape=(a,i,stroke)=>`<g data-index="${i}" transform="translate(${ox+(rear?mirror-a.x:a.x)*scale} ${oy-a.y*scale}) scale(${rear?-scale:scale} ${-scale})">
-    ${face(a,{back:rear})}<rect width="${product(a).w}" height="${product(a).h}" fill="transparent" stroke="${stroke}" stroke-width="${3/scale}"/></g>`
+    ${face(a,{back:rear})}<rect width="${product(a).w}" height="${visualHeight(a)}" fill="transparent" stroke="${stroke}" stroke-width="${3/scale}"/></g>`
   const X=ox+x*scale,Y=oy-h*scale,R=X+w*scale
   svg.innerHTML=`<defs><pattern id="grid" width="${300*scale}" height="${385*scale}" x="${ox}" y="${oy}" patternUnits="userSpaceOnUse">
   <path d="M0 ${385*scale}V0H${300*scale}" fill="none" stroke="#cdd6ce" stroke-width="2"/></pattern>
@@ -124,6 +127,7 @@ function render(){
     <div class="line"><strong>${p.name}</strong><small>${variant(a).sku}</small></div>
     <small>${dimensions(p)}</small>
     ${options(a,'variant')}
+    ${p.category==='board'?`<label>Sitzpolster (Maßanfertigung, Höhe in mm)<input id="cushion-height" type="number" min="0" max="150" step="10" value="${a.cushion?.h||0}"></label><small>${a.cushion?'Sitzhöhe mit Polster: '+visualTop(a)+' mm · Polsterpreis nicht enthalten.':'0 = ohne Polster · Polster ist kein WERKHAUS-Katalogartikel.'}</small>`:''}
     ${p.category==='box'?`<label>Einsatz<select id="insert"><option value="">Ohne Einsatz</option>
     ${a.insert && !available(product(a.insert))?`<option value="${a.insert.id}" selected disabled>${product(a.insert).name} · Bestand, Angaben unvollständig</option>`:''}
     ${catalog.products.filter(q=>q.fits?.includes(a.id)&&!q.isDoor&&available(q)).map(q=>`<option value="${q.id}" ${a.insert?.id===q.id?'selected':''}>${q.name}</option>`).join('')}</select></label>
@@ -134,6 +138,7 @@ function render(){
     ${a.door || a.insert&&product(a.insert).doorIds?.some(id=>available(products.get(id)))?`<label>Tür<select id="door"><option value="">Ohne Tür</option>${a.door&&!available(product(a.door))?`<option value="${a.door.id}" selected>${product(a.door).name} · Bestand, Angaben unvollständig</option>`:''}${catalog.products.filter(q=>q.isDoor&&available(q)&&canAddDoor(a,{id:q.id,v:0})).map(q=>`<option value="${q.id}" ${a.door?.id===q.id?'selected':''}>${q.name}</option>`).join('')}</select></label>${a.door?options(a.door,'door-finish'):''}<small>Einsatz und Tür werden einzeln mitgezählt.</small>`:''}`:''}`:'<small>Bauteil im Plan auswählen</small>')
   if(a){
     $('variant').onchange=e=>replace({...a,v:+e.target.value})
+    if($('cushion-height'))$('cushion-height').onchange=e=>{const h=Number(e.target.value);if(!Number.isInteger(h)||h!==0&&(h<10||h>150)){alert('Polsterhöhe: 0 oder 10 bis 150 mm.');render();return}replace({...a,cushion:h?{h}:undefined})}
     if($('insert'))$('insert').onchange=e=>{try{replace(withInsert(a,e.target.value?{id:e.target.value,v:0}:undefined))}catch(error){alert(error.message);render()}}
     if($('finish'))$('finish').onchange=e=>replace({...a,insert:{...a.insert,v:+e.target.value}})
     if($('door'))$('door').onchange=e=>replace({...a,door:e.target.value?{id:e.target.value,v:0}:undefined})
@@ -147,7 +152,8 @@ function render(){
     <div class="line"><span>${count} × ${money(v.price)}</span><b>${money(count*v.price)}</b>
     ${items.includes(item)?`<button data-row="${i}" title="Auswählen">⌖</button>`:''}</div></div>`
   }).join('')||'<small>Noch keine Artikel</small>'
-  $('total').innerHTML='<div>Gesamtpreis *<small>PDF 2024 / Shopstand je Artikel</small></div><span>'+money(report.total)+'</span>'
+  for(const part of report.customParts)$('rows').insertAdjacentHTML('beforeend',`<div class="row"><b>Sitzpolster nach Maß</b><br><small>${dimensions(part)} · Sitzhöhe ${part.seatHeight} mm · kein Katalogartikel</small><br>Preis offen, separat beschaffen</div>`)
+  $('total').innerHTML='<div>Gesamtpreis *<small>PDF 2024 / Shopstand je Artikel</small></div><span>'+money(report.total)+'</span>'+(report.customParts.length?'<small>Zuzüglich Sitzpolster · Preis offen</small>':'')
   $('prices').textContent='* Preise je Artikel datiert. Im Shop prüfen.'
   const {long,short,spacer}=report.need
   $('notes').innerHTML=`<h2>Verbindungen</h2>Lang ${long} · Kurz ${short} · Abstandhalter ${spacer}
@@ -201,6 +207,16 @@ function travel(from,to){
 }
 $('undo').onclick=()=>travel(history,future)
 $('redo').onclick=()=>travel(future,history)
+$('natural-finish').onclick=()=>{
+  const next=items.map(a=>{
+    const p=product(a)
+    if(!['box','board','base','cover'].includes(p.category))return a
+    const v=p.variants.findIndex(v=>v.color==='Fichte Natur')
+    return v>=0&&v!==a.v?{...a,v}:a
+  })
+  if(next.some((a,i)=>a!==items[i]))commit(next,selected)
+  $('saved').textContent='Korpusse und Regalbretter: Fichte Natur · Frontfarben beibehalten'
+}
 $('clear').onclick=()=>{if(items.length&&confirm('Alle Bauteile entfernen?'))commit([], -1,true)}
 $('sample').onclick=()=>{if(!items.length||confirm('Aktuellen Plan durch Beispiel ersetzen?'))commit(demo,6,true)}
 $('remove').onclick=()=>{if(selected>=0)commit(items.toSpliced(selected,1))}
@@ -285,6 +301,7 @@ function dropPosition(e){
   return candidate(e,source,-1,w/2,h/2)
 }
 function removeContent(host,kind,group){
+  if(kind==='cushion')return {...host,cushion:undefined}
   if(kind==='storage')return {...host,storage:host.storage.filter((_,i)=>i!==group)}
   if(kind==='insert')return {...host,insert:undefined}
   return {...host,door:undefined}
@@ -360,10 +377,10 @@ function jumpToItem(index){
   render()
   if(positioned(item)){
     const p=product(item),{x,w}=bounds(items)
-    scale=Math.max(.005,Math.min(.85,svg.clientWidth/(p.w+160),svg.clientHeight/(p.h+160)))
+    scale=Math.max(.005,Math.min(.85,svg.clientWidth/(p.w+160),svg.clientHeight/(visualHeight(item)+160)))
     const center=rear?2*x+w-item.x-p.w/2:item.x+p.w/2
     ox=svg.clientWidth/2-center*scale
-    oy=svg.clientHeight/2+(item.y+p.h/2)*scale
+    oy=svg.clientHeight/2+(item.y+visualHeight(item)/2)*scale
     draw()
     $('stage').scrollIntoView({block:'nearest'})
   }
@@ -556,7 +573,7 @@ function list(){
   return report.rows.map(({item,count})=>{
     const v=variant(item),p=product(item)
     return [p.name,v.color||'–',v.sku,count,money(v.price),money(v.price*count),v.checked||'PDF 2024',v.url||p.url||catalog.shop]
-  })
+  }).concat(report.customParts.map(part=>['Sitzpolster nach Maß · '+dimensions(part),'Beige','Sonderteil',1,'Preis offen','Preis offen','nicht im Katalogpreis enthalten','']))
 }
 $('csv').onclick=()=>{
   const data=[['Produkt','Farbe','Artikelnummer','Menge','Stückpreis','Gesamt','Preisstand','Shop'],...list(),['Summe','','','','',money(report.total)]]
