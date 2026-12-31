@@ -4,3 +4,9 @@ viewer.html
 
 # Private room media, saved projects and generated images
 local/
+
+# Public and desktop build output (never private project sources)
+site-dist/
+desktop-app/
+release-out/
+dist-offline/

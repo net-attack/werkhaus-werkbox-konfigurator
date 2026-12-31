@@ -1,0 +1,24 @@
+appId: org.netattack.werkboxplanner
+productName: WERKBOX Planer
+executableName: werkbox-planner
+directories:
+  app: desktop-app
+  output: release-out
+files:
+  - '**/*'
+asar: true
+artifactName: 'Werkbox-Planer-${version}-${os}-${arch}.${ext}'
+win:
+  target:
+    - target: portable
+      arch: [x64]
+  signAndEditExecutable: false
+linux:
+  target:
+    - target: AppImage
+      arch: [x64]
+    - target: tar.gz
+      arch: [x64]
+  category: Graphics
+  synopsis: Independent WERKBOX shelf planner
+publish: null

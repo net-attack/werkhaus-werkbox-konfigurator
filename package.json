@@ -4,17 +4,27 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 127.0.0.1",
-    "test": "node --test",
+    "test": "node --test test/*.test.js",
     "build": "vite build",
-    "prices": "node refresh.js",
-    "audit:catalog": "node audit-catalog.js",
-    "audit:drawings": "node audit-drawings.js"
+    "prices": "node scripts/refresh.mjs",
+    "audit:catalog": "node scripts/audit-catalog.mjs",
+    "audit:drawings": "node scripts/audit-drawings.mjs",
+    "build:offline": "node scripts/offline.mjs",
+    "build:site": "node scripts/build-site.mjs",
+    "desktop:prepare": "npm run build:offline && node scripts/prepare-desktop.mjs",
+    "desktop:pack": "electron-builder --config electron-builder.yml --publish never"
   },
   "dependencies": {
+    "fflate": "^0.8.4",
     "three": "^0.180.0"
   },
   "devDependencies": {
+    "electron": "^45.8.3",
+    "electron-builder": "^26.18.0",
+    "marked": "^18.4.5",
     "vite": "^7.2.0"
   },
-  "license": "GPL-3.0-only"
+  "license": "GPL-3.0-only",
+  "version": "0.1.0",
+  "description": "Independent local-first WERKBOX shelf planner"
 }

@@ -3,14 +3,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Regalplaner · WERKBOX</title>
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/src/styles/main.css">
 <header><svg width="30" height="32" viewBox="0 0 30 32" fill="none" stroke="#182921" stroke-width="2"><path d="M2 8 15 1 28 8V24L15 31 2 24Z M2 8 15 15 28 8M15 15V31M9 12V20L15 23 22 20V12"/></svg>
 <strong>WERKBOX <span>Regalplaner</span></strong><small>Inoffiziell</small>
-<div class="space"></div><button id="sample">Beispiel laden</button><button id="natural-finish" title="Alle Korpusse und Regalbretter auf Fichte Natur umstellen; Frontfarben bleiben erhalten">Korpusse natur</button><span id="saved" role="status">Browserablage bereit</span>
-<button id="open">Projekt laden</button><input id="file" type="file" accept=".json" hidden>
-<button id="save">Projekt speichern</button><button id="clear">Leeren</button></header>
+<div class="space"></div><button id="sample">Beispiel laden</button><span id="saved" role="status">Browserablage bereit</span>
+<button id="open">Projekt laden</button><input id="file" type="file" accept=".json,.werkprojekt,.werkraum,.zip" hidden>
+<button id="save">Projekt speichern</button><details id="file-tools"><summary>Dateioptionen</summary><div><button id="room-open">Raum laden</button><button id="room-save">Raum speichern</button><button id="furniture-open">Möbelgruppe hinzuladen</button><button id="furniture-save">Möbelgruppe speichern</button><button id="space-save">Gesamtprojekt speichern</button><input id="room-file" type="file" accept=".werkraum,.werkprojekt,.zip" hidden><input id="furniture-file" type="file" accept=".json,.werkbox" multiple hidden></div></details><button id="clear">Leeren</button></header>
 <main>
-<aside id="left" aria-label="Bauteilkatalog und Einkaufsliste">
+<aside id="left" aria-label="Planungsbibliothek"><div id="room-library" hidden></div><div id="decoration-library" hidden></div>
 <section><h2>Bauteilkatalog</h2><input id="query" placeholder="Name oder Artikelnummer suchen" type="search">
 <select id="category" aria-label="Kategorie"></select><small id="catalog-status"></small></section>
 <div id="library"></div>
@@ -20,12 +20,12 @@
 
 </aside>
 <article>
-<nav><button id="panels" aria-expanded="true" aria-controls="left right">Seitenleisten ausblenden</button><button id="flat" class="active">2D</button><button id="solid">3D</button><button id="rear-plan">Rückansicht</button><button id="hardware-toggle" hidden aria-pressed="true">Verbinder</button>
+<div id="workflow-steps" hidden role="navigation" aria-label="Optionale Raumwerkzeuge"><button id="workflow-room">Raum</button><button id="workflow-furniture">Möbel im Raum</button><button id="workflow-decoration">Deko & Rendern</button><button id="return-builder">Zur Regalplanung</button></div><nav><button id="panels" aria-expanded="true" aria-controls="left right">Seitenleisten ausblenden</button><button id="flat" class="active">2D</button><button id="solid">3D</button><button id="rear-plan">Rückansicht</button><details id="workspace-tools"><summary>Mehr</summary><div><button id="open-room-addon">Raumplanung öffnen</button><button id="room-mode" aria-pressed="false">Möbel im Raum platzieren</button><button id="open-survey-addon">Aufmaß vor Ort</button><button id="measurement-mode" aria-pressed="false">Technische Ansichten</button><button id="open-decoration-addon">Deko & Rendern</button><button id="natural-finish" title="Korpusse und Regalbretter auf Fichte Natur umstellen">Korpusse natur</button><button id="room-photo-button">Hintergrundfoto laden</button></div></details><button id="hardware-toggle" hidden aria-pressed="true">Verbinder</button>
 <div class="space"></div>
 <div id="edit"><button id="undo" title="Rückgängig">↶</button><button id="redo" title="Wiederholen">↷</button>
 <button id="duplicate">Duplizieren</button><button id="remove">Löschen</button></div>
 <div id="views" hidden><button data-mode="front">Vorne</button><button data-mode="back">Hinten</button><button data-mode="side">Seite</button><button data-mode="iso">Iso</button><button data-mode="projection">Orthogonal</button></div>
-<button id="room-photo-button">Raumfoto</button><input id="room-photo-file" type="file" accept="image/*" hidden><button id="room-photo-clear" hidden>Foto entfernen</button><button id="full" title="Vollbild">⛶</button></nav>
+<input id="room-photo-file" type="file" accept="image/*" hidden><button id="room-photo-clear" hidden>Foto entfernen</button><button id="full" title="Vollbild">⛶</button></nav>
 <div id="render-controls" hidden>
 <label>Darstellung<select id="render-quality"><option value="interactive">Interaktiv</option><option value="studio">Studiorender</option></select></label>
 <label>Bildbreite<select id="render-width"><option value="1024">1024 px</option><option value="2048" selected>2048 px</option><option value="4096">4096 px</option></select></label>
@@ -35,6 +35,7 @@
 <div id="stage">
 <img id="room-photo-layer" alt="Lokales Raumfoto als visuelle Referenz" hidden>
 <svg id="drawing" width="100%" height="100%"></svg><canvas hidden></canvas>
+<div id="room-planner" hidden></div><div id="measurement-grid" hidden></div>
 <div id="empty"><b>Dein Regal beginnt hier</b><br>Bauteil anklicken oder hierher ziehen</div>
 <div id="connection-legend" hidden><span class="legend-long">Lang</span><span class="legend-short">Kurz</span><span class="legend-spacer">Abstandhalter</span><small>Schematisch · kein Bohrplan</small></div><div id="drop-status" role="status" hidden></div>
 <div id="zoom"><span id="scale"></span><button id="minus">−</button><button id="plus">+</button><button id="fit">Einpassen</button></div>
@@ -43,7 +44,7 @@
 </article>
 <aside id="right" aria-label="Konfiguration">
 <section class="tree-section"><h2>Konfiguration</h2><div id="project-tree"></div><small>Einsätze aus dem Katalog auf Boxen ziehen · Inhalt im Baum verschieben</small></section>
-<section id="properties"></section><section id="notes"></section>
+<section id="field-survey-fields" hidden></section><section id="decoration-fields" hidden></section><section id="room-group-fields" hidden></section><section id="measurement-fields" hidden></section><section id="properties"></section><section id="notes"></section>
 </aside></main>
-<script type="module" src="/main.js"></script>
+<script type="module" src="/src/main.js"></script>
 </html>
