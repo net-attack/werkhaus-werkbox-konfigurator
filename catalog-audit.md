@@ -2,19 +2,19 @@
 
 Generated with `npm run audit:catalog`. This is a local catalog inventory, not a claim that the manufacturer publishes no further information. No shop request is made by this command.
 
-A selectable product requires positive integer outer width, height and depth in millimeters plus a schematic illustration and no unresolved dimensional conflict. Compartment sizes do not substitute for outer dimensions. Insert diagrams require a known compatible box. Existing project items and automatically calculated connectors remain in plans and shopping exports even when excluded from new selections.
+A selectable product requires positive integer outer width, height and depth in millimeters plus a schematic illustration and no unresolved dimensional conflict. Compartment sizes do not substitute for outer dimensions. Insert diagrams require a known compatible box. Unpositioned top-level list-only entries are removed from loaded projects. Automatically calculated connectors remain in plans and shopping exports. Products also require supported visible placement or a compatible host.
 
-Current inventory: **68 of 112 products selectable; 44 excluded**.
+Current inventory: **47 of 112 products selectable; 65 excluded**.
 
 | Category | Total | Selectable | Missing outer dimensions | No schematic |
 | --- | ---: | ---: | ---: | ---: |
 | box | 17 | 17 | 0 | 0 |
 | hardware | 6 | 0 | 6 | 6 |
-| extra | 25 | 12 | 12 | 12 |
+| extra | 25 | 0 | 12 | 12 |
 | base | 1 | 1 | 0 | 0 |
 | board | 9 | 7 | 2 | 2 |
-| cover | 3 | 2 | 1 | 1 |
-| insert | 51 | 29 | 21 | 6 |
+| cover | 3 | 0 | 1 | 1 |
+| insert | 51 | 22 | 21 | 6 |
 
 ## Products with missing information
 
@@ -22,28 +22,42 @@ Dimension keys: w = width, h = height, d = depth. A compatible-box sketch counts
 
 | ID | Product | Missing outer dimensions | Schematic | Other measurements | Review | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| wh5010 | Verbinderset (1 kurz + 1 lang) | w, h, d | missing | — | — | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/boxen/werkbox-verbinder-set.html) |
-| wh6357 | 5er-Verbinderset (5 kurz + 5 lang) | w, h, d | missing | — | — | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/verbinderset-5er-holzkisten.html) |
-| wh6302 | 10er-Set Verbinder kurz | w, h, d | missing | — | — | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/10er-verbinderset-kurz.html) |
-| wh6301 | 10er-Set Verbinder lang | w, h, d | missing | — | — | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/10er-verbinderset-lang.html) |
-| wh5112 | 2er-Set Abstandhalter | w, h, d | missing | — | — | [Product page](https://www.werkhaus.de/shop/wohnen/regale/2er-set-abstandshalter.html) |
-| wh5101 | 10er-Set Abstandhalter | w, h, d | missing | — | — | [Product page](https://www.werkhaus.de/shop/moebel/regale/10er-set-abstandshalter.html) |
+| wh5010 | Verbinderset (1 kurz + 1 lang) | w, h, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/boxen/werkbox-verbinder-set.html) |
+| wh6357 | 5er-Verbinderset (5 kurz + 5 lang) | w, h, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/verbinderset-5er-holzkisten.html) |
+| wh6302 | 10er-Set Verbinder kurz | w, h, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/10er-verbinderset-kurz.html) |
+| wh6301 | 10er-Set Verbinder lang | w, h, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/10er-verbinderset-lang.html) |
+| wh5112 | 2er-Set Abstandhalter | w, h, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/wohnen/regale/2er-set-abstandshalter.html) |
+| wh5101 | 10er-Set Abstandhalter | w, h, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/moebel/regale/10er-set-abstandshalter.html) |
+| wh5109 | 2er Sockel | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/wohnen/sockel-html.html) |
+| wh5111 | 3er Sockel | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/wohnen/regal-sockel-html.html) |
+| wh6313 | 2er Rollboden | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/rollboden-rollregale.html) |
+| wh6314 | 3er Rollboden | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/rollboden-rollregale.html) |
 | wb8530 | Rollhocker-Set | none | available | — | Published kit dimensions do not unambiguously describe the completed rolling stool. | [Product page](https://www.werkhaus.de/shop/werkbox-rollhocker-set.html) |
-| wh6297 | 4er-Set Tente-Rollen Ø 50 mm (Höhe 7 cm)– | w, d | missing | — | — | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-Set-Tente-Rollen-50.html) |
-| wh6298 | 4er-Set Tente-Rollen Ø 75 mm (Höhe 10 cm)– | w, d | missing | — | — | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-Set-Tente-Rollen-75.html) |
-| wh6299 | 4er-Set Tente-Rollen Ø 125 mm (Höhe 15,5 cm)– | w, d | missing | — | — | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-set-tente-rollen-125.html) |
-| wh5098 | Couchtisch-Set WERKBOX | h | missing | — | — | [Product page](https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=36) |
-| wh6328 | Steckablage WERKBOX | h, d | missing | — | — | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/boxen/werkbox-steckablage.html) |
-| wh6296 | 5er-Set Klemmen | w, h, d | missing | — | — | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/5er-set-klemmen.html) |
-| wh6326 | Kleiderstange kurz 25,5 cm | h, d | missing | — | — | [Product page](https://www.werkhaus.de/shop/kleiderstange-garderobe-kurz.html) |
-| wh6327 | Kleiderstange lang 55,5 cm | h, d | missing | — | — | [Product page](https://www.werkhaus.de/shop/kleiderstange-garderobe-lang.html) |
-| wh5164 | 4er-Set Möbelfüße 20 cm | w, d | missing | — | — | [Product page](https://www.werkhaus.de/shop/moebelfuesse-schwarz-holz-anschrauben.html) |
-| wh5165 | 4er-Set Möbelfüße 40 cm | w, h, d | missing | — | — | [Product page](https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=49) |
-| wh6340 | 2er-Set Schaniere | d | missing | — | — | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/regalzubehoer-scharniere.html) |
-| wh6464 | Katzenbett | w, h, d | missing | — | — | [Product page](https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4) |
-| wh5151 | 1er Regalboden BÜCHER | h | missing | — | — | [Product page](https://www.werkhaus.de/shop/regalboden-buecherregal-naturholz.html) |
-| wh5170 | 4er Regalboden BÜCHER | h | missing | — | — | [Product page](https://www.werkhaus.de/shop/regalboden-buecherregal-naturholz.html) |
-| wh6358 | Eckregal Deckplatte | h, d | missing | — | — | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/eckregal-deckplatte.html) |
+| wh6297 | 4er-Set Tente-Rollen Ø 50 mm (Höhe 7 cm)– | w, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-Set-Tente-Rollen-50.html) |
+| wh6298 | 4er-Set Tente-Rollen Ø 75 mm (Höhe 10 cm)– | w, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-Set-Tente-Rollen-75.html) |
+| wh6299 | 4er-Set Tente-Rollen Ø 125 mm (Höhe 15,5 cm)– | w, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-set-tente-rollen-125.html) |
+| wh5098 | Couchtisch-Set WERKBOX | h | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=36) |
+| wh5096 | Schreibtisch-Set (inkl. 4 WERKBOXEN) | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/schreibtisch-set-fichte-grau.html) |
+| wh5160 | Eckschreibtisch-Platte | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/eckschreibtisch-werkbox.html) |
+| wh5147 | [PRAK]TISCH – kleiner Anbau-Schreibtisch | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/wohnen/schreibtisch/schreibtisch-klein.html) |
+| wh6328 | Steckablage WERKBOX | h, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/boxen/werkbox-steckablage.html) |
+| wh5117 | Offene Rückwand WERKBOX | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/werkbox-offene-rueckwand.html) |
+| wh6330 | Hakenleiste | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/Hakenleiste.html) |
+| wh6296 | 5er-Set Klemmen | w, h, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/5er-set-klemmen.html) |
+| wh6326 | Kleiderstange kurz 25,5 cm | h, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/kleiderstange-garderobe-kurz.html) |
+| wh6327 | Kleiderstange lang 55,5 cm | h, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/kleiderstange-garderobe-lang.html) |
+| wh5164 | 4er-Set Möbelfüße 20 cm | w, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/moebelfuesse-schwarz-holz-anschrauben.html) |
+| wh5165 | 4er-Set Möbelfüße 40 cm | w, h, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=49) |
+| wh5149 | 1er Solitär-Sockel | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/regalsockel-solitaer-grau.html) |
+| wh6340 | 2er-Set Schaniere | d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/regalzubehoer-scharniere.html) |
+| wh6337 | WERKBOX Wandhalterung | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/werkbox-wandhalterung.html) |
+| wh6341 | 3er-Set Bügel | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/moebel/kleiderschrank/kleiderbuegel-garderobe.html) |
+| wh6464 | Katzenbett | w, h, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4) |
+| wh5151 | 1er Regalboden BÜCHER | h | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/regalboden-buecherregal-naturholz.html) |
+| wh5170 | 4er Regalboden BÜCHER | h | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/regalboden-buecherregal-naturholz.html) |
+| wh6309 | ECKE-Deckplatte | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/werkbox-ecke-deckplatte.html) |
+| wh5145 | KONVEX-Deckplatte | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/konvex-deckplatte-fg.html) |
+| wh6358 | Eckregal Deckplatte | h, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/eckregal-deckplatte.html) |
 | wb8563 | 3er-Einsatz quer | w, h, d | available | compartment sizes recorded | — | [Product page](https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-3er-quer.html) |
 | wb8564 | 4er-Einsatz quer | w, h, d | available | compartment sizes recorded | — | [Product page](https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-4er-quer-3573.html) |
 | wb8560 | 3er-Einsatz längs | w, h, d | available | compartment sizes recorded | — | [Product page](https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-3er-laengs-3576.html) |
@@ -55,16 +69,23 @@ Dimension keys: w = width, h = height, d = depth. A compatible-box sketch counts
 | wb8574 | Tür PET | d | available | — | — | [Product page](https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Tuer-PET-3596.html) |
 | wb8573 | Tür Birke | d | available | — | — | [Product page](https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Tuer-Birke-3595.html) |
 | wb8531 | Papierkorb Einsatz | w, h, d | available | — | — | [Product page](https://www.werkhaus.de/shop/regaleinsatz-papierkorb.html) |
-| wb8598 | Sorter 1x5 Trapez | w, h, d | missing | — | — | not recorded |
+| wb8598 | Sorter 1x5 Trapez | w, h, d | missing | — | No supported visible placement or compatible host | not recorded |
 | wb8558 | WERKBOX 2.1 Schublade 1x3 MDF (A3) | w, h, d | available | — | — | [Product page](https://www.werkhaus.de/shop/neuheiten/-a3-schublade-1x3-mdf-html.html) |
 | wb8577 | WERKBOX 2.1 Tür MDF | d | available | — | — | [Product page](https://www.werkhaus.de/shop/tuer-holzkiste-regalsystem.html) |
 | wb8581 | WERKBOX BÜCHER 2er-Einsatz quer | w, h, d | available | compartment sizes recorded | — | [Product page](https://www.werkhaus.de/shop/regaleinsatz-holzkiste-buecher.html) |
 | wb8586 | WERKBOX BÜCHER 3er-Einsatz quer | w, h | available | compartment sizes recorded | Published insert envelope conflicts with the regular box or compartment sizes; confirm with manufacturer. | [Product page](https://www.werkhaus.de/shop/regaleinsatz-drei-faecher.html) |
-| wb8585 | Gewürzregal-Einsatz | w, h, d | missing | — | — | not recorded |
-| wb8583 | Lagerbox groß 2er-Pack | w, d | missing | — | — | [Product page](https://www.werkhaus.de/shop/stapelbare-lagerbox-holz.html) |
-| wb8514 | Lagerkiste | w, h, d | missing | — | — | not recorded |
-| wb8550 | Stapelbox Knick | w, h, d | missing | — | — | not recorded |
-| son8687 | Sortierturm breit | w, h, d | missing | — | — | not recorded |
+| wb8541 | Sortierbox 2x2 | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/sortierbox-holz-faecher.html) |
+| wb8585 | Gewürzregal-Einsatz | w, h, d | missing | — | No supported visible placement or compatible host | not recorded |
+| wb8582 | Lagerbox klein 2er-Pack | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/stapelbare-lagerboxen-klein.html) |
+| wb8583 | Lagerbox groß 2er-Pack | w, d | missing | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/stapelbare-lagerbox-holz.html) |
+| son1069 | Briefablage stapelbar 4er-Set | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/briefablagen-set-regale.html) |
+| wb8514 | Lagerkiste | w, h, d | missing | — | No supported visible placement or compatible host | not recorded |
+| wb8597 | Deckel für Aufbewahrungsboxen | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/deckel-fuer-aufbewahrungsboxen.html) |
+| wb8550 | Stapelbox Knick | w, h, d | missing | — | No supported visible placement or compatible host | not recorded |
+| wb8578 | Lagerbox 1x1 | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/grosse-lagerbox-stapelbar.html) |
+| son8584 | Sortierturm | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/sortierturm-stifthalter-stapelbar.html) |
+| son8687 | Sortierturm breit | w, h, d | missing | — | No supported visible placement or compatible host | not recorded |
+| wb8613 | Kiste halbhoch | none | available | — | No supported visible placement or compatible host | [Product page](https://www.werkhaus.de/shop/regalkiste-halbhoch.html) |
 | wb8562 | 2er-Einsatz quer | w, h, d | available | compartment sizes recorded | — | [Product page](https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/werkbox-modul-einsatz-2er-quer.html) |
 
 ## Selectable products
@@ -88,19 +109,7 @@ Dimension keys: w = width, h = height, d = depth. A compatible-box sketch counts
 | wh5158 | WERKBOX ECKREGAL | 635 × 385 × 385 |
 | wh5115 | WERKBOX PULT-AUFSATZ | 500 × 390 × 360 |
 | wh5119 | WERKBOX HOCKER | 300 × 460 × 360 |
-| wh5109 | 2er Sockel | 555 × 100 × 345 |
-| wh5111 | 3er Sockel | 855 × 100 × 345 |
 | wh6360 | 1er-Regalsockel / 2er-Set | 285 × 25 × 360 |
-| wh6313 | 2er Rollboden | 588 × 12 × 361 |
-| wh6314 | 3er Rollboden | 885 × 12 × 361 |
-| wh5096 | Schreibtisch-Set (inkl. 4 WERKBOXEN) | 1200 × 808 × 560 |
-| wh5160 | Eckschreibtisch-Platte | 1090 × 15 × 1090 |
-| wh5147 | [PRAK]TISCH – kleiner Anbau-Schreibtisch | 1170 × 800 × 360 |
-| wh5117 | Offene Rückwand WERKBOX | 300 × 385 × 15 |
-| wh6330 | Hakenleiste | 50 × 255 × 63 |
-| wh5149 | 1er Solitär-Sockel | 440 × 270 × 285 |
-| wh6337 | WERKBOX Wandhalterung | 870 × 12 × 100 |
-| wh6341 | 3er-Set Bügel | 400 × 195 × 5 |
 | wh6303 | 1er Regalboden | 300 × 15 × 361 |
 | wh5086 | 2er Regalboden | 600 × 15 × 361 |
 | wh6344 | 2,5er Regalboden | 750 × 15 × 361 |
@@ -108,8 +117,6 @@ Dimension keys: w = width, h = height, d = depth. A compatible-box sketch counts
 | wh5094 | 4er Regalboden | 1200 × 15 × 361 |
 | wh6305 | 5er Regalboden | 1500 × 15 × 361 |
 | wh6307 | 6er Regalboden | 1800 × 15 × 361 |
-| wh6309 | ECKE-Deckplatte | 360 × 15 × 360 |
-| wh5145 | KONVEX-Deckplatte | 300 × 15 × 360 |
 | wb8567 | Kreuz-Einsatz | 255 × 340 × 335 |
 | wb8566 | Einsatz 2x3 | 255 × 335 × 335 |
 | wb8526 | Schublade 2x3 MDF | 255 × 340 × 335 |
@@ -124,20 +131,13 @@ Dimension keys: w = width, h = height, d = depth. A compatible-box sketch counts
 | son8519 | Sorter 1x9 | 253 × 338 × 338 |
 | wb8559 | WERKBOX 2.1 3er-Einsatz quer (A3) | 555 × 340 × 335 |
 | wb8568 | WERKBOX 2.1 Sorter 1x5 quer (A3) | 555 × 340 × 335 |
-| wb8541 | Sortierbox 2x2 | 240 × 340 × 170 |
 | wb8581set | 2er-Set Ordnungsbox WERKBOX BÜCHER | 240 × 160 × 170 |
-| wb8582 | Lagerbox klein 2er-Pack | 240 × 150 × 200 |
-| son1069 | Briefablage stapelbar 4er-Set | 240 × 80 × 340 |
 | wb8513 | Tütchen-Sortierbox klein | 95 × 115 × 335 |
 | wb8512 | Tütchen/Postkarten-Sortierbox groß | 160 × 165 × 335 |
 | wb8589 | Stapelbare Aufbewahrungsbox niedrig | 255 × 90 × 335 |
 | wb8590 | Aufbewahrungsbox mit PET-Fenster | 255 × 170 × 335 |
-| wb8597 | Deckel für Aufbewahrungsboxen | 255 × 3 × 335 |
-| wb8578 | Lagerbox 1x1 | 255 × 315 × 360 |
-| son8584 | Sortierturm | 125 × 320 × 180 |
 | wb8520 | Kiste 1x1 | 255 × 340 × 335 |
 | wb8599 | Kiste 2.1 | 555 × 340 × 335 |
-| wb8613 | Kiste halbhoch | 250 × 145 × 335 |
 | wb8579 | 2er-Einsatz quer für Tür | 255 × 340 × 310 |
 
 ## Research coverage

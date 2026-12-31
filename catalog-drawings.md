@@ -31,31 +31,31 @@ Catalog photographs and the 2027 PDF reference images are held outside the repos
 | wh6301 | 10er-Set Verbinder lang | withheld | No drawing | [Product](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/10er-verbinderset-lang.html) |
 | wh5112 | 2er-Set Abstandhalter | withheld | No drawing | [Product](https://www.werkhaus.de/shop/wohnen/regale/2er-set-abstandshalter.html) |
 | wh5101 | 10er-Set Abstandhalter | withheld | No drawing | [Product](https://www.werkhaus.de/shop/moebel/regale/10er-set-abstandshalter.html) |
-| wh5109 | 2er Sockel | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/sockel_stapelkiste_2er_macchiato_500px.jpg) |
-| wh5111 | 3er Sockel | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/sockel_stapelkiste_3er_macchiato_500px.jpg) |
+| wh5109 | 2er Sockel | withheld | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/sockel_stapelkiste_2er_macchiato_500px.jpg) |
+| wh5111 | 3er Sockel | withheld | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/sockel_stapelkiste_3er_macchiato_500px.jpg) |
 | wh6360 | 1er-Regalsockel / 2er-Set | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/regalsockel-hoehenausgleich-verstellfuesse-regalsystem-werkbox.jpg) |
-| wh6313 | 2er Rollboden | available | Envelope sketch | [Product](https://www.werkhaus.de/shop/rollboden-rollregale.html) |
-| wh6314 | 3er Rollboden | available | Envelope sketch | [Product](https://www.werkhaus.de/shop/rollboden-rollregale.html) |
+| wh6313 | 2er Rollboden | withheld | Envelope sketch | [Product](https://www.werkhaus.de/shop/rollboden-rollregale.html) |
+| wh6314 | 3er Rollboden | withheld | Envelope sketch | [Product](https://www.werkhaus.de/shop/rollboden-rollregale.html) |
 | wb8530 | Rollhocker-Set | withheld | Envelope sketch | [Product](https://www.werkhaus.de/shop/werkbox-rollhocker-set.html) |
 | wh6297 | 4er-Set Tente-Rollen Ø 50 mm (Höhe 7 cm)– | withheld | No drawing | [Product](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-Set-Tente-Rollen-50.html) |
 | wh6298 | 4er-Set Tente-Rollen Ø 75 mm (Höhe 10 cm)– | withheld | No drawing | [Product](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-Set-Tente-Rollen-75.html) |
 | wh6299 | 4er-Set Tente-Rollen Ø 125 mm (Höhe 15,5 cm)– | withheld | No drawing | [Product](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-set-tente-rollen-125.html) |
 | wh5098 | Couchtisch-Set WERKBOX | withheld | No drawing | [Product](https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=36) |
-| wh5096 | Schreibtisch-Set (inkl. 4 WERKBOXEN) | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/schreibtisch-mit-holzkisten-ablage-wh5096set.jpg) |
-| wh5160 | Eckschreibtisch-Platte | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/eckschreibtisch-platte-werkbox-holzkiste.jpg) |
-| wh5147 | [PRAK]TISCH – kleiner Anbau-Schreibtisch | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/schreibtisch-werkbox-holz-wh5147.jpg) |
+| wh5096 | Schreibtisch-Set (inkl. 4 WERKBOXEN) | withheld | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/schreibtisch-mit-holzkisten-ablage-wh5096set.jpg) |
+| wh5160 | Eckschreibtisch-Platte | withheld | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/eckschreibtisch-platte-werkbox-holzkiste.jpg) |
+| wh5147 | [PRAK]TISCH – kleiner Anbau-Schreibtisch | withheld | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/schreibtisch-werkbox-holz-wh5147.jpg) |
 | wh6328 | Steckablage WERKBOX | withheld | No drawing | [Product](https://www.werkhaus.de/shop/werkbox-regalsystem/boxen/werkbox-steckablage.html) |
-| wh5117 | Offene Rückwand WERKBOX | available | Structured schematic | [Product](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/werkbox-offene-rueckwand.html) |
-| wh6330 | Hakenleiste | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/hakenleiste-holz-haken-anschrauben-wh6330.jpg) |
+| wh5117 | Offene Rückwand WERKBOX | withheld | Structured schematic | [Product](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/werkbox-offene-rueckwand.html) |
+| wh6330 | Hakenleiste | withheld | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/hakenleiste-holz-haken-anschrauben-wh6330.jpg) |
 | wh6296 | 5er-Set Klemmen | withheld | No drawing | [Product](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/5er-set-klemmen.html) |
 | wh6326 | Kleiderstange kurz 25,5 cm | withheld | No drawing | [Product](https://www.werkhaus.de/shop/kleiderstange-garderobe-kurz.html) |
 | wh6327 | Kleiderstange lang 55,5 cm | withheld | No drawing | [Product](https://www.werkhaus.de/shop/kleiderstange-garderobe-lang.html) |
 | wh5164 | 4er-Set Möbelfüße 20 cm | withheld | No drawing | [Product](https://www.werkhaus.de/shop/moebelfuesse-schwarz-holz-anschrauben.html) |
 | wh5165 | 4er-Set Möbelfüße 40 cm | withheld | No drawing | [Product](https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=49) |
-| wh5149 | 1er Solitär-Sockel | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/WH_5149_frontal.jpg) |
+| wh5149 | 1er Solitär-Sockel | withheld | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/WH_5149_frontal.jpg) |
 | wh6340 | 2er-Set Schaniere | withheld | No drawing | [Product](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/regalzubehoer-scharniere.html) |
-| wh6337 | WERKBOX Wandhalterung | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/wandhalterung-holzkisten-wandregal-schwebend-wh6337.jpg) |
-| wh6341 | 3er-Set Bügel | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/kleiderbuegel-design-holz-wh6341.jpg) |
+| wh6337 | WERKBOX Wandhalterung | withheld | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/wandhalterung-holzkisten-wandregal-schwebend-wh6337.jpg) |
+| wh6341 | 3er-Set Bügel | withheld | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/kleiderbuegel-design-holz-wh6341.jpg) |
 | wh6464 | Katzenbett | withheld | No drawing | [Product](https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4) |
 | wh6303 | 1er Regalboden | available | Dimensioned board | [Product](https://www.werkhaus.de/shop/wohnen/regalsystem-regalboden.html) |
 | wh5086 | 2er Regalboden | available | Dimensioned board | [Product](https://www.werkhaus.de/shop/wohnen/regalsystem-regalboden.html) |
@@ -66,8 +66,8 @@ Catalog photographs and the 2027 PDF reference images are held outside the repos
 | wh6307 | 6er Regalboden | available | Dimensioned board | [Product](https://www.werkhaus.de/shop/wohnen/regalsystem-regalboden.html) |
 | wh5151 | 1er Regalboden BÜCHER | withheld | Dimensioned board | [Product](https://www.werkhaus.de/shop/regalboden-buecherregal-naturholz.html) |
 | wh5170 | 4er Regalboden BÜCHER | withheld | Dimensioned board | [Product](https://www.werkhaus.de/shop/regalboden-buecherregal-naturholz.html) |
-| wh6309 | ECKE-Deckplatte | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/wh6309.jpg) |
-| wh5145 | KONVEX-Deckplatte | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/WH_5145_WB_KONVEX_Deckplatte.jpg) |
+| wh6309 | ECKE-Deckplatte | withheld | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/wh6309.jpg) |
+| wh5145 | KONVEX-Deckplatte | withheld | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/WH_5145_WB_KONVEX_Deckplatte.jpg) |
 | wh6358 | Eckregal Deckplatte | withheld | No drawing | [Product](https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/eckregal-deckplatte.html) |
 | wb8563 | 3er-Einsatz quer | withheld | Generic schematic | [Product](https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-3er-quer.html) |
 | wb8564 | 4er-Einsatz quer | withheld | Generic schematic | [Product](https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-4er-quer-3573.html) |
@@ -99,25 +99,25 @@ Catalog photographs and the 2027 PDF reference images are held outside the repos
 | wb8568 | WERKBOX 2.1 Sorter 1x5 quer (A3) | available | Structured schematic | [Product](https://www.werkhaus.de/shop/regaleinsatz-a3-fach.html) |
 | wb8581 | WERKBOX BÜCHER 2er-Einsatz quer | withheld | Generic schematic | [Product](https://www.werkhaus.de/shop/regaleinsatz-holzkiste-buecher.html) |
 | wb8586 | WERKBOX BÜCHER 3er-Einsatz quer | withheld | Generic schematic | [Product](https://www.werkhaus.de/shop/regaleinsatz-drei-faecher.html) |
-| wb8541 | Sortierbox 2x2 | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/sortierbox-regaleinsatz-holzbox-faecher-werkhaus.jpg) |
+| wb8541 | Sortierbox 2x2 | withheld | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/sortierbox-regaleinsatz-holzbox-faecher-werkhaus.jpg) |
 | wb8581set | 2er-Set Ordnungsbox WERKBOX BÜCHER | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/ordnungsboxen-holz-modern-grau-werkhaus.jpg) |
 | wb8585 | Gewürzregal-Einsatz | withheld | No drawing | source not recorded |
-| wb8582 | Lagerbox klein 2er-Pack | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/lagerboxen-system-klein-kombinierbar-haushaltsaufbewahrung.jpg) |
+| wb8582 | Lagerbox klein 2er-Pack | withheld | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/lagerboxen-system-klein-kombinierbar-haushaltsaufbewahrung.jpg) |
 | wb8583 | Lagerbox groß 2er-Pack | withheld | No drawing | [Product](https://www.werkhaus.de/shop/stapelbare-lagerbox-holz.html) |
-| son1069 | Briefablage stapelbar 4er-Set | available | Structured schematic | [Product](https://www.werkhaus.de/shop/briefablagen-set-regale.html) |
+| son1069 | Briefablage stapelbar 4er-Set | withheld | Structured schematic | [Product](https://www.werkhaus.de/shop/briefablagen-set-regale.html) |
 | wb8513 | Tütchen-Sortierbox klein | available | Photo-based open storage box | [Product](https://www.werkhaus.de/shop/sortierbox-aufbewahrung-regal.html) |
 | wb8512 | Tütchen/Postkarten-Sortierbox groß | available | Photo-based open storage box | [Product](https://www.werkhaus.de/shop/postkarten-und-tuetchen-sortierbox.html) |
 | wb8514 | Lagerkiste | withheld | No drawing | source not recorded |
 | wb8589 | Stapelbare Aufbewahrungsbox niedrig | available | Photo-based open storage box | [Product](https://www.werkhaus.de/shop/aufbewahrungsbox-stapelbar-niedrig.html) |
 | wb8590 | Aufbewahrungsbox mit PET-Fenster | available | Photo-based open storage box | [Product](https://www.werkhaus.de/shop/aufbewahrungsbox-transparent.html) |
-| wb8597 | Deckel für Aufbewahrungsboxen | available | Envelope sketch | [Product](https://www.werkhaus.de/shop/deckel-fuer-aufbewahrungsboxen.html) |
+| wb8597 | Deckel für Aufbewahrungsboxen | withheld | Envelope sketch | [Product](https://www.werkhaus.de/shop/deckel-fuer-aufbewahrungsboxen.html) |
 | wb8550 | Stapelbox Knick | withheld | No drawing | source not recorded |
-| wb8578 | Lagerbox 1x1 | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/grosse-sichtlagerkaesten-lagerbox-modern-werkhaus.jpg) |
-| son8584 | Sortierturm | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/sortierturm-stapelbare-faecher-stifthalter-werkhaus.jpg) |
+| wb8578 | Lagerbox 1x1 | withheld | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/grosse-sichtlagerkaesten-lagerbox-modern-werkhaus.jpg) |
+| son8584 | Sortierturm | withheld | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/sortierturm-stapelbare-faecher-stifthalter-werkhaus.jpg) |
 | son8687 | Sortierturm breit | withheld | No drawing | source not recorded |
 | wb8520 | Kiste 1x1 | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/kiste-regale-spielzeugkiste.jpg) |
 | wb8599 | Kiste 2.1 | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/WB_8599_alle_Farben_500px.jpg) |
-| wb8613 | Kiste halbhoch | available | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/WB_8613_alle_Farben_500px.jpg) |
+| wb8613 | Kiste halbhoch | withheld | Photo-based custom shape | [Photo](https://www.werkhaus.de/shop/images/product_images/original_images/WB_8613_alle_Farben_500px.jpg) |
 | wb8562 | 2er-Einsatz quer | withheld | Generic schematic | [Product](https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/werkbox-modul-einsatz-2er-quer.html) |
 | wb8579 | 2er-Einsatz quer für Tür | available | Structured schematic | [Product](https://www.werkhaus.de/shop/werkbox-regalsystem/module/einsatz-regaltuer.html) |
 

@@ -4,6 +4,7 @@ export const products = new Map()
 export const product = item => products.get(item.id)
 export const variant = item => product(item).variants[item.v]
 export const placeable = p => p.w && p.h && p.d && ['box','board','base'].includes(p.category)
+export const canConfigure = p => !!(placeable(p) || p.category==='insert' && (p.storageBox || p.fits?.length))
 export const hasDimensions = p => [p.w,p.h,p.d].every(n=>Number.isInteger(n) && n>0)
 export const positioned = item => item.x !== undefined
 export const right = item => item.x + product(item).w

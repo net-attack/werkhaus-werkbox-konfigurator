@@ -1,10 +1,10 @@
 import {storagePlan,maxStorage} from './storage.js'
 import {renderProjectTree} from './project-tree.js'
 import studioEnvironment from './assets/environments/studio_small_03_1k.hdr?url'
-import {readPlan,planFilename,readReviews,writePlan} from './projects.js'
+import {readPlan,planFilename,readReviews,writePlan,visiblePlan} from './projects.js'
 import offers from './offers.json'
 import catalog from './catalog.json'
-import {products,product,variant,positioned,placeable,validate,right,bounds,snap,collision,analyze,fits,canAddDoor,isDoor,withInsert,hasDimensions} from './model.js'
+import {products,product,variant,positioned,placeable,validate,right,bounds,snap,collision,analyze,fits,canAddDoor,isDoor,withInsert,hasDimensions,canConfigure} from './model.js'
 import {face,illustration,connectionMarkers,thumbnail} from './panels.js'
 
 const $=id=>document.getElementById(id)
@@ -27,6 +27,7 @@ let connectorsVisible=true,backCamera=false,environmentLoad=null,roomPhotoURL=nu
 const key='werkbox-plan-v1'
 let projectFilename='projekt.json'
 let reviewedWarnings=[],reviewedConfiguration=''
+let removedLooseCount=0
 try{
   const saved=JSON.parse(localStorage.getItem(key)||'null')
   if(saved){
@@ -44,6 +45,14 @@ try{
     localStorage.setItem(key,JSON.stringify({items,filename:projectFilename,reviews:reviewedWarnings,reviewedConfiguration}))
   }
 }catch{$('saved').textContent='Speicher nicht lesbar'}
+const visibleItems=visiblePlan(items)
+removedLooseCount=items.length-visibleItems.length
+if(removedLooseCount){
+  items=visibleItems
+  reviewedWarnings=[]
+  reviewedConfiguration=''
+  try{localStorage.setItem(key,JSON.stringify({items,filename:projectFilename}));$('saved').textContent=removedLooseCount+' lose Artikel entfernt'}catch{}
+}
 const svg=$('drawing'),canvas=document.querySelector('canvas')
 let scale=.6,ox=0,oy=0
 function fit(){
@@ -75,7 +84,7 @@ function draw(ghost){
 
 }
 
-function available(p){return hasDimensions(p) && !p.reviewRequired && !!illustration(p)}
+function available(p){return canConfigure(p) && hasDimensions(p) && !p.reviewRequired && !!illustration(p)}
 function library(){
   $('library').innerHTML=Object.entries(categories).map(([id,title])=>{
     if($('category').value && $('category').value!==id)return ''
@@ -172,6 +181,7 @@ function persist(){
 }
 function commit(next,index=-1,resize=false){
   validate(next)
+  if(next.some(a=>!positioned(a)))throw Error("Bauteile müssen im Plan platziert oder einer Box zugeordnet sein.")
   history.push(items)
   if(history.length>80)history.shift()
   future=[]
@@ -195,6 +205,7 @@ $('clear').onclick=()=>{if(items.length&&confirm('Alle Bauteile entfernen?'))com
 $('sample').onclick=()=>{if(!items.length||confirm('Aktuellen Plan durch Beispiel ersetzen?'))commit(demo,6,true)}
 $('remove').onclick=()=>{if(selected>=0)commit(items.toSpliced(selected,1))}
 function append(a){
+  if(!placeable(product(a))){alert('Einsätze und Türen bitte einer Box zuordnen: Box auswählen oder das Teil auf eine Box ziehen.');return}
   const b=bounds(items)
   if(placeable(product(a)))a={...a,x:b.x+b.w,y:a.y??0}
   commit([...items,a],items.length,true)
@@ -528,13 +539,15 @@ $('file').onchange=async e=>{
     const file=e.target.files[0]
     if(!file)return
     const data=JSON.parse(await file.text())
-    const next=readPlan(data)
+    const loaded=readPlan(data)
+    const next=visiblePlan(loaded)
+    const removed=loaded.length-next.length
     projectFilename=planFilename(data,file.name)
     commit(next,-1,true)
-    reviewedWarnings=readReviews(data)
+    reviewedWarnings=removed?[]:readReviews(data)
     reviewedConfiguration=JSON.stringify(items)
     persist()
-    $('saved').textContent='Geladen: '+file.name+' · '+items.length+' Bauteile'
+    $('saved').textContent='Geladen: '+file.name+' · '+items.length+' Bauteile'+(removed?' · '+removed+' lose Artikel entfernt':'')
   }catch{alert('Projektdatei ungültig.')}
   finally{e.target.value=''}
 }

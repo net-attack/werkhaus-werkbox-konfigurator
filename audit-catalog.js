@@ -1,5 +1,5 @@
 import {readFileSync,writeFileSync} from 'node:fs'
-import {products,hasDimensions} from './model.js'
+import {products,hasDimensions,canConfigure} from './model.js'
 import {illustration} from './panels.js'
 
 const auditCatalog=JSON.parse(readFileSync('catalog.json','utf8'))
@@ -9,8 +9,8 @@ const auditRows=auditCatalog.products.map(p=>({
   missingDimensions:['w','h','d'].filter(axis=>!Number.isInteger(p[axis])||p[axis]<=0),
   hasIllustration:!!illustration(p),
   hasCompartmentDimensions:!!p.compartment,
-  available:hasDimensions(p)&&!p.reviewRequired&&!!illustration(p),
-  reviewRequired:p.reviewRequired||null,
+  available:canConfigure(p)&&hasDimensions(p)&&!p.reviewRequired&&!!illustration(p),
+  reviewRequired:p.reviewRequired||(!canConfigure(p)?"No supported visible placement or compatible host":null),
   researchChecked:!!p.evidence?.sources,
   researchNotes:p.evidence?.notes||null,
   source:p.url||null
@@ -21,7 +21,7 @@ const enabled=auditRows.filter(row=>row.available).length
 const text=[
  '# Catalog completeness audit','',
  'Generated with `npm run audit:catalog`. This is a local catalog inventory, not a claim that the manufacturer publishes no further information. No shop request is made by this command.','',
- 'A selectable product requires positive integer outer width, height and depth in millimeters plus a schematic illustration and no unresolved dimensional conflict. Compartment sizes do not substitute for outer dimensions. Insert diagrams require a known compatible box. Existing project items and automatically calculated connectors remain in plans and shopping exports even when excluded from new selections.','',
+ 'A selectable product requires positive integer outer width, height and depth in millimeters plus a schematic illustration and no unresolved dimensional conflict. Compartment sizes do not substitute for outer dimensions. Insert diagrams require a known compatible box. Unpositioned top-level list-only entries are removed from loaded projects. Automatically calculated connectors remain in plans and shopping exports. Products also require supported visible placement or a compatible host.','',
  `Current inventory: **${enabled} of ${auditRows.length} products selectable; ${auditRows.length-enabled} excluded**.`,'',
  '| Category | Total | Selectable | Missing outer dimensions | No schematic |','| --- | ---: | ---: | ---: | ---: |',
  ...categories.map(category=>{const rows=auditRows.filter(row=>row.category===category);return `| ${category} | ${rows.length} | ${rows.filter(row=>row.available).length} | ${rows.filter(row=>row.missingDimensions.length).length} | ${rows.filter(row=>!row.hasIllustration).length} |`}),
@@ -38,4 +38,4 @@ const text=[
  'See [catalog-evidence.md](catalog-evidence.md) for newly checked measurements and compatibility. Unknown fields remain null. Product IDs, variant order and historical prices are unchanged.',''
 ].join('\n')
 writeFileSync('catalog-audit.md',text)
-console.log(`Catalog: ${enabled}/${auditRows.length} selectable; ${auditRows.length-enabled} incomplete. See catalog-audit.md.`)
+console.log(`Catalog: ${enabled}/${auditRows.length} selectable; ${auditRows.length-enabled} excluded. See catalog-audit.md.`)

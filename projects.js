@@ -1,4 +1,4 @@
-import {validate} from './model.js'
+import {validate,positioned} from './model.js'
 
 // Read older room files for compatibility; the editor only uses their items.
 export function readPlan(data) {
@@ -21,3 +21,6 @@ export function readReviews(data) {
 export function writePlan(items, reviews=[]) {
   return reviews.length ? {format:'werkbox-project',version:1,items,reviews:[...reviews]} : items
 }
+
+// Unpositioned top-level shopping entries have no visible place in the planner.
+export const visiblePlan = items => items.filter(positioned)

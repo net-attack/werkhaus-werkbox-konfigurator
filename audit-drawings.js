@@ -1,5 +1,5 @@
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs'
-import {products,hasDimensions} from './model.js'
+import {products,hasDimensions,canConfigure} from './model.js'
 import {illustration,thumbnail} from './panels.js'
 import {productShapeSpecs} from './product-shapes.js'
 
@@ -7,7 +7,7 @@ const catalog=JSON.parse(readFileSync('catalog.json','utf8'))
 for(const p of catalog.products)products.set(p.id,p)
 const escape=value=>String(value??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const entries=catalog.products.map(p=>{
-  const sample=illustration(p),ready=hasDimensions(p)&&!p.reviewRequired&&!!sample
+  const sample=illustration(p),ready=canConfigure(p)&&hasDimensions(p)&&!p.reviewRequired&&!!sample
   const spec=productShapeSpecs[p.id]
   const kind=spec?.photo?'Photo-based custom shape':p.storageBox?'Photo-based open storage box':
     p.category==='box'?'Photo-based regular box family':p.category==='board'?'Dimensioned board':
@@ -26,7 +26,7 @@ writeFileSync('catalog-drawings.md',[
  '## Checked visual features','',
  '- Storage with PET window: open top, colored MDF frame, front window, bottom, rear and side walls, and nesting tabs. PET applies only to the window.','- Small sorting boxes: open top, shallow PET label and flexible dividers. Multiple boxes use the shared storage plan.','- Upright 2×2 sorter: four open front cells and closed rear.','- Lagerbox small/1×1: open top, low flared front lip and shaped cheeks; one unit is shown and pack quantities are labeled.','- Sorting tower: three small cubbies above the under-shelf gap, raised cheeks and four shelves.','- Half-height crate: open top and round front/rear grip symbols.','- Desk set: worktop, four support boxes, visible knee space, base plates and feet. PRAKTISCH is an application drawing with two separately purchased support boxes.','- Special box families and covers: distinct sloping profiles or footprints instead of rectangular solid proxies.','- Standard boxes: separated panel edges, grain-oriented spruce, layered bare edges, handle slots and rectangular rubber loops around projecting tongues. Their shapes and sizes remain illustrative.','- Rear connectors: automatic topology and purchasing counts with wood straps, spacer openings and screw heads visible in 3D and image export. Graphic dimensions are not drill coordinates.',''
 ].join('\n'))
-const cards=entries.map(({p,ready,kind,sample})=>`<article><h2>${escape(p.name)}</h2><small>${escape(p.id)} · ${ready?'available':'withheld'}</small><div class="drawing">${ready?thumbnail(sample):'<p>Missing or conflicting dimensions.<br>No released drawing.</p>'}</div><p>${[p.w,p.h,p.d].map(n=>n??'?').join(' × ')} mm${p.unitsPerPack?` · per unit, ${p.unitsPerPack} units/pack`:''}</p><small>${kind}</small></article>`)
+const cards=entries.map(({p,ready,kind,sample})=>`<article><h2>${escape(p.name)}</h2><small>${escape(p.id)} · ${ready?'available':'withheld'}</small><div class="drawing">${ready?thumbnail(sample):'<p>Incomplete data or no supported placement.<br>Not offered in the planner.</p>'}</div><p>${[p.w,p.h,p.d].map(n=>n??'?').join(' × ')} mm${p.unitsPerPack?` · per unit, ${p.unitsPerPack} units/pack`:''}</p><small>${kind}</small></article>`)
 const pages=[]
 for(let i=0;i<cards.length;i+=12)pages.push(`<section class="page">${cards.slice(i,i+12).join('')}</section>`)
 mkdirSync('local/review',{recursive:true})
