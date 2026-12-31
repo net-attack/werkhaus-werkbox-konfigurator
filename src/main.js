@@ -197,6 +197,12 @@ function draw(ghost){
   const {w,h,x}=bounds(items),mirror=2*x+w
   const shape=(a,i,stroke)=>`<g data-index="${i}" transform="translate(${ox+(rear?mirror-a.x:a.x)*scale} ${oy-a.y*scale}) scale(${rear?-scale:scale} ${-scale})">
     ${face(a,{back:rear})}<rect width="${product(a).w}" height="${visualHeight(a)}" fill="transparent" stroke="${stroke}" stroke-width="${3/scale}"/></g>`
+  // Keep the native drag target alive while drawing the placement ghost.
+  // Replacing SVG.innerHTML during dragover makes browsers cancel the drop.
+  if(ghost){
+    const layer=svg.querySelector('#placement-preview')
+    if(layer){layer.innerHTML=shape(ghost,-1,blocked(ghost)?'#cc4737':'#14ba72');$('empty').hidden=true;return}
+  }
   const X=ox+x*scale,Y=oy-h*scale,R=X+w*scale
   svg.innerHTML=`<defs><pattern id="grid" width="${300*scale}" height="${385*scale}" x="${ox}" y="${oy}" patternUnits="userSpaceOnUse">
   <path d="M0 ${385*scale}V0H${300*scale}" fill="none" stroke="#cdd6ce" stroke-width="2"/></pattern>
@@ -206,7 +212,7 @@ function draw(ghost){
   ${items.map((a,i)=>positioned(a)?shape(a,i,i===selected?'#108969':'none'):'').join('')}
   ${w?`<path d="M${X} ${Y-22}v-12v6H${R}v6v-12 M${X-22} ${Y}h-12h6V${oy}h6h-12" stroke="#556a60" fill="none"/>
   <g text-anchor="middle" fill="#314c42"><text x="${(X+R)/2}" y="${Y-36}">${w} mm</text><text transform="translate(${X-36} ${(oy+Y)/2}) rotate(-90)">${h} mm</text></g>`:''}
-  ${ghost?shape(ghost,-1,blocked(ghost)?'#cc4737':'#14ba72'):''}
+  <g id="placement-preview" pointer-events="none">${ghost?shape(ghost,-1,blocked(ghost)?'#cc4737':'#14ba72'):''}</g>
   ${rear&&connectorsVisible?connectionMarkers(report.connections).map(marker=>`<g class="connector-marker" data-kind="${marker.kind}" transform="translate(${ox+(mirror-marker.x)*scale} ${oy-marker.y*scale}) scale(${-scale} ${-scale})"><title>Schematische Verbinderposition · kein Bohrplan</title><rect width="${marker.w}" height="${marker.h}" fill="${marker.fill}" stroke="#344b43" stroke-width="1"/></g>`).join(''):''}`
   $('scale').textContent=Math.round(scale*100)+' %'
   $('empty').hidden=!!w||!!ghost
@@ -504,9 +510,11 @@ function previewDrop(e,index,element){
   if(element){element.classList.toggle('drop-valid',!error);element.classList.toggle('drop-invalid',!!error)}
 }
 function dropTarget(e){return Number(e.target.closest('[data-index]')?.dataset.index??-1)}
+svg.ondragenter=e=>{if(source)e.preventDefault()}
 svg.ondragover=e=>{
   if(!source)return
   e.preventDefault()
+  e.dataTransfer.dropEffect=sourceParent?'move':'copy'
   if(placeable(product(source))&&!rear)draw(dropPosition(e))
   else if(!rear)previewDrop(e,dropTarget(e))
 }

@@ -10,3 +10,5 @@ site-dist/
 desktop-app/
 release-out/
 dist-offline/
+playwright-report/
+test-results/

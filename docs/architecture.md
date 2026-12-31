@@ -41,4 +41,4 @@ Folders reflect responsibilities; avoid generic `utils/`, `functions/` or `libs/
 
 ## Verification
 
-Run `npm test`, `npm run build`, `npm run build:offline` and `npm run build:site`. Browser checks cover placement, undo, import, CSV and both cameras; also verify the optional room modes and the no-WebGL fallback. Check desktop packages from their native CI runners. See workflows.md for navigation states and releases.md for packaging.
+Run `npm test`, `npm run test:browser` (after `npx playwright install chromium`), `npm run build`, `npm run build:offline` and `npm run build:site`. Browser checks cover placement, undo, import, CSV and both cameras; also verify the optional room modes and the no-WebGL fallback. Check desktop packages from their native CI runners. See workflows.md for navigation states and releases.md for packaging.

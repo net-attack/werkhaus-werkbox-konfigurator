@@ -15,6 +15,8 @@ Use Node.js 22.12 or newer supported LTS, then:
 ```sh
 npm ci
 npm test
+npx playwright install chromium
+npm run test:browser
 npm run build
 npm run build:offline
 npm run build:site
@@ -32,7 +34,7 @@ The desktop app and standalone HTML are offline-capable. The hosted app needs an
 
 ## CI and release process
 
-- Pull requests and main pushes run unit tests, the Vite build, standalone build and static-site build.
+- Pull requests and main pushes run unit tests and native drag-and-drop browser regressions, the Vite build, standalone build and static-site build.
 - Successful main builds deploy the generated static site with GitHub Pages Actions.
 - Push a version tag matching `v<package version>` to build desktop packages. Both platform jobs must succeed before a release is published.
 - Release assets contain desktop packages and a standalone HTML download, plus checksums. The tagged repository supplies corresponding application source, dependency lockfile, build scripts and license notices. Preserve Electron's bundled runtime notices when redistributing a desktop package.
