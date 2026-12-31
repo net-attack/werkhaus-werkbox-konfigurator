@@ -2,6 +2,10 @@
 
 Program code and original documentation: **GPL-3.0-only**. See [LICENSE](LICENSE), [licensing scope](LICENSING.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
+## Try it yourself
+
+[Open the configurator](https://net-attack.github.io/werkhaus-werkbox-konfigurator/konfigurator/) · [Read the guide](https://net-attack.github.io/werkhaus-werkbox-konfigurator/docs/guide.html) · [Download the desktop app](https://github.com/net-attack/werkhaus-werkbox-konfigurator/releases/latest)
+
 **Independent customer project.** I’m a WERKBOX customer. I built this small tool for my own use because the printable PDF alone didn’t let me try out layouts and see them in 3D the way I wanted.
 
 I have no affiliation with WERKHAUS. This project is neither sponsored nor endorsed by WERKHAUS. I use the names WERKHAUS and WERKBOX to identify the manufacturer and the products this planner is designed for. All trademarks belong to their respective owners.
