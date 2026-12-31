@@ -1,3 +1,4 @@
+import {previewFailure} from './rendering/preview-errors.js'
 import {transitionNavigation} from './ui/navigation.js'
 import {createDecorationEditor} from './ui/decoration-editor.js'
 import {decorationTemplates,validateDecorations} from './domain/decorations.js'
@@ -655,7 +656,7 @@ $('solid').onclick=async()=>{
     }
   }catch(error){
     console.error(error);viewer?.dispose();viewer=null;environmentLoad=null;mode(false)
-    alert('3D benötigt WebGL 2. Die 2D-Planung funktioniert weiterhin.')
+    alert(previewFailure(error).message)
   }finally{$('solid').disabled=false}
 }
 $('flat').onclick=()=>mode(false)

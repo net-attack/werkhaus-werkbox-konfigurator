@@ -1,3 +1,4 @@
+import {previewFailure} from '../rendering/preview-errors.js'
 import {decorationPanels} from '../domain/decorations.js'
 import {architecturalTemplates,architecturalGeometry,defaultPlacement,furnitureGroupBounds,workspaceBounds,placedPoint,snapGroupPlacement,floorProjectionHull,architecturalFrame,architecturalWorldPoint,resolvedArchitecturalFeature,decorationFrame} from '../domain/model.js'
 import {architecturalPanels} from '../rendering/panels.js'
@@ -21,7 +22,7 @@ export function createRoomPlanner(host,fields,{onAction}){
     loading=import('../rendering/preview.js').then(({preview})=>{
       if(disposed)return
       renderer=preview(canvas);renderSpace(true);status.textContent='3D bereit · Mausrad: Zoom · ziehen: drehen'
-    }).catch(()=>{canvas.hidden=true;floorPanel.open=true;host.dataset.renderFallback='true';status.textContent='WebGL nicht verfügbar · der Grundriss bleibt nutzbar.'})
+    }).catch(error=>{console.error(error);canvas.hidden=true;floorPanel.open=true;host.dataset.renderFallback='true';status.textContent=previewFailure(error).message+' Der Grundriss bleibt nutzbar.'})
     await loading
   }
   function renderFloor(){

@@ -1,3 +1,4 @@
+import {previewFailure} from '../rendering/preview-errors.js'
 import {architecturalTemplates,architecturalFields,architecturalGeometry} from '../domain/model.js'
 import {architecturalPanels} from '../rendering/panels.js'
 
@@ -78,9 +79,10 @@ export function createMeasurementEditor(grid,table,{onAction}){
       if(geometry)renderer.setGeometry(geometry,architecturalPanels(geometry))
       grid.querySelector('#measurement-render-status').textContent='3D bereit · ziehen zum Drehen'
       drawIso()
-    }).catch(()=>{
+    }).catch(error=>{
+      console.error(error)
       grid.querySelector('canvas').hidden=true
-      grid.querySelector('#measurement-render-status').textContent='WebGL nicht verfügbar · isometrische SVG-Ersatzansicht'
+      grid.querySelector('#measurement-render-status').textContent=previewFailure(error).message+' Isometrische SVG-Ersatzansicht aktiv.'
       drawIso()
     })
     await loading

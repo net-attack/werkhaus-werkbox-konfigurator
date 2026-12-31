@@ -38,3 +38,17 @@ test('a compatible insert can be dragged onto a placed box',async({page})=>{
   await insert.dragTo(page.locator('#drawing [data-index="0"]'))
   await expect(page.locator('#project-tree')).toContainText('Kreuz')
 })
+
+test('a missing lazy-loaded renderer prompts a reload instead of blaming WebGL',async({page})=>{
+  await page.route('**/src/rendering/preview.js',route=>route.fulfill({status:404,body:'Not found'}))
+  await page.goto('/')
+  const dialog=page.waitForEvent('dialog')
+  await page.locator('#solid').click()
+  const message=await dialog
+  expect(message.message()).toContain('3D-Dateien')
+  expect(message.message()).toContain('Strg+F5')
+  expect(message.message()).not.toContain('benötigt WebGL')
+  await message.accept()
+  await expect(page.locator('#drawing')).toBeVisible()
+  await expect(page.locator('#solid')).toBeEnabled()
+})
