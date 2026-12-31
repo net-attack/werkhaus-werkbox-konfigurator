@@ -18,10 +18,10 @@ export function joineryPanels(p){
   if(p.category==='box')for(const right of [false,true]){
     // Each panel edge uses two identical tongues and rubber loops. The top
     // and bottom tongues use the rear tongue proportions rotated by 90 degrees.
-    const tongueLength=50,tongueThickness=14,positions=[.32,.68]
-    for(const y of [14.5,h-15.5])for(const fraction of positions)
+    const tongueLength=50,tongueThickness=14,depthPositions=[.25,.75],rearPositions=[.32,.68]
+    for(const y of [14.5,h-15.5])for(const fraction of depthPositions)
       sideLoop(right,y,Math.round(d*fraction),tongueThickness,tongueLength)
-    for(const fraction of positions)
+    for(const fraction of rearPositions)
       sideLoop(right,Math.round(h*fraction),18,tongueLength,tongueThickness)
   }
   return parts
