@@ -59,3 +59,76 @@ test('offer parsing ignores conflicts and wrong currency',()=>{
   assert.equal(readOffers(tag(39.9)+tag(41)).get('WH5008-29'),null)
   assert.equal(readOffers(tag(39,'USD')).size,0)
 })
+
+test('verified insert dimensions do not confuse compartments with outer sizes',async()=>{
+  const {hasDimensions}=await import('./model.js')
+  const {illustration}=await import('./panels.js')
+  assert.equal(hasDimensions(products.get('wb8562')),false)
+  assert.equal(hasDimensions(products.get('wb8563')),false)
+  assert.equal(hasDimensions(products.get('wb8579')),true)
+  assert.deepEqual(products.get('wb8562').compartment,{w:245,h:164,d:325})
+  assert.deepEqual(products.get('wb8563').compartment,{w:245,h:107,d:325})
+  for(const p of products.values())if(hasDimensions(p)&&!p.reviewRequired&&illustration(p)){
+    const sample=illustration(p)
+    for(const part of panels(sample)){
+      const host=products.get(sample.id)
+      const angle=part.rotationZ||0,c=Math.abs(Math.cos(angle)),s=Math.abs(Math.sin(angle))
+      const rx=(part.w*c+part.h*s)/2,ry=(part.w*s+part.h*c)/2
+      const cx=part.x+part.w/2,cy=part.y+part.h/2
+      assert.ok(cx-rx>=-1e-6&&cy-ry>=-1e-6&&part.z>=0,p.id+' minimum envelope')
+      assert.ok(cx+rx<=host.w+1e-6&&cy+ry<=host.h+1e-6&&part.z+part.d<=host.d,p.id+' maximum envelope')
+    }
+  }
+})
+test('door-ready insert draws a shelf rather than a door and preserves its outer envelope',()=>{
+  const shelf=panels({...a,insert:{id:'wb8579',v:0}}).filter(p=>p.role!=='joinery').slice(5)
+  assert.equal(shelf.length,5) // four frame panels and one divider
+  assert.equal(Math.max(...shelf.map(p=>p.x+p.w))-Math.min(...shelf.map(p=>p.x)),255)
+  assert.equal(Math.max(...shelf.map(p=>p.y+p.h))-Math.min(...shelf.map(p=>p.y)),340)
+  assert.ok(shelf.every(p=>p.d===310))
+  const door=panels({...a,insert:{id:'wb8579',v:0},door:{id:'wb8574',v:0}}).filter(p=>p.role!=='joinery')
+  assert.equal(door.length,12)
+  assert.equal(door.at(-2).opacity,.45)
+})
+test('verified insert and separate door are validated, purchased and serialized independently',async()=>{
+  const {canAddDoor}=await import('./model.js')
+  const host={...a,insert:{id:'wb8579',v:0},door:{id:'wb8572',v:3}}
+  assert.ok(canAddDoor(host,host.door))
+  assert.deepEqual(validate(JSON.parse(JSON.stringify([host]))),[host])
+  const result=analyze([host])
+  assert.equal(result.rows.find(row=>row.item.id==='wb8579').count,1)
+  assert.equal(result.rows.find(row=>row.item.id==='wb8572').count,1)
+  assert.equal(result.total,4490+1090+1090)
+  assert.throws(()=>validate([{...host,insert:{id:'wb8562',v:0}}]))
+  assert.deepEqual(validate([{...host,insert:undefined}]),[{...host,insert:undefined}])
+  assert.throws(()=>validate([{...host,door:{id:'wb8573',v:0}}]))
+  assert.throws(()=>validate([{...host,door:{id:'wb8572',v:99}}]))
+  assert.deepEqual(validate([{...a,insert:{id:'wb8562',v:0}}]),[{...a,insert:{id:'wb8562',v:0}}])
+})
+
+test('cross inserts preserve a separately stored or legacy door in either insertion order',async()=>{
+  const {withInsert,canAddDoor}=await import('./model.js')
+  const door={id:'wb8572',v:3},insert={id:'wb8567',v:0}
+  const before={...a,insert:door}
+  const migrated=withInsert(before,insert)
+  assert.deepEqual(migrated,{...a,insert,door,storage:undefined})
+  assert.deepEqual(before,{...a,insert:door})
+  assert.ok(canAddDoor({...a,insert},door))
+  assert.ok(canAddDoor(a,door))
+  assert.deepEqual(withInsert({...a,door},insert),migrated)
+  assert.deepEqual(validate(JSON.parse(JSON.stringify([migrated]))),[{...a,insert,door}])
+  assert.equal(analyze([migrated]).rows.filter(row=>['wb8567','wb8572'].includes(row.item.id)).length,2)
+  assert.throws(()=>withInsert({...a,door},{id:'wb8562',v:0}))
+  assert.equal(withInsert(migrated,undefined).door,door)
+})
+
+test('warning details reference exact affected instances, including every loose article',()=>{
+  const items=[{...a,y:385},{...a,x:300,y:0},{...a,x:300,y:385},{id:'wb8567',v:0},{id:'wh5010',v:0}]
+  const result=analyze(items)
+  const loose=result.warningDetails.find(d=>d.message.startsWith('Lose Artikel'))
+  assert.deepEqual(loose.items,[3,4])
+  assert.deepEqual(result.warningDetails.find(d=>d.message.includes('ohne Auflage')).items,[0])
+  assert.ok(result.warningDetails.find(d=>d.message.includes('Kippen')).items.includes(1))
+  assert.deepEqual(result.warningDetails.map(d=>d.message),result.warnings)
+  assert.ok(result.warningDetails.every(d=>d.items.every(i=>Number.isInteger(i)&&i>=0&&i<items.length)))
+})

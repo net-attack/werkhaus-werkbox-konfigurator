@@ -6,7 +6,9 @@
     "dev": "vite --host 127.0.0.1",
     "test": "node --test",
     "build": "vite build",
-    "prices": "node refresh.js"
+    "prices": "node refresh.js",
+    "audit:catalog": "node audit-catalog.js",
+    "audit:drawings": "node audit-drawings.js"
   },
   "dependencies": {
     "three": "^0.180.0"

@@ -1,0 +1,672 @@
+[
+  {
+    "id": "wh5010",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/boxen/werkbox-verbinder-set.html",
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "1 short and 1 long connector. Shop and 2023 PDF list contents and use only. No measured outer dimensions found.",
+    "sources": [
+      "https://www.werkhaus.de/shop/werkbox-regalsystem/boxen/werkbox-verbinder-set.html",
+      "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=50",
+      "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=51",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/",
+      "https://www.werkhaus.de/wp-content/uploads/2026/12/610036_WERKBOX-Handbuch_A3_2026.pdf#page=4",
+      "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=32",
+      "https://www.werkhaus.de/shop/images/product_images/original_images/werkboxen_abstandhalter_002.jpg"
+    ],
+    "product": "Verbinderset - WERKBOX",
+    "schemaSku": "WH 5010",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden. Browser confirmed hidden, empty pass.",
+    "galleryCheck": "No dimensioned drawing found in the product gallery.",
+    "schematicNotes": "Short connector for stacking, long for side-by-side standard boxes. No measured length, width, thickness, hole spacing or rear projection. Do not scale illustration."
+  },
+  {
+    "id": "wh6357",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/verbinderset-5er-holzkisten.html",
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "5 long and 5 short connectors. Shop and 2023 PDF list contents and use only. No measured outer dimensions found.",
+    "sources": [
+      "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/verbinderset-5er-holzkisten.html",
+      "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=50",
+      "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=51",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/",
+      "https://www.werkhaus.de/wp-content/uploads/2026/12/610036_WERKBOX-Handbuch_A3_2026.pdf#page=4",
+      "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=32",
+      "https://www.werkhaus.de/shop/images/product_images/original_images/werkboxen_abstandhalter_002.jpg"
+    ],
+    "product": "5er-Verbinderset kurz + lang",
+    "schemaSku": "WH 6357",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden. Browser confirmed hidden, empty pass.",
+    "galleryCheck": "No dimensioned drawing found in the product gallery.",
+    "schematicNotes": "Short connector for stacking, long for side-by-side standard boxes. No measured length, width, thickness, hole spacing or rear projection. Do not scale illustration."
+  },
+  {
+    "id": "wh6302",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/10er-verbinderset-kurz.html",
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "10 short connectors. Shop and 2023 PDF list contents and use only. No measured outer dimensions found.",
+    "sources": [
+      "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/10er-verbinderset-kurz.html",
+      "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=50",
+      "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=51",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/",
+      "https://www.werkhaus.de/wp-content/uploads/2026/12/610036_WERKBOX-Handbuch_A3_2026.pdf#page=4",
+      "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=32",
+      "https://www.werkhaus.de/shop/images/product_images/original_images/werkboxen_abstandhalter_002.jpg"
+    ],
+    "product": "10er-Verbinderset kurz",
+    "schemaSku": "WH 6302",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden. Browser confirmed hidden, empty pass.",
+    "galleryCheck": "No dimensioned drawing found in the product gallery.",
+    "schematicNotes": "Short connector for stacking, long for side-by-side standard boxes. No measured length, width, thickness, hole spacing or rear projection. Do not scale illustration."
+  },
+  {
+    "id": "wh6301",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/10er-verbinderset-lang.html",
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "10 long connectors. Shop and 2023 PDF list contents and use only. No measured outer dimensions found.",
+    "sources": [
+      "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/10er-verbinderset-lang.html",
+      "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=50",
+      "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=51",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/",
+      "https://www.werkhaus.de/wp-content/uploads/2026/12/610036_WERKBOX-Handbuch_A3_2026.pdf#page=4",
+      "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=32",
+      "https://www.werkhaus.de/shop/images/product_images/original_images/werkboxen_abstandhalter_002.jpg"
+    ],
+    "product": "10er-Verbinderset lang",
+    "schemaSku": "WH 6301",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden. Browser confirmed hidden, empty pass.",
+    "galleryCheck": "No dimensioned drawing found in the product gallery.",
+    "schematicNotes": "Short connector for stacking, long for side-by-side standard boxes. No measured length, width, thickness, hole spacing or rear projection. Do not scale illustration."
+  },
+  {
+    "id": "wh5112",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/wohnen/regale/2er-set-abstandshalter.html",
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "2 spacers. Shop and 2023 PDF list contents and use only. No measured outer dimensions found.",
+    "sources": [
+      "https://www.werkhaus.de/shop/wohnen/regale/2er-set-abstandshalter.html",
+      "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=50",
+      "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=51",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/",
+      "https://www.werkhaus.de/wp-content/uploads/2026/12/610036_WERKBOX-Handbuch_A3_2026.pdf#page=4",
+      "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=32",
+      "https://www.werkhaus.de/shop/images/product_images/original_images/WH_5101_WH_5112.png"
+    ],
+    "product": "2er-Set-Abstandhalter für WERKBOX",
+    "schemaSku": "WH 5112",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden. Browser confirmed hidden, empty pass.",
+    "galleryCheck": "No dimensioned drawing found in the product gallery.",
+    "schematicNotes": "Spacer between box and shelf. No measured length, width, thickness, hole spacing or rear projection. Do not scale illustration."
+  },
+  {
+    "id": "wh5101",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/moebel/regale/10er-set-abstandshalter.html",
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "10 spacers. Shop and 2023 PDF list contents and use only. No measured outer dimensions found.",
+    "sources": [
+      "https://www.werkhaus.de/shop/moebel/regale/10er-set-abstandshalter.html",
+      "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=50",
+      "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=51",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/",
+      "https://www.werkhaus.de/wp-content/uploads/2026/12/610036_WERKBOX-Handbuch_A3_2026.pdf#page=4",
+      "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=32",
+      "https://www.werkhaus.de/shop/images/product_images/original_images/WH_5101_WH_5112.png"
+    ],
+    "product": "10er-Set-Abstandhalter",
+    "schemaSku": "WH 5101",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden. Browser confirmed hidden, empty pass.",
+    "galleryCheck": "No dimensioned drawing found in the product gallery.",
+    "schematicNotes": "Spacer between box and shelf. No measured length, width, thickness, hole spacing or rear projection. Do not scale illustration."
+  },
+  {
+    "id": "wh6297",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-Set-Tente-Rollen-50.html",
+    "outer": {
+      "w": null,
+      "h": 70,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "PDF: Höhe 7 cm per caster. Wheel diameter 50 mm does not establish caster width or depth.",
+    "sources": [
+      "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-Set-Tente-Rollen-50.html",
+      "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=37",
+      "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=37",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/"
+    ],
+    "product": "4er-Set Tente Rollen 50",
+    "schemaSku": "WH 6297",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden."
+  },
+  {
+    "id": "wh6298",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-Set-Tente-Rollen-75.html",
+    "outer": {
+      "w": null,
+      "h": 100,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "PDF: Höhe 10 cm per caster. Wheel diameter 75 mm does not establish caster width or depth.",
+    "sources": [
+      "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-Set-Tente-Rollen-75.html",
+      "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=37",
+      "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=37",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/"
+    ],
+    "product": "4er-Set Tente Rollen 75",
+    "schemaSku": "WH 6298",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden."
+  },
+  {
+    "id": "wh6299",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-set-tente-rollen-125.html",
+    "outer": {
+      "w": null,
+      "h": 155,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "PDF: Höhe 15,5 cm per caster. Wheel diameter 125 mm does not establish caster width or depth.",
+    "sources": [
+      "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-set-tente-rollen-125.html",
+      "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=37",
+      "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=37",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/"
+    ],
+    "product": "4er-Set Tente Rollen 125",
+    "schemaSku": "WH 6299",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden."
+  },
+  {
+    "id": "wh5098",
+    "checked": true,
+    "url": "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=36",
+    "outer": {
+      "w": 670,
+      "h": null,
+      "d": 670
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "67 × 67 cm (width × depth), tabletop and rolling base without boxes or wheels. The 41.2 cm drawing belongs to the smaller BÜCHER model.",
+    "sources": [
+      "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=36",
+      "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=39",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/"
+    ],
+    "product": "Couchtisch-Set WERKBOX",
+    "pageCheck": "PDF reference only. No matching product page identified in reviewed shop listings. No DPP test possible."
+  },
+  {
+    "id": "wh6328",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/boxen/werkbox-steckablage.html",
+    "outer": {
+      "w": 300,
+      "h": null,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "2020 drawing: 30 cm across, 15 cm visible projection only. White variant WH 6329 lists “27,8 × 30 × 1,5” without units and labels H × B × T. Full installed depth and height unresolved.",
+    "sources": [
+      "https://www.werkhaus.de/shop/werkbox-regalsystem/boxen/werkbox-steckablage.html",
+      "https://www.werkhaus.de/shop/werkbox-regalsystem/boxen/werkbox-steckablage-5292-html.html",
+      "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=48",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/"
+    ],
+    "product": "WERKBOX Steckablage Fichte Grau",
+    "schemaSku": "WH 6328",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden."
+  },
+  {
+    "id": "wh6330",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/Hakenleiste.html",
+    "outer": {
+      "w": 50,
+      "h": 255,
+      "d": 63
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "25,5 × 5 × 6,3 cm (H × B × T). Literal manufacturer axes on both finishes. Verify before horizontal placement, as the long axis is labelled height.",
+    "sources": [
+      "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/Hakenleiste.html",
+      "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/hakenleiste-weiss.html",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/"
+    ],
+    "product": "Hakenleiste Grau",
+    "schemaSku": "WH 6330",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden."
+  },
+  {
+    "id": "wh6296",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/5er-set-klemmen.html",
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "“12 × 3 (H × B)” lacks a unit. PDF lists clips with screws only.",
+    "sources": [
+      "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/5er-set-klemmen.html",
+      "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=48",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/"
+    ],
+    "product": "5er-Set Klemmen",
+    "schemaSku": "WH 6296",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden."
+  },
+  {
+    "id": "wh6326",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/kleiderstange-garderobe-kurz.html",
+    "outer": {
+      "w": 255,
+      "h": null,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "Länge 25,5 cm along horizontal hanging span. No cross-section specified. Shop and 2020 PDF agree despite planner title “2,25 cm”.",
+    "sources": [
+      "https://www.werkhaus.de/shop/kleiderstange-garderobe-kurz.html",
+      "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=43",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/"
+    ],
+    "product": "Kleiderstange kurz",
+    "schemaSku": "WH 6326",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden."
+  },
+  {
+    "id": "wh6327",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/kleiderstange-garderobe-lang.html",
+    "outer": {
+      "w": 555,
+      "h": null,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "Länge 55,5 cm along horizontal hanging span. No cross-section specified.",
+    "sources": [
+      "https://www.werkhaus.de/shop/kleiderstange-garderobe-lang.html",
+      "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=43",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/"
+    ],
+    "product": "Kleiderstange lang",
+    "schemaSku": "WH 6327",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden."
+  },
+  {
+    "id": "wh5164",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/moebelfuesse-schwarz-holz-anschrauben.html",
+    "outer": {
+      "w": null,
+      "h": 200,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "“Höhe: 20cm” per leg. No footprint stated.",
+    "sources": [
+      "https://www.werkhaus.de/shop/moebelfuesse-schwarz-holz-anschrauben.html",
+      "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=34",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/"
+    ],
+    "product": "Möbelfüße schwarz 20 cm",
+    "schemaSku": "WH 5164",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden."
+  },
+  {
+    "id": "wh5165",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=49",
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "“4er-Set Möbelfüße 40 cm” is a title only. No independent height or footprint found. Shop height field belongs to WH 5164.",
+    "sources": [
+      "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=49",
+      "https://www.werkhaus.de/shop/moebelfuesse-schwarz-holz-anschrauben.html",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/"
+    ],
+    "product": "4er-Set Möbelfüße 40 cm",
+    "pageCheck": "PDF reference only. No matching product page identified in reviewed shop listings. No DPP test possible."
+  },
+  {
+    "id": "wh6340",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/regalzubehoer-scharniere.html",
+    "outer": {
+      "w": 50,
+      "h": 50,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "“5 × 5 cm” per hinge, square face taken as width × height. Thickness and folded envelope unspecified.",
+    "sources": [
+      "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/regalzubehoer-scharniere.html",
+      "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=38",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/"
+    ],
+    "product": "2er-Set Scharniere, schwarz",
+    "schemaSku": "WH 6340",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden."
+  },
+  {
+    "id": "wh6464",
+    "checked": true,
+    "url": "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "Planner lists WH 6464-29 and -49. Page 2 shows “Katzenbett-Aufsatz” without dimensions. No matching measured product page found. WH 6465 dog bed excluded.",
+    "sources": [
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=2",
+      "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=37",
+      "https://www.werkhaus.de/downloads/"
+    ],
+    "product": "Katzenbett",
+    "pageCheck": "PDF reference only. No matching product page identified in reviewed shop listings. No DPP test possible."
+  },
+  {
+    "id": "wh5151",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/regalboden-buecherregal-naturholz.html",
+    "outer": {
+      "w": 300,
+      "h": null,
+      "d": 225
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "30 × 22,5 cm (shelf span × depth). No thickness given for BÜCHER boards.",
+    "sources": [
+      "https://www.werkhaus.de/shop/regalboden-buecherregal-naturholz.html",
+      "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=41",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/",
+      "https://www.werkhaus.de/wp-content/uploads/2026/12/610036_WERKBOX-Handbuch_A3_2026.pdf#page=4",
+      "https://www.werkhaus.de/wp-content/uploads/2026/12/610036_WERKBOX-Handbuch_A3_2026.pdf#page=1"
+    ],
+    "product": "Regalböden | WERKBOX BÜCHER",
+    "schemaSku": "WH 51",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden. Browser confirmed hidden, empty pass.",
+    "variantCheck": {
+      "endpoint": "https://www.werkhaus.de/shop/shop.php?do=CheckStatus",
+      "models": [
+        "WH 51-51",
+        "WH 51-52",
+        "WH 51-67"
+      ],
+      "dppUrl": "",
+      "hideDppUrl": "true",
+      "result": "No PDF or technical sheet returned by the shop variant selector."
+    },
+    "galleryCheck": "No dimensioned drawing found in the product gallery.",
+    "schematicNotes": "2026 handbook p. 1: “Regalboden (15 mm hoch)” is generic. Page 4 lists BÜCHER separately. No explicit thickness tied to these SKUs."
+  },
+  {
+    "id": "wh5170",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/regalboden-buecherregal-naturholz.html",
+    "outer": {
+      "w": 1200,
+      "h": null,
+      "d": 225
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "120 × 22,5 cm (shelf span × depth). No thickness given for BÜCHER boards.",
+    "sources": [
+      "https://www.werkhaus.de/shop/regalboden-buecherregal-naturholz.html",
+      "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=41",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/",
+      "https://www.werkhaus.de/wp-content/uploads/2026/12/610036_WERKBOX-Handbuch_A3_2026.pdf#page=4",
+      "https://www.werkhaus.de/wp-content/uploads/2026/12/610036_WERKBOX-Handbuch_A3_2026.pdf#page=1"
+    ],
+    "product": "Regalböden | WERKBOX BÜCHER",
+    "schemaSku": "WH 51",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden. Browser confirmed hidden, empty pass.",
+    "variantCheck": {
+      "endpoint": "https://www.werkhaus.de/shop/shop.php?do=CheckStatus",
+      "models": [
+        "WH 51-68",
+        "WH 51-69",
+        "WH 51-70"
+      ],
+      "dppUrl": "",
+      "hideDppUrl": "true",
+      "result": "No PDF or technical sheet returned by the shop variant selector."
+    },
+    "galleryCheck": "No dimensioned drawing found in the product gallery.",
+    "schematicNotes": "2026 handbook p. 1: “Regalboden (15 mm hoch)” is generic. Page 4 lists BÜCHER separately. No explicit thickness tied to these SKUs."
+  },
+  {
+    "id": "wh6358",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/eckregal-deckplatte.html",
+    "outer": {
+      "w": 660,
+      "h": null,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "Shop prints “40 x 66 x 2cm (H × B × T)”. Width explicit. Height and depth suspect for a horizontal cover plate. No corroboration for swapping them, so both withheld.",
+    "sources": [
+      "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/eckregal-deckplatte.html",
+      "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "https://www.werkhaus.de/downloads/",
+      "https://www.werkhaus.de/wp-content/uploads/2026/12/610036_WERKBOX-Handbuch_A3_2026.pdf#page=4"
+    ],
+    "product": "Eckregal Deckplatte",
+    "schemaSku": "WH 635",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden. Browser confirmed hidden, empty pass.",
+    "variantCheck": {
+      "endpoint": "https://www.werkhaus.de/shop/shop.php?do=CheckStatus",
+      "models": [
+        "WH 635-8",
+        "WH 635-9"
+      ],
+      "dppUrl": "",
+      "hideDppUrl": "true",
+      "result": "No PDF or technical sheet returned by the shop variant selector."
+    },
+    "galleryCheck": "No dimensioned drawing found in the product gallery.",
+    "schematicNotes": "JSON-LD repeats the same H × B × T order. Neither color resolves the axis ambiguity. No verified 20 mm thickness."
+  },
+  {
+    "id": "wb8572",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Tuer-MDF.html",
+    "outer": {
+      "w": 255,
+      "h": 335,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "Modul-Außenmaße: 33,5 × 25,5 cm (H × B). No door thickness stated. Shipping weight and frame depth excluded.",
+    "sources": [
+      "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Tuer-MDF.html",
+      "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=36",
+      "https://www.werkhaus.de/downloads/",
+      "https://www.werkhaus.de/wp-content/uploads/2026/12/610036_WERKBOX-Handbuch_A3_2026.pdf#page=4"
+    ],
+    "product": "WERKBOX Modul Tür - MDF",
+    "schemaSku": "WB 8572",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden. Browser confirmed hidden, empty pass.",
+    "variantCheck": {
+      "endpoint": "https://www.werkhaus.de/shop/shop.php?do=CheckStatus",
+      "models": [
+        "WB 8572-22",
+        "WB 8572-27",
+        "WB 8572-29",
+        "WB 8572-49",
+        "WB 8572-99"
+      ],
+      "dppUrl": "",
+      "hideDppUrl": "true",
+      "result": "No PDF or technical sheet returned by the shop variant selector."
+    },
+    "galleryCheck": "No dimensioned drawing found in the product gallery."
+  },
+  {
+    "id": "wb8574",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Tuer-PET-3596.html",
+    "outer": {
+      "w": 255,
+      "h": 335,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "Modul-Außenmaße: 33,5 × 25,5 cm (H × B). No door thickness stated. Shipping weight and frame depth excluded.",
+    "sources": [
+      "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Tuer-PET-3596.html",
+      "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=36",
+      "https://www.werkhaus.de/downloads/",
+      "https://www.werkhaus.de/wp-content/uploads/2026/12/610036_WERKBOX-Handbuch_A3_2026.pdf#page=4"
+    ],
+    "product": "WERKBOX Modul Tür - PET",
+    "schemaSku": "WB 8574",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden. Browser confirmed hidden, empty pass.",
+    "galleryCheck": "No dimensioned drawing found in the product gallery."
+  },
+  {
+    "id": "wb8573",
+    "checked": true,
+    "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Tuer-Birke-3595.html",
+    "outer": {
+      "w": 255,
+      "h": 335,
+      "d": null
+    },
+    "newDimensionsMm": {},
+    "technicalSheetUrl": null,
+    "dppUrl": null,
+    "notes": "Modul-Außenmaße: 33,5 × 25,5 cm (H × B). No door thickness stated. Shipping weight and frame depth excluded.",
+    "sources": [
+      "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Tuer-Birke-3595.html",
+      "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=36",
+      "https://www.werkhaus.de/downloads/",
+      "https://www.werkhaus.de/wp-content/uploads/2026/12/610036_WERKBOX-Handbuch_A3_2026.pdf#page=4"
+    ],
+    "product": "WERKBOX Modul Tür - Birke",
+    "schemaSku": "WB 8573",
+    "pageCheck": "Raw HTML has no PDF, download or datasheet link. Product JSON-LD has no separate dimensions. DPP href empty and hidden. Browser confirmed hidden, empty pass.",
+    "galleryCheck": "No dimensioned drawing found in the product gallery."
+  }
+]

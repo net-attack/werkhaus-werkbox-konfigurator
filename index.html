@@ -6,35 +6,44 @@
 <link rel="stylesheet" href="/style.css">
 <header><svg width="30" height="32" viewBox="0 0 30 32" fill="none" stroke="#182921" stroke-width="2"><path d="M2 8 15 1 28 8V24L15 31 2 24Z M2 8 15 15 28 8M15 15V31M9 12V20L15 23 22 20V12"/></svg>
 <strong>WERKBOX <span>Regalplaner</span></strong><small>Inoffiziell</small>
-<div class="space"></div><button id="sample">Beispiel laden</button><span id="saved">Lokal gespeichert</span>
-<button id="open">Importieren</button><input id="file" type="file" accept=".json" hidden>
-<button id="save">JSON exportieren</button><button id="clear">Leeren</button></header>
+<div class="space"></div><button id="sample">Beispiel laden</button><span id="saved" role="status">Browserablage bereit</span>
+<button id="open">Projekt laden</button><input id="file" type="file" accept=".json" hidden>
+<button id="save">Projekt speichern</button><button id="clear">Leeren</button></header>
 <main>
-<aside id="left">
-<section><h2>Bauteile</h2><input id="query" placeholder="Name oder Artikelnummer suchen" type="search">
-<select id="category" aria-label="Kategorie"></select></section>
+<aside id="left" aria-label="Bauteilkatalog und Einkaufsliste">
+<section><h2>Bauteilkatalog</h2><input id="query" placeholder="Name oder Artikelnummer suchen" type="search">
+<select id="category" aria-label="Kategorie"></select><small id="catalog-status"></small></section>
 <div id="library"></div>
+<h2 id="total"></h2>
+<details id="shopping-panel"><summary>Einkaufsliste</summary><section id="shopping"><div id="rows"></div>
+<small id="prices"></small><div class="actions"><button id="csv">CSV</button><button id="print">Drucken</button><button id="copy">Kopieren</button></div></section></details>
+
 </aside>
 <article>
-<nav><button id="panels" aria-expanded="true" aria-controls="left right">Seitenleisten ausblenden</button><button id="flat" class="active">2D</button><button id="solid">3D</button>
+<nav><button id="panels" aria-expanded="true" aria-controls="left right">Seitenleisten ausblenden</button><button id="flat" class="active">2D</button><button id="solid">3D</button><button id="rear-plan">Rückansicht</button><button id="hardware-toggle" hidden aria-pressed="true">Verbinder</button>
 <div class="space"></div>
 <div id="edit"><button id="undo" title="Rückgängig">↶</button><button id="redo" title="Wiederholen">↷</button>
 <button id="duplicate">Duplizieren</button><button id="remove">Löschen</button></div>
-<div id="views" hidden><button data-mode="front">Vorne</button><button data-mode="side">Seite</button><button data-mode="iso">Iso</button><button data-mode="projection">Orthogonal</button></div>
-<button id="full" title="Vollbild">⛶</button></nav>
+<div id="views" hidden><button data-mode="front">Vorne</button><button data-mode="back">Hinten</button><button data-mode="side">Seite</button><button data-mode="iso">Iso</button><button data-mode="projection">Orthogonal</button></div>
+<button id="room-photo-button">Raumfoto</button><input id="room-photo-file" type="file" accept="image/*" hidden><button id="room-photo-clear" hidden>Foto entfernen</button><button id="full" title="Vollbild">⛶</button></nav>
+<div id="render-controls" hidden>
+<label>Darstellung<select id="render-quality"><option value="interactive">Interaktiv</option><option value="studio">Studiorender</option></select></label>
+<label>Bildbreite<select id="render-width"><option value="1024">1024 px</option><option value="2048" selected>2048 px</option><option value="4096">4096 px</option></select></label>
+<label>Format<select id="render-format"><option value="image/png">PNG</option><option value="image/webp">WebP</option></select></label>
+<button id="render-export">Bild speichern</button><small id="render-status" role="status"></small>
+</div>
 <div id="stage">
+<img id="room-photo-layer" alt="Lokales Raumfoto als visuelle Referenz" hidden>
 <svg id="drawing" width="100%" height="100%"></svg><canvas hidden></canvas>
 <div id="empty"><b>Dein Regal beginnt hier</b><br>Bauteil anklicken oder hierher ziehen</div>
+<div id="connection-legend" hidden><span class="legend-long">Lang</span><span class="legend-short">Kurz</span><span class="legend-spacer">Abstandhalter</span><small>Schematisch · kein Bohrplan</small></div><div id="drop-status" role="status" hidden></div>
 <div id="zoom"><span id="scale"></span><button id="minus">−</button><button id="plus">+</button><button id="fit">Einpassen</button></div>
 </div>
 <footer><span id="size"></span><span id="hint">Raster 300 × 385 mm · Alt für freie Position</span></footer>
 </article>
-<aside id="right">
-<h2 id="total"></h2><section id="properties"></section>
-<section id="notes"></section><section id="shopping"><h2>Einkaufsliste</h2><div id="rows"></div>
-<small id="prices"></small>
-<div class="actions"><button id="csv">CSV</button><button id="print">Drucken</button><button id="copy">Kopieren</button></div></section>
-
+<aside id="right" aria-label="Konfiguration">
+<section class="tree-section"><h2>Konfiguration</h2><div id="project-tree"></div><small>Einsätze aus dem Katalog auf Boxen ziehen · Inhalt im Baum verschieben</small></section>
+<section id="properties"></section><section id="notes"></section>
 </aside></main>
 <script type="module" src="/main.js"></script>
 </html>

@@ -1,0 +1,1610 @@
+[
+  {
+    "id": "wh5010",
+    "name": "Verbinderset (1 kurz + 1 lang)",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 5010"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No dimensioned connector or spacer. No hole spacing or rear projection specified.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=50"
+      ],
+      "notes": "One short and one long connector, four screws.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wh6357",
+    "name": "5er-Verbinderset (5 kurz + 5 lang)",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 6357"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No dimensioned connector or spacer. No hole spacing or rear projection specified.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=50"
+      ],
+      "notes": "Five short and five long connectors, 20 screws.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wh6302",
+    "name": "10er-Set Verbinder kurz",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 6302"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No dimensioned connector or spacer. No hole spacing or rear projection specified.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=50"
+      ],
+      "notes": "Ten short connectors, 20 screws.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wh6301",
+    "name": "10er-Set Verbinder lang",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 6301"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No dimensioned connector or spacer. No hole spacing or rear projection specified.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=50"
+      ],
+      "notes": "Ten long connectors, 20 screws.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wh5112",
+    "name": "2er-Set Abstandhalter",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 5112"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No dimensioned connector or spacer. No hole spacing or rear projection specified.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=50"
+      ],
+      "notes": "Two spacers, two long screws, four short screws, four drive-in nuts.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wh5101",
+    "name": "10er-Set Abstandhalter",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 5101"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No dimensioned connector or spacer. No hole spacing or rear projection specified.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=50"
+      ],
+      "notes": "Ten spacers, ten long screws, 20 short screws, 20 drive-in nuts.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8530",
+    "name": "Rollhocker-Set",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8530-29",
+      "WB 8530-49"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "Existing audit conflict remains open. No 2027 dimensioned drawing for this SKU.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [],
+      "notes": "No exact SKU identified in extracted 2023 text.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wh6297",
+    "name": "4er-Set Tente-Rollen Ø 50 mm (Höhe 7 cm)–",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 6297"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=37"
+      ],
+      "notes": "Caster height 70 mm only. Wheel diameter is not outer width.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wh6298",
+    "name": "4er-Set Tente-Rollen Ø 75 mm (Höhe 10 cm)–",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 6298"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=37"
+      ],
+      "notes": "Caster height 100 mm only. Wheel diameter is not outer width.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wh6299",
+    "name": "4er-Set Tente-Rollen Ø 125 mm (Höhe 15,5 cm)–",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 6299"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=37"
+      ],
+      "notes": "Caster height 155 mm only. Wheel diameter is not outer width.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wh5098",
+    "name": "Couchtisch-Set WERKBOX",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 5098",
+      "WH 5097"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=36"
+      ],
+      "notes": "67 × 67 cm plate footprint. No complete height for this kit.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wh6328",
+    "name": "Steckablage WERKBOX",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 6328",
+      "WH 6329"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [],
+      "notes": "No exact SKU identified in extracted 2023 text.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wh6296",
+    "name": "5er-Set Klemmen",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 6296"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [],
+      "notes": "No exact SKU identified in extracted 2023 text.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wh6326",
+    "name": "Kleiderstange kurz 25,5 cm",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 6326"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=48"
+      ],
+      "notes": "25.5 cm length only.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wh6327",
+    "name": "Kleiderstange lang 55,5 cm",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 6327"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=48"
+      ],
+      "notes": "55.5 cm length only.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wh5164",
+    "name": "4er-Set Möbelfüße 20 cm",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 5164"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=34"
+      ],
+      "notes": "20 cm height only.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wh5165",
+    "name": "4er-Set Möbelfüße 40 cm",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 5165"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [],
+      "notes": "No exact SKU identified in extracted 2023 text.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wh6340",
+    "name": "2er-Set Schaniere",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 6340"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [],
+      "notes": "No exact SKU identified in extracted 2023 text.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wh6464",
+    "name": "Katzenbett",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 6464-29",
+      "WH 6464-49"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [],
+      "notes": "No exact SKU identified in extracted 2023 text.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wh5151",
+    "name": "1er Regalboden BÜCHER",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 5151",
+      "WH 5152",
+      "WH 5167"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No BÜCHER-specific board thickness.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [],
+      "notes": "No exact SKU identified in extracted 2023 text.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wh5170",
+    "name": "4er Regalboden BÜCHER",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 5170",
+      "WH 5169",
+      "WH 5168"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No BÜCHER-specific board thickness.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [],
+      "notes": "No exact SKU identified in extracted 2023 text.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wh6358",
+    "name": "Eckregal Deckplatte",
+    "checked": true,
+    "variantSkusChecked": [
+      "WH 6358",
+      "WH 6359"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No labelled axes to resolve corner cover orientation.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [],
+      "notes": "No exact SKU identified in extracted 2023 text.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8563",
+    "name": "3er-Einsatz quer",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8563"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43"
+      ],
+      "notes": "SKU listed without resolution of the audited dimensions.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8564",
+    "name": "4er-Einsatz quer",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8564"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43"
+      ],
+      "notes": "SKU listed without resolution of the audited dimensions.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8560",
+    "name": "3er-Einsatz längs",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8560"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43"
+      ],
+      "notes": "SKU listed without resolution of the audited dimensions.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8565",
+    "name": "Einsatz 2x2",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8565"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "Existing audit conflict remains open. No 2027 dimensioned drawing for this SKU.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [],
+      "notes": "No exact SKU identified in extracted 2023 text.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8552",
+    "name": "Schubladen 1x2 PET",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8552"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "Page 12 identifies WB 8524-99. Different drawer SKU, no measurement transfer.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43"
+      ],
+      "notes": "SKU listed without resolution of the audited dimensions.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8553",
+    "name": "Schubladen 1x3 PET",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8553"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "Page 12 identifies WB 8524-99. Different drawer SKU, no measurement transfer.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43"
+      ],
+      "notes": "SKU listed without resolution of the audited dimensions.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8554",
+    "name": "Schubladen 1x4 PET",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8554"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "Page 12 identifies WB 8524-99. Different drawer SKU, no measurement transfer.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43"
+      ],
+      "notes": "SKU listed without resolution of the audited dimensions.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8572",
+    "name": "Tür MDF",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8572-22",
+      "WB 8572-27",
+      "WB 8572-29",
+      "WB 8572-49",
+      "WB 8572-99"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No door thickness or dimensioned section. Page 6 shows WB 8599-49, a different article.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=42"
+      ],
+      "notes": "SKU listed without resolution of the audited dimensions.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8574",
+    "name": "Tür PET",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8574"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No door thickness or dimensioned section. Page 6 shows WB 8599-49, a different article.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=42"
+      ],
+      "notes": "SKU listed without resolution of the audited dimensions.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8573",
+    "name": "Tür Birke",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8573"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No door thickness or dimensioned section. Page 6 shows WB 8599-49, a different article.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=42"
+      ],
+      "notes": "SKU listed without resolution of the audited dimensions.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8531",
+    "name": "Papierkorb Einsatz",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8531-15",
+      "WB 8531-22",
+      "WB 8531-27",
+      "WB 8531-29",
+      "WB 8531-49"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=42"
+      ],
+      "notes": "SKU listed without resolution of the audited dimensions.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8598",
+    "name": "Sorter 1x5 Trapez",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8598"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=44"
+      ],
+      "notes": "SKU listed without resolution of the audited dimensions.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8558",
+    "name": "WERKBOX 2.1 Schublade 1x3 MDF (A3)",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8558-15",
+      "WB 8558-22",
+      "WB 8558-27",
+      "WB 8558-29",
+      "WB 8558-49"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "Page 12 identifies WB 8524-99. Different drawer SKU, no measurement transfer.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43"
+      ],
+      "notes": "SKU listed without resolution of the audited dimensions.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8577",
+    "name": "WERKBOX 2.1 Tür MDF",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8577-15",
+      "WB 8577-22",
+      "WB 8577-27",
+      "WB 8577-29",
+      "WB 8577-49"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No door thickness or dimensioned section. Page 6 shows WB 8599-49, a different article.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=42"
+      ],
+      "notes": "SKU listed without resolution of the audited dimensions.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8581",
+    "name": "WERKBOX BÜCHER 2er-Einsatz quer",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8581"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=45"
+      ],
+      "notes": "SKU listed without resolution of the audited dimensions.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8586",
+    "name": "WERKBOX BÜCHER 3er-Einsatz quer",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8586"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "Existing audit conflict remains open. No 2027 dimensioned drawing for this SKU.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=45"
+      ],
+      "notes": "SKU listed without resolution of the audited dimensions.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8585",
+    "name": "Gewürzregal-Einsatz",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8585-27",
+      "WB 8585-29",
+      "WB 8585-49"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=45"
+      ],
+      "notes": "SKU listed without resolution of the audited dimensions.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8583",
+    "name": "Lagerbox groß 2er-Pack",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8583-27",
+      "WB 8583-29",
+      "WB 8583-49"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "Page 8 storage baskets WB 8532–8534 are distinct products.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=18"
+      ],
+      "notes": "Item 2 WB 8583-29: 16.5 × 25.5 × 33.5 cm. 2024 and shop give 16 × 24.5 × 33.5 cm per box. Shop stacked pair 30 × 24.5 × 33.5 cm. Width and depth unlabeled. Historical discrepancy unresolved by 2027.",
+      "additionalSources": [
+        "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=24",
+        "https://www.werkhaus.de/shop/stapelbare-lagerbox-holz.html"
+      ]
+    }
+  },
+  {
+    "id": "wb8514",
+    "name": "Lagerkiste",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8514-15",
+      "WB 8514-22",
+      "WB 8514-27",
+      "WB 8514-29",
+      "WB 8514-49"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "Page 8 storage baskets WB 8532–8534 are distinct products.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=17"
+      ],
+      "notes": "Item 3 WB 8514-49: 31.5 × 25.5 × 33.5 cm. Axes unlabeled.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8550",
+    "name": "Stapelbox Knick",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8550-27",
+      "WB 8550-29",
+      "WB 8550-49"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "Page 8 storage baskets WB 8532–8534 are distinct products.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=17"
+      ],
+      "notes": "Item 7 WB 8550-27: 12 × 25.5 × 33.5 cm. Repeated in 2024 item 4. Axes unlabeled.",
+      "additionalSources": [
+        "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=24"
+      ]
+    }
+  },
+  {
+    "id": "son8687",
+    "name": "Sortierturm breit",
+    "checked": true,
+    "variantSkusChecked": [
+      "SON 8687-15",
+      "SON 8687-22",
+      "SON 8687-27",
+      "SON 8687-29",
+      "SON 8687-49"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=45"
+      ],
+      "notes": "SKU listed without resolution of the audited dimensions.",
+      "additionalSources": []
+    }
+  },
+  {
+    "id": "wb8562",
+    "name": "2er-Einsatz quer",
+    "checked": true,
+    "variantSkusChecked": [
+      "WB 8562"
+    ],
+    "catalogUrl": "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf",
+    "pdfPagesSearched": "1–17",
+    "reviewedWerkboxPageUrls": [
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=6",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=7",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=8",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=11",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=12",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=13",
+      "https://www.werkhaus.de/wp-content/uploads/2026/11/Produkt-Katalog_2027.pdf#page=17"
+    ],
+    "evidencePageUrls": [],
+    "skuMatch2027": false,
+    "outer": {
+      "w": null,
+      "h": null,
+      "d": null
+    },
+    "outerScope": "2027 only, millimeters. No replacement for existing values.",
+    "technicalDetails": "No 2027 SKU match. No dimensions transferable from styled photos.",
+    "comparison2023": {
+      "status": "No directly comparable 2027 specification",
+      "evidencePageUrls": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43"
+      ],
+      "notes": "SKU listed without resolution of the audited dimensions.",
+      "additionalSources": []
+    }
+  }
+]

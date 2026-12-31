@@ -1,0 +1,1504 @@
+{
+  "checked": "2026-12-31",
+  "scope": "The 86 previously incomplete catalog products. Outer dimensions and compartment sizes are distinct. See notes for assembled-kit and per-unit scopes. Manufacturer artwork is not stored here.",
+  "products": [
+    {
+      "id": "wb8562",
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/werkbox-modul-einsatz-2er-quer.html",
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "compartment": {
+        "w": 245,
+        "h": 164,
+        "d": 325
+      },
+      "notes": "2er-Einsatz quer. JSON in mm. No outer measurements listed. Fachgröße 16,4 × 24,5 × 32,5 cm (H × B × T).",
+      "sources": [
+        "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/werkbox-modul-einsatz-2er-quer.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8563",
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-3er-quer.html",
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "compartment": {
+        "w": 245,
+        "h": 107,
+        "d": 325
+      },
+      "notes": "3er-Einsatz quer. JSON in mm. No outer measurements listed. Fachgröße 10,7 × 24,5 × 32,5 cm (H × B × T).",
+      "sources": [
+        "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-3er-quer.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8564",
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-4er-quer-3573.html",
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "compartment": {
+        "w": 245,
+        "h": 80,
+        "d": 325
+      },
+      "notes": "4er-Einsatz quer. JSON in mm. No outer measurements listed. Fachgröße 8 × 24,5 × 32,5 cm (H × B × T).",
+      "sources": [
+        "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-4er-quer-3573.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8560",
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-3er-laengs-3576.html",
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "compartment": {
+        "w": 80,
+        "h": 330,
+        "d": 330
+      },
+      "notes": "3er-Einsatz längs. JSON in mm. No outer measurements listed. Maße je Fach 33 × 8 × 33 cm (H × B × T).",
+      "sources": [
+        "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-3er-laengs-3576.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8567",
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-Kreuz-3577.html",
+      "outer": {
+        "w": 255,
+        "h": 340,
+        "d": 335
+      },
+      "compartment": null,
+      "notes": "Kreuz-Einsatz. JSON in mm. Regaleinsatz Außenmaß 34 × 25,5 × 33,5 cm (H × B × T).",
+      "sources": [
+        "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-Kreuz-3577.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8565",
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-2x2-3578.html",
+      "outer": {
+        "w": 279,
+        "h": 364,
+        "d": 350
+      },
+      "compartment": null,
+      "notes": "Einsatz 2x2. JSON in mm. Modul-Außenmaße 36,4 × 27,9 × 35 cm (H × B × T). Unusually large compared with WB 8566. Retained as published, verify fit before use.",
+      "sources": [
+        "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-2x2-3578.html",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=46"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8566",
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-2x3-3579.html",
+      "outer": {
+        "w": 255,
+        "h": 335,
+        "d": 335
+      },
+      "compartment": {
+        "w": 120,
+        "h": 105,
+        "d": 325
+      },
+      "notes": "Einsatz 2x3. JSON in mm. Modul-Außenmaße 33,5 × 25,5 × 33,5 cm (H × B × T). Fachgröße 10,5 × 12 × 32,5 cm (H × B × T).",
+      "sources": [
+        "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-2x3-3579.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8526",
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Schublade-2x3-3589.html",
+      "outer": {
+        "w": 255,
+        "h": 340,
+        "d": 335
+      },
+      "compartment": {
+        "w": 100,
+        "h": 100,
+        "d": 319
+      },
+      "notes": "Schublade 2x3 MDF. JSON in mm. Modul-Außenmaße 34 × 25,5 × 33,5 cm (H × B × T). Each drawer Innenmaß 10 × 10 × 31,9 cm. Axis order unstated for this line. Recorded in the page’s H × B × T order, first two values equal.",
+      "sources": [
+        "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Schublade-2x3-3589.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8556",
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/module/schubladen-2x3-matt.html",
+      "outer": {
+        "w": 255,
+        "h": 340,
+        "d": 335
+      },
+      "compartment": {
+        "w": 100,
+        "h": 100,
+        "d": 319
+      },
+      "notes": "Schublade 2x3 PET. JSON in mm. Modul-Außenmaße 34 × 25,5 × 33,5 cm (H × B × T). Each drawer Innenmaß 10 × 10 × 31,9 cm. Axis order unstated for this line. Recorded in the page’s H × B × T order, first two values equal.",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/module/schubladen-2x3-matt.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8522",
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/module/WerkBox-Modul-Schublade-1x2-3587.html",
+      "outer": {
+        "w": 255,
+        "h": 340,
+        "d": 335
+      },
+      "compartment": {
+        "w": 225,
+        "h": 155,
+        "d": 320
+      },
+      "notes": "Schubladen 1x2 MDF. JSON in mm. Modul-Außenmaße 34 × 25,5 × 33,5 cm (H × B × T). Schublade Innenmaß 15,5 × 22,5 × 32 cm (H × B × T).",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/module/WerkBox-Modul-Schublade-1x2-3587.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8552",
+      "url": null,
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "compartment": null,
+      "notes": "Schubladen 1x2 PET. JSON in mm. PDFs identify the item by SKU without dimensions. No matching shop product page found.",
+      "sources": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+        "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=35"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8523",
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Schublade-1x3-3586.html",
+      "outer": {
+        "w": 255,
+        "h": 340,
+        "d": 335
+      },
+      "compartment": {
+        "w": 225,
+        "h": 100,
+        "d": 320
+      },
+      "notes": "Schubladen 1x3 MDF. JSON in mm. Modul-Außenmaße 34 × 25,5 × 33,5 cm (H × B × T). Schublade Innenmaß 10 × 22,5 × 32 cm (H × B × T).",
+      "sources": [
+        "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Schublade-1x3-3586.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8553",
+      "url": null,
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "compartment": null,
+      "notes": "Schubladen 1x3 PET. JSON in mm. PDFs identify the item by SKU without dimensions. No matching shop product page found.",
+      "sources": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+        "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=35"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8524",
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Schublade-1x4-3585.html",
+      "outer": {
+        "w": 255,
+        "h": 340,
+        "d": 335
+      },
+      "compartment": {
+        "w": 225,
+        "h": 70,
+        "d": 320
+      },
+      "notes": "Schubladen 1x4 MDF. JSON in mm. Modul-Außenmaße 34 × 25,5 × 33,5 cm (H × B × T). Schublade Innenmaß 7 × 22,5 × 32 cm (H × B × T).",
+      "sources": [
+        "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Schublade-1x4-3585.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8554",
+      "url": null,
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "compartment": null,
+      "notes": "Schubladen 1x4 PET. JSON in mm. PDFs identify the item by SKU without dimensions. No matching shop product page found.",
+      "sources": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=43",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+        "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=35"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8572",
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Tuer-MDF.html",
+      "outer": {
+        "w": 255,
+        "h": 335,
+        "d": null
+      },
+      "compartment": null,
+      "notes": "Tür MDF. JSON in mm. Modul-Außenmaße 33,5 × 25,5 cm (H × B). Door face only. No depth or thickness specified.",
+      "sources": [
+        "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Tuer-MDF.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=42"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8574",
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Tuer-PET-3596.html",
+      "outer": {
+        "w": 255,
+        "h": 335,
+        "d": null
+      },
+      "compartment": null,
+      "notes": "Tür PET. JSON in mm. Modul-Außenmaße 33,5 × 25,5 cm (H × B). Door face only. No depth or thickness specified.",
+      "sources": [
+        "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Tuer-PET-3596.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=42"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8573",
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Tuer-Birke-3595.html",
+      "outer": {
+        "w": 255,
+        "h": 335,
+        "d": null
+      },
+      "compartment": null,
+      "notes": "Tür Birke. JSON in mm. Modul-Außenmaße 33,5 × 25,5 cm (H × B). Door face only. No depth or thickness specified.",
+      "sources": [
+        "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Tuer-Birke-3595.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=42"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8570",
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/module/klappe-3er-fach-mdf.html",
+      "outer": {
+        "w": 255,
+        "h": 340,
+        "d": 335
+      },
+      "compartment": null,
+      "notes": "Klappe 3er-Fach MDF. JSON in mm. Maße 34 × 25,5 × 33,5 cm (H × B × T).",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/module/klappe-3er-fach-mdf.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=42"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8540",
+      "url": "https://www.werkhaus.de/shop/neuheiten/rollo-2er-fach-mdf-html.html",
+      "outer": {
+        "w": 255,
+        "h": 340,
+        "d": 335
+      },
+      "compartment": null,
+      "notes": "Rollo 2er-Fach MDF. JSON in mm. Regaleinsatz Maß 34 × 25,5 × 33,5 cm (H × B × T).",
+      "sources": [
+        "https://www.werkhaus.de/shop/neuheiten/rollo-2er-fach-mdf-html.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=42"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8531",
+      "url": "https://www.werkhaus.de/shop/regaleinsatz-papierkorb.html",
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "compartment": null,
+      "notes": "Papierkorb Einsatz. JSON in mm. No outer measurements listed. Shop describes a removable tilting bin. DIN A4 refers to organizer options.",
+      "sources": [
+        "https://www.werkhaus.de/shop/regaleinsatz-papierkorb.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=42"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8598",
+      "url": null,
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "compartment": null,
+      "notes": "Sorter 1x5 Trapez. JSON in mm. PDFs identify the item by SKU without dimensions. No matching shop product page found.",
+      "sources": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=44",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+        "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=37"
+      ],
+      "checked": true
+    },
+    {
+      "id": "son8515",
+      "url": "https://www.werkhaus.de/shop/ordnen/sorter-1x5-3519.html",
+      "outer": {
+        "w": 253,
+        "h": 338,
+        "d": 338
+      },
+      "compartment": {
+        "w": 235,
+        "h": 65,
+        "d": 315
+      },
+      "notes": "Sorter 1x5. JSON in mm. Modul-Außenmaße 33,8 × 25,3 × 33,8 cm (H × B × T). Maße Fächer 6,5 × 23,5 × 31,5 cm (H × B × T).",
+      "sources": [
+        "https://www.werkhaus.de/shop/ordnen/sorter-1x5-3519.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=44"
+      ],
+      "checked": true
+    },
+    {
+      "id": "son8517",
+      "url": "https://www.werkhaus.de/shop/ordnen/Sorter-1x7-3520.html",
+      "outer": {
+        "w": 253,
+        "h": 338,
+        "d": 338
+      },
+      "compartment": null,
+      "notes": "Sorter 1x7. JSON in mm. Regaleinsatz Außenmaße 33,8 × 25,3 × 33,8 cm (H × B × T).",
+      "sources": [
+        "https://www.werkhaus.de/shop/ordnen/Sorter-1x7-3520.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=44"
+      ],
+      "checked": true
+    },
+    {
+      "id": "son8519",
+      "url": "https://www.werkhaus.de/shop/regaleinsatz-ablagefaecher.html",
+      "outer": {
+        "w": 253,
+        "h": 338,
+        "d": 338
+      },
+      "compartment": null,
+      "notes": "Sorter 1x9. JSON in mm. Ablagefächer Außenmaße 33,8 × 25,3 × 33,8 cm (H × B × T).",
+      "sources": [
+        "https://www.werkhaus.de/shop/regaleinsatz-ablagefaecher.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=44"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8558",
+      "url": "https://www.werkhaus.de/shop/neuheiten/-a3-schublade-1x3-mdf-html.html",
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "compartment": null,
+      "notes": "Maße: 34 × 55,5 × 33,5 cm Schublade Innenmaße: 10 × 52,5 × 32 cm Product and drawer interior. Neither triple specifies axis order.",
+      "sources": [
+        "https://www.werkhaus.de/shop/neuheiten/-a3-schublade-1x3-mdf-html.html",
+        "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=35",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+        "https://www.werkhaus.de/shop/images/product_images/original_images/grosse-schubladen-kommode-regalsystem-wb8558.jpg",
+        "https://www.werkhaus.de/shop/images/product_images/original_images/WB_8558-27.jpg"
+      ],
+      "checked": true,
+      "schematicNotes": "Three vertically stacked drawer fronts. No axis labels to distinguish the two similar dimensions 34 and 33.5 cm.",
+      "needsReview": true,
+      "selectable": false
+    },
+    {
+      "id": "wb8559",
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/module/-A3--Einsatz-quer-MDF.html",
+      "outer": {
+        "w": 555,
+        "h": 340,
+        "d": 335
+      },
+      "compartment": null,
+      "notes": "Maße: 34 × 55,5 × 33,5 cm (H × B × T)",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/module/-A3--Einsatz-quer-MDF.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8577",
+      "url": "https://www.werkhaus.de/shop/tuer-holzkiste-regalsystem.html",
+      "outer": {
+        "w": 550,
+        "h": 340,
+        "d": null
+      },
+      "compartment": null,
+      "notes": "Außenmaße Tür: 34 × 55 cm (H × B) Door depth unspecified.",
+      "sources": [
+        "https://www.werkhaus.de/shop/tuer-holzkiste-regalsystem.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+        "https://www.werkhaus.de/shop/images/product_images/original_images/tur-weiss-regal-holzkisten-wb8577.jpg"
+      ],
+      "checked": true,
+      "schematicNotes": "Front view only. No door depth label.",
+      "needsReview": true,
+      "selectable": false
+    },
+    {
+      "id": "wb8568",
+      "url": "https://www.werkhaus.de/shop/regaleinsatz-a3-fach.html",
+      "outer": {
+        "w": 555,
+        "h": 340,
+        "d": 335
+      },
+      "compartment": null,
+      "notes": "Außenmaße: 34 × 55,5 × 33,5 cm (H × B × T)",
+      "sources": [
+        "https://www.werkhaus.de/shop/regaleinsatz-a3-fach.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8581",
+      "url": "https://www.werkhaus.de/shop/regaleinsatz-holzkiste-buecher.html",
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "compartment": {
+        "w": 245,
+        "h": 164,
+        "d": 200
+      },
+      "notes": "Fachgröße: 16,4 × 24,5 × 20 cm (H × B × T) Nur in natur erhältlich Insert, compartment only. Distinct from the colored two-pack.",
+      "sources": [
+        "https://www.werkhaus.de/shop/regaleinsatz-holzkiste-buecher.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+        "https://www.werkhaus.de/shop/images/product_images/original_images/regaleinsatz-buecherregal-unterteiler-regalsystem-werkbox.jpg",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=45"
+      ],
+      "checked": true,
+      "schematicNotes": "One horizontal shelf and two stacked openings. No outer callouts.",
+      "needsReview": true,
+      "selectable": false
+    },
+    {
+      "id": "wb8586",
+      "url": "https://www.werkhaus.de/shop/regaleinsatz-drei-faecher.html",
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": 170
+      },
+      "compartment": {
+        "w": 243,
+        "h": 107,
+        "d": 170
+      },
+      "notes": "Außenmaß Regaleinsatz: 25,5 × 34 × 17 cm Maße Regalfächer: 10,7 × 24,3 × 17 cm (H × B × T) Conflicting outer H/B withheld. Three clear heights total 321 mm, exceeding published H 255 mm. Depth 170 mm stated for both. Do not swap axes or enable selection pending clarification.",
+      "sources": [
+        "https://www.werkhaus.de/shop/regaleinsatz-drei-faecher.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+        "https://www.werkhaus.de/shop/images/product_images/original_images/faecher-unterteiler-regaleinsatz-buecherregale-werkbox.jpg",
+        "https://www.werkhaus.de/shop/images/product_images/original_images/regaleinsatz-drei-faecher-mit-tuer.jpg",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=45"
+      ],
+      "checked": true,
+      "schematicNotes": "Both product views and 2023 printed p. 88 show two horizontal shelves creating three vertically stacked openings. No dimension arrows.",
+      "needsReview": true,
+      "selectable": false
+    },
+    {
+      "id": "wb8541",
+      "url": "https://www.werkhaus.de/shop/sortierbox-holz-faecher.html",
+      "outer": {
+        "w": 240,
+        "h": 340,
+        "d": 170
+      },
+      "compartment": null,
+      "notes": "Maße Sortierbox: ca. 34 × 24 × 17 cm (H × B × T)",
+      "sources": [
+        "https://www.werkhaus.de/shop/sortierbox-holz-faecher.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8581set",
+      "url": "https://www.werkhaus.de/shop/ordnungsboxen-schubladen-holz.html",
+      "outer": {
+        "w": 240,
+        "h": 160,
+        "d": 170
+      },
+      "compartment": null,
+      "notes": "Maße Ordnungsbox: 16 × 24 ×17 cm (H × B × T) One box in the 2er-Set, not the pair. Planner lists WB 8581-xx.",
+      "sources": [
+        "https://www.werkhaus.de/shop/ordnungsboxen-schubladen-holz.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8585",
+      "url": null,
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "compartment": null,
+      "notes": "No shop result for 8585. WB 8585-29 Gewürzregal-Einsatz listed without dimensions.",
+      "sources": [
+        "https://www.werkhaus.de/shop/advanced_search_result.php?keywords=8585",
+        "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=37",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=45"
+      ],
+      "checked": true,
+      "schematicNotes": "2023 printed p. 88 lower left shows the insert installed. No dimension labels.",
+      "needsReview": true,
+      "selectable": false
+    },
+    {
+      "id": "wb8582",
+      "url": "https://www.werkhaus.de/shop/stapelbare-lagerboxen-klein.html",
+      "outer": {
+        "w": 240,
+        "h": 150,
+        "d": 200
+      },
+      "compartment": null,
+      "notes": "Maße Lagerbox: ca. 15 × 24 × 20 cm (H × B × T) One box, approximate. 2024 agrees. 2023 lists 16,5 x 25,5 x 20 cm for the two-pack entry.",
+      "sources": [
+        "https://www.werkhaus.de/shop/stapelbare-lagerboxen-klein.html",
+        "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=24",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=18",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8583",
+      "url": "https://www.werkhaus.de/shop/stapelbare-lagerbox-holz.html",
+      "outer": {
+        "w": null,
+        "h": 160,
+        "d": null
+      },
+      "compartment": null,
+      "notes": "Maße Lagerboxen einzeln: 16 × 24,5 × 33,5 cm Maße Lagerboxen gestapelt: 30 × 24,5 × 33,5 cm Single and stacked sizes lack axis labels. 2024 agrees with single. 2023 lists 16,5 x 25,5 x 33,5 cm.",
+      "sources": [
+        "https://www.werkhaus.de/shop/stapelbare-lagerbox-holz.html",
+        "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=24",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=18",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+        "https://www.werkhaus.de/shop/images/product_images/original_images/grosse-lagerboxen-system-grau-regale.jpg",
+        "https://www.werkhaus.de/shop/images/product_images/original_images/sichtlagerkisten-stapelbare-lagerboxen-zwei-groessen-werkhaus.jpg"
+      ],
+      "checked": true,
+      "schematicNotes": "Photos show two units stacked vertically with aligned footprints. Only the first measurement changes (16 to 30 cm), grounding single-unit H 160 mm. Width and depth remain unassigned. No stack dimension used as unit size.",
+      "needsReview": true,
+      "selectable": false
+    },
+    {
+      "id": "son1069",
+      "url": "https://www.werkhaus.de/shop/briefablagen-set-regale.html",
+      "outer": {
+        "w": 240,
+        "h": 80,
+        "d": 340
+      },
+      "compartment": null,
+      "notes": "Maße Briefablage: ca. 8 × 24 × 34 cm (H × B × T) Approximate per tray in the four-pack. No stack size used.",
+      "sources": [
+        "https://www.werkhaus.de/shop/briefablagen-set-regale.html",
+        "https://www.werkhaus.de/shop/stapelbare-briefablagen.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8513",
+      "url": "https://www.werkhaus.de/shop/sortierbox-aufbewahrung-regal.html",
+      "outer": {
+        "w": 95,
+        "h": 115,
+        "d": 335
+      },
+      "compartment": null,
+      "notes": "Maße Sortierbox: 11,5 x 9,5 x 33,5 cm (H x B x T)",
+      "sources": [
+        "https://www.werkhaus.de/shop/sortierbox-aufbewahrung-regal.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8512",
+      "url": "https://www.werkhaus.de/shop/postkarten-und-tuetchen-sortierbox.html",
+      "outer": {
+        "w": 160,
+        "h": 165,
+        "d": 335
+      },
+      "compartment": null,
+      "notes": "Maße Tütchen/ Postkarten Sortierbox: 16,5 x 16 x 33,5 cm (H x B x T)",
+      "sources": [
+        "https://www.werkhaus.de/shop/postkarten-und-tuetchen-sortierbox.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8514",
+      "url": null,
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "compartment": null,
+      "notes": "No shop result for 8514. 2023 item 3, WB 8514-49 Lagerkiste, 31,5 x 25,5 x 33,5 cm. Axis order unspecified.",
+      "sources": [
+        "https://www.werkhaus.de/shop/advanced_search_result.php?keywords=8514",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=17",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true,
+      "schematicNotes": "2023 printed p. 32 item 3 shows an open crate with handholds. No axis labels for the dimensions on p. 33.",
+      "needsReview": true,
+      "selectable": false
+    },
+    {
+      "id": "wb8589",
+      "url": "https://www.werkhaus.de/shop/aufbewahrungsbox-stapelbar-niedrig.html",
+      "outer": {
+        "w": 255,
+        "h": 90,
+        "d": 335
+      },
+      "compartment": null,
+      "notes": "Maße Aufbewahrungsbox: 9 × 25,5 × 33,5 cm (H × B × T)",
+      "sources": [
+        "https://www.werkhaus.de/shop/aufbewahrungsbox-stapelbar-niedrig.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8590",
+      "url": "https://www.werkhaus.de/shop/aufbewahrungsbox-transparent.html",
+      "outer": {
+        "w": 255,
+        "h": 170,
+        "d": 335
+      },
+      "compartment": null,
+      "notes": "Maße: 17 × 25,5 × 33,5 cm (H × B × T)",
+      "sources": [
+        "https://www.werkhaus.de/shop/aufbewahrungsbox-transparent.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8597",
+      "url": "https://www.werkhaus.de/shop/deckel-fuer-aufbewahrungsboxen.html",
+      "outer": {
+        "w": 255,
+        "h": 3,
+        "d": 335
+      },
+      "compartment": null,
+      "notes": "Maße Deckel: 0,3 × 25,5 × 33,5 cm (H × B × T) Published lid height.",
+      "sources": [
+        "https://www.werkhaus.de/shop/deckel-fuer-aufbewahrungsboxen.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8550",
+      "url": null,
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "compartment": null,
+      "notes": "No shop result for 8550. WB 8550 Stapelbox Knick, 12 x 25,5 x 33,5 cm. 2023 item 7 and 2024 item 4. Axis order unspecified.",
+      "sources": [
+        "https://www.werkhaus.de/shop/advanced_search_result.php?keywords=8550",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=17",
+        "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=24",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true,
+      "schematicNotes": "2023 printed p. 32 item 7 and 2024 printed p. 46 item 4 show a low divided box. No labeled axes.",
+      "needsReview": true,
+      "selectable": false
+    },
+    {
+      "id": "wb8578",
+      "url": "https://www.werkhaus.de/shop/grosse-lagerbox-stapelbar.html",
+      "outer": {
+        "w": 255,
+        "h": 315,
+        "d": 360
+      },
+      "compartment": null,
+      "notes": "Maße Lagerbox: 31,5 × 25,5 × 36 cm ( H × B × T)",
+      "sources": [
+        "https://www.werkhaus.de/shop/grosse-lagerbox-stapelbar.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "son8584",
+      "url": "https://www.werkhaus.de/shop/sortierturm-stifthalter-stapelbar.html",
+      "outer": {
+        "w": 125,
+        "h": 320,
+        "d": 180
+      },
+      "compartment": null,
+      "notes": "Maße Sortierturm:  32 × 12,5 × 18 cm (H × B × T)",
+      "sources": [
+        "https://www.werkhaus.de/shop/sortierturm-stifthalter-stapelbar.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "son8687",
+      "url": null,
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "compartment": null,
+      "notes": "No shop result for 8687. SON 8687-49 Sortierturm breit listed without dimensions.",
+      "sources": [
+        "https://www.werkhaus.de/shop/advanced_search_result.php?keywords=8687",
+        "https://www.werkhaus.de/wp-content/uploads/2024/01/620080_VK-Katalog_2024__web_Verlinkungen.pdf#page=37",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=45"
+      ],
+      "checked": true,
+      "schematicNotes": "2023 printed p. 88 lower right shows freestanding and installed views. No dimension labels.",
+      "needsReview": true,
+      "selectable": false
+    },
+    {
+      "id": "wb8520",
+      "url": "https://www.werkhaus.de/shop/kiste-holz-regaleinsatz.html",
+      "outer": {
+        "w": 255,
+        "h": 340,
+        "d": 335
+      },
+      "compartment": null,
+      "notes": "Außenmaße: 34 × 25,5 × 33,5 cm (H × B × T) Innenmaße: 32 x 30 x 23 cm (H × B × T) Published inside width exceeds outside width. Interior excluded as inconsistent.",
+      "sources": [
+        "https://www.werkhaus.de/shop/kiste-holz-regaleinsatz.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+        "https://www.werkhaus.de/shop/images/product_images/original_images/kiste-regalsystem-werkbox-gelb.jpg"
+      ],
+      "checked": true,
+      "schematicNotes": "Open crate shown without interior dimension labels. Interior conflict unresolved."
+    },
+    {
+      "id": "wb8599",
+      "url": "https://www.werkhaus.de/shop/regalkiste-2-1-fuer-werkbox.html",
+      "outer": {
+        "w": 555,
+        "h": 340,
+        "d": 335
+      },
+      "compartment": null,
+      "notes": "Maße: 34 x 55,5 x 33,5 cm (H x B x T)",
+      "sources": [
+        "https://www.werkhaus.de/shop/regalkiste-2-1-fuer-werkbox.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8613",
+      "url": "https://www.werkhaus.de/shop/regalkiste-halbhoch.html",
+      "outer": {
+        "w": 250,
+        "h": 145,
+        "d": 335
+      },
+      "compartment": null,
+      "notes": "Maße: 14,5 x 25 x 33,5 cm (H x B x T)",
+      "sources": [
+        "https://www.werkhaus.de/shop/regalkiste-halbhoch.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh5010",
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/boxen/werkbox-verbinder-set.html",
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "notes": "1 short and 1 long connector. Shop and 2023 PDF list contents and use only. No measured outer dimensions found.",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/boxen/werkbox-verbinder-set.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=50",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=51",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh6357",
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/verbinderset-5er-holzkisten.html",
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "notes": "5 long and 5 short connectors. Shop and 2023 PDF list contents and use only. No measured outer dimensions found.",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/verbinderset-5er-holzkisten.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=50",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=51",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh6302",
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/10er-verbinderset-kurz.html",
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "notes": "10 short connectors. Shop and 2023 PDF list contents and use only. No measured outer dimensions found.",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/10er-verbinderset-kurz.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=50",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=51",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh6301",
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/10er-verbinderset-lang.html",
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "notes": "10 long connectors. Shop and 2023 PDF list contents and use only. No measured outer dimensions found.",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/10er-verbinderset-lang.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=50",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=51",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh5112",
+      "url": "https://www.werkhaus.de/shop/wohnen/regale/2er-set-abstandshalter.html",
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "notes": "2 spacers. Shop and 2023 PDF list contents and use only. No measured outer dimensions found.",
+      "sources": [
+        "https://www.werkhaus.de/shop/wohnen/regale/2er-set-abstandshalter.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=50",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=51",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh5101",
+      "url": "https://www.werkhaus.de/shop/moebel/regale/10er-set-abstandshalter.html",
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "notes": "10 spacers. Shop and 2023 PDF list contents and use only. No measured outer dimensions found.",
+      "sources": [
+        "https://www.werkhaus.de/shop/moebel/regale/10er-set-abstandshalter.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=50",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=51",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh5109",
+      "url": "https://www.werkhaus.de/shop/wohnen/sockel-html.html",
+      "outer": {
+        "w": 555,
+        "h": 100,
+        "d": 345
+      },
+      "notes": "10 × 55,5 × 34,5 cm (H × B × T). Assembled two-bay plinth.",
+      "sources": [
+        "https://www.werkhaus.de/shop/wohnen/sockel-html.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=37",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh5111",
+      "url": "https://www.werkhaus.de/shop/wohnen/regal-sockel-html.html",
+      "outer": {
+        "w": 855,
+        "h": 100,
+        "d": 345
+      },
+      "notes": "10 × 85,5 × 34,5 cm (H × B × T). Assembled three-bay plinth.",
+      "sources": [
+        "https://www.werkhaus.de/shop/wohnen/regal-sockel-html.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=37",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh6313",
+      "url": "https://www.werkhaus.de/shop/rollboden-rollregale.html",
+      "outer": {
+        "w": 588,
+        "h": 12,
+        "d": 361
+      },
+      "notes": "Shop: 58,8 × 36,1 cm (width × depth), 12 mm plywood. Bare board without optional wheels. 2023 PDF gives 1,2 × 60 × 36 cm. Shop footprint matches 2020 PDF.",
+      "sources": [
+        "https://www.werkhaus.de/shop/rollboden-rollregale.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=37",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=37",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh6314",
+      "url": "https://www.werkhaus.de/shop/rollboden-rollregale.html",
+      "outer": {
+        "w": 885,
+        "h": 12,
+        "d": 361
+      },
+      "notes": "Shop: 88,5 × 36,1 cm (width × depth), 12 mm plywood. Bare board without optional wheels. 2023 PDF gives 1,2 × 90 × 36 cm. Shop footprint matches 2020 PDF. The 2020 height of 8,6 cm conflicts with both 12 mm specifications.",
+      "sources": [
+        "https://www.werkhaus.de/shop/rollboden-rollregale.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=37",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=37",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wb8530",
+      "url": "https://www.werkhaus.de/shop/werkbox-rollhocker-set.html",
+      "outer": {
+        "w": 340,
+        "h": 435,
+        "d": 255
+      },
+      "notes": "43,5 × 34 × 25,5 cm (H × B × T). “Rollhocker-Set” incl. wheels. Shop requires a separate standard box for assembly. Set dimensions as published, not verified for the completed stool.",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-rollhocker-set.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh6297",
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-Set-Tente-Rollen-50.html",
+      "outer": {
+        "w": null,
+        "h": 70,
+        "d": null
+      },
+      "notes": "PDF: Höhe 7 cm per caster. Wheel diameter 50 mm does not establish caster width or depth.",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-Set-Tente-Rollen-50.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=37",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=37",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh6298",
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-Set-Tente-Rollen-75.html",
+      "outer": {
+        "w": null,
+        "h": 100,
+        "d": null
+      },
+      "notes": "PDF: Höhe 10 cm per caster. Wheel diameter 75 mm does not establish caster width or depth.",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-Set-Tente-Rollen-75.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=37",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=37",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh6299",
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-set-tente-rollen-125.html",
+      "outer": {
+        "w": null,
+        "h": 155,
+        "d": null
+      },
+      "notes": "PDF: Höhe 15,5 cm per caster. Wheel diameter 125 mm does not establish caster width or depth.",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/4er-set-tente-rollen-125.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=37",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=37",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh5098",
+      "url": "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=36",
+      "outer": {
+        "w": 670,
+        "h": null,
+        "d": 670
+      },
+      "notes": "67 × 67 cm (width × depth), tabletop and rolling base without boxes or wheels. The 41.2 cm drawing belongs to the smaller BÜCHER model.",
+      "sources": [
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=36",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=39",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh5096",
+      "url": "https://www.werkhaus.de/shop/schreibtisch-set-fichte-grau.html",
+      "outer": {
+        "w": 1200,
+        "h": 808,
+        "d": 560
+      },
+      "notes": "80,8 × 120 × 56 cm (H × B × T). Complete four-box desk WH 5096-Set, matching planner contents. Bare WH 5096 plate is 1.5 cm thick. PDF rounds overall height to 81 cm.",
+      "sources": [
+        "https://www.werkhaus.de/shop/schreibtisch-set-fichte-grau.html",
+        "https://www.werkhaus.de/shop/schreibtisch-set-fichte-weiss.html",
+        "https://www.werkhaus.de/shop/schreibtischplatte-120x56-cm.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=39",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh5160",
+      "url": "https://www.werkhaus.de/shop/eckschreibtisch-werkbox.html",
+      "outer": {
+        "w": 1090,
+        "h": 15,
+        "d": 1090
+      },
+      "notes": "1,5 × 109 × 109 cm (H × B × T). “Maße der Schreibtischplatte”. Excludes installed desk height of 78.5 cm.",
+      "sources": [
+        "https://www.werkhaus.de/shop/eckschreibtisch-werkbox.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=40",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh5147",
+      "url": "https://www.werkhaus.de/shop/wohnen/schreibtisch/schreibtisch-klein.html",
+      "outer": {
+        "w": 1170,
+        "h": 800,
+        "d": 360
+      },
+      "notes": "80 × 117 × 36 cm (H × B × T). Current shop dimensions for the add-on desk in use. Requires two boxes sold separately. PDF gives 78 × 36 × 117 cm. No separate panel size adopted.",
+      "sources": [
+        "https://www.werkhaus.de/shop/wohnen/schreibtisch/schreibtisch-klein.html",
+        "https://www.werkhaus.de/shop/kleiner-schreibtisch-weiss.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=39",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh6328",
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/boxen/werkbox-steckablage.html",
+      "outer": {
+        "w": 300,
+        "h": null,
+        "d": null
+      },
+      "notes": "2020 drawing: 30 cm across, 15 cm visible projection only. White variant WH 6329 lists “27,8 × 30 × 1,5” without units and labels H × B × T. Full installed depth and height unresolved.",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/boxen/werkbox-steckablage.html",
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/boxen/werkbox-steckablage-5292-html.html",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=48",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh5117",
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/werkbox-offene-rueckwand.html",
+      "outer": {
+        "w": 300,
+        "h": 385,
+        "d": 15
+      },
+      "notes": "38,5 × 30 × 1,5 cm (H × B × T). Open rear panel alone.",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/werkbox-offene-rueckwand.html",
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/werkbox-offene-rueckwand-fichte-weiss.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh6330",
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/Hakenleiste.html",
+      "outer": {
+        "w": 50,
+        "h": 255,
+        "d": 63
+      },
+      "notes": "25,5 × 5 × 6,3 cm (H × B × T). Literal manufacturer axes on both finishes. Verify before horizontal placement, as the long axis is labelled height.",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/Hakenleiste.html",
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/hakenleiste-weiss.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh6296",
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/5er-set-klemmen.html",
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "notes": "“12 × 3 (H × B)” lacks a unit. PDF lists clips with screws only.",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/5er-set-klemmen.html",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=48",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh6326",
+      "url": "https://www.werkhaus.de/shop/kleiderstange-garderobe-kurz.html",
+      "outer": {
+        "w": 255,
+        "h": null,
+        "d": null
+      },
+      "notes": "Länge 25,5 cm along horizontal hanging span. No cross-section specified. Shop and 2020 PDF agree despite planner title “2,25 cm”.",
+      "sources": [
+        "https://www.werkhaus.de/shop/kleiderstange-garderobe-kurz.html",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=43",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh6327",
+      "url": "https://www.werkhaus.de/shop/kleiderstange-garderobe-lang.html",
+      "outer": {
+        "w": 555,
+        "h": null,
+        "d": null
+      },
+      "notes": "Länge 55,5 cm along horizontal hanging span. No cross-section specified.",
+      "sources": [
+        "https://www.werkhaus.de/shop/kleiderstange-garderobe-lang.html",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=43",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh5164",
+      "url": "https://www.werkhaus.de/shop/moebelfuesse-schwarz-holz-anschrauben.html",
+      "outer": {
+        "w": null,
+        "h": 200,
+        "d": null
+      },
+      "notes": "“Höhe: 20cm” per leg. No footprint stated.",
+      "sources": [
+        "https://www.werkhaus.de/shop/moebelfuesse-schwarz-holz-anschrauben.html",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=34",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh5165",
+      "url": "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=49",
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "notes": "“4er-Set Möbelfüße 40 cm” is a title only. No independent height or footprint found. Shop height field belongs to WH 5164.",
+      "sources": [
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=49",
+        "https://www.werkhaus.de/shop/moebelfuesse-schwarz-holz-anschrauben.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh5149",
+      "url": "https://www.werkhaus.de/shop/regalsockel-solitaer-grau.html",
+      "outer": {
+        "w": 440,
+        "h": 270,
+        "d": 285
+      },
+      "notes": "27 × 44 × 28,5 cm (H × B × T). Plinth overall. The 15 cm figure is box elevation.",
+      "sources": [
+        "https://www.werkhaus.de/shop/regalsockel-solitaer-grau.html",
+        "https://www.werkhaus.de/shop/neuheiten/solitaer-1er-sockel-fw-html.html",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=35",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh6340",
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/regalzubehoer-scharniere.html",
+      "outer": {
+        "w": 50,
+        "h": 50,
+        "d": null
+      },
+      "notes": "“5 × 5 cm” per hinge, square face taken as width × height. Thickness and folded envelope unspecified.",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/regalzubehoer-scharniere.html",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=38",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh6337",
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/werkbox-wandhalterung.html",
+      "outer": {
+        "w": 870,
+        "h": 12,
+        "d": 100
+      },
+      "notes": "1,2 × 87 × 10 cm (H × B × T). Wall mounting part in published orientation.",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/werkbox-wandhalterung.html",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=33",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh6341",
+      "url": "https://www.werkhaus.de/shop/moebel/kleiderschrank/kleiderbuegel-garderobe.html",
+      "outer": {
+        "w": 400,
+        "h": 195,
+        "d": 5
+      },
+      "notes": "19,5 × 40 × 0,5 cm (H × B × T). Per hanger.",
+      "sources": [
+        "https://www.werkhaus.de/shop/moebel/kleiderschrank/kleiderbuegel-garderobe.html",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=43",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh6464",
+      "url": "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+      "outer": {
+        "w": null,
+        "h": null,
+        "d": null
+      },
+      "notes": "Planner lists WH 6464-29 and -49. Page 2 shows “Katzenbett-Aufsatz” without dimensions. No matching measured product page found. WH 6465 dog bed excluded.",
+      "sources": [
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=2",
+        "https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=37"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh5151",
+      "url": "https://www.werkhaus.de/shop/regalboden-buecherregal-naturholz.html",
+      "outer": {
+        "w": 300,
+        "h": null,
+        "d": 225
+      },
+      "notes": "30 × 22,5 cm (shelf span × depth). No thickness given for BÜCHER boards.",
+      "sources": [
+        "https://www.werkhaus.de/shop/regalboden-buecherregal-naturholz.html",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=41",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh5170",
+      "url": "https://www.werkhaus.de/shop/regalboden-buecherregal-naturholz.html",
+      "outer": {
+        "w": 1200,
+        "h": null,
+        "d": 225
+      },
+      "notes": "120 × 22,5 cm (shelf span × depth). No thickness given for BÜCHER boards.",
+      "sources": [
+        "https://www.werkhaus.de/shop/regalboden-buecherregal-naturholz.html",
+        "https://www.werkhaus.de/shop/media/PDF/WERKHAUS_VK_Katalog_2020.pdf#page=41",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh6309",
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/werkbox-ecke-deckplatte.html",
+      "outer": {
+        "w": 360,
+        "h": 15,
+        "d": 360
+      },
+      "notes": "1,5 × 36 × 36 cm (H × B × T). ECKE cover plate.",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/werkbox-ecke-deckplatte.html",
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/werkbox-ecke-deckplatte-fichte-weiss.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh5145",
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/konvex-deckplatte-fg.html",
+      "outer": {
+        "w": 300,
+        "h": 15,
+        "d": 360
+      },
+      "notes": "1,5 × 30 × 36 cm (H × B × T). KONVEX cover plate.",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/konvex-deckplatte-fg.html",
+        "https://www.werkhaus.de/shop/deckplatte-konvex-weiss.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    },
+    {
+      "id": "wh6358",
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/eckregal-deckplatte.html",
+      "outer": {
+        "w": 660,
+        "h": null,
+        "d": null
+      },
+      "notes": "Shop prints “40 x 66 x 2cm (H × B × T)”. Width explicit. Height and depth suspect for a horizontal cover plate. No corroboration for swapping them, so both withheld.",
+      "sources": [
+        "https://www.werkhaus.de/shop/werkbox-regalsystem/werkbox-zubehoer/eckregal-deckplatte.html",
+        "https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf#page=4"
+      ],
+      "checked": true
+    }
+  ]
+}

@@ -12,7 +12,7 @@ This is a planning aid. Check dimensions, prices, compatibility, loads and ancho
 
 ## Run locally
 
-Use Node.js 20.19+ or 22.12+ and a modern WebGL 2 browser.
+Use Node.js 20.19+ or 22.12+ and a modern browser. Only the 3D preview requires WebGL 2.
 
 ```sh
 npm install
@@ -36,7 +36,39 @@ The first toolbar button hides or restores both sidebars. Escape restores them t
 - [Printable planner](https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf) pages 1–3 supply grid, examples, insert families and connection directions. Page 4 supplies 172 priced rows and color suffixes. The web reader exposed text from all pages. The original illustrations still need visual verification. No manufacturer PDF, logos or photographs are bundled.
 - [Official shop](https://www.werkhaus.de/shop/werkbox-regalsystem/) product links in `catalog.json` supply dimensions and connection counts. The older catalog linked under `supplement` supplements 1.2 and stool dimensions. The [2023 catalog, p. 50](https://www.werkhaus.de/wp-content/uploads/2023/01/WERKHAUS_Katalog_2023.pdf#page=50) specifies wall anchoring from two stacked compartments. The app flags boxes above other boxes and cannot determine safe mounting.
 - Width, height and maximum depth are w, h and d in mm. Price is integer EUR cents. Null means unknown. Product-level URLs can point to a representative finish. Missing links fall back to the category. Check article numbers, especially WH 5152 which appears twice in the PDF. Product IDs distinguish these entries. The catalog covers the printable list, not the entire online range.
-- Box contacts count once per matching full face. Side uses long connectors unless sideType specifies short. Top gives short connectors or spacers against a covering shelf. See [standard box](https://www.werkhaus.de/shop/wohnen/regalsystem-werkbox.html) and [shelves](https://www.werkhaus.de/shop/wohnen/regalsystem-regalboden.html). Partial or ambiguous contacts require review. The planner buys WH 5010 mixed pairs and WH 5112 spacer pairs, without optimizing bundles or subtracting manually added packs. The single base is sold in pairs and each placed base currently orders a pack.
-- The front elevation uses rectangular envelopes. Corner, sloping and special shapes use their bounding dimensions. Panels, colors, hardware details and insert layouts are schematic. Insert compatibility uses family-level guidance. Unknown sizes, casters and other loose accessories are list-only and excluded from overall dimensions. Support checks only detect missing contact.
+- Box contacts use the shared rear connection plan, including supported subdivisions along larger faces. Side uses long connectors unless sideType specifies short. Top gives short connectors or spacers against a covering shelf. See [standard box](https://www.werkhaus.de/shop/wohnen/regalsystem-werkbox.html) and [shelves](https://www.werkhaus.de/shop/wohnen/regalsystem-regalboden.html). Partial or ambiguous contacts require review. The planner buys WH 5010 mixed pairs and WH 5112 spacer pairs, without optimizing bundles or subtracting manually added packs. The single base is sold in pairs and each placed base currently orders a pack.
+- Front elevation, thumbnails and 3D share panel descriptions, including supported corner profiles, open bins, transparent windows, grips, joinery tabs and rectangular rubber loops. Panels, colors, hardware details and insert layouts are schematic. Insert compatibility uses family-level guidance. Unknown sizes, casters and other loose accessories are list-only and excluded from overall dimensions. Support checks only detect missing contact.
 - Prices default to historical PDF values. Optional `npm run prices` requests known public product URLs sequentially without authentication. Only matching SKU and unambiguous EUR Product/Offer JSON-LD values update `offers.json`. Check dates in the list. No automatic refresh, stock guarantee or cart integration. Copy the list or use CSV and open shop links manually.
 - Before public distribution, review rights to reuse compiled product data. The notice above does not grant permission.
+
+## Local project files
+
+Use **Projekt laden** to open a JSON file and **Projekt speichern** to download the current layout as JSON. Choose the filename and destination in the browser's download dialog or settings. Loaded files keep their readable project name when saved; older room files use their embedded project name instead of an opaque ID. The layout is exported, together with any acknowledged planning warnings. Legacy module arrays and files from the former room-project panel can both be opened.
+
+The current layout also autosaves in this browser. The active plan from the former project panel is recovered when switching to this version. Browser storage depends on origin and browser profile and is not a backup.
+
+Keep private files in `local/` (for example `local/projects/`) or outside the repository. The entire `local/` folder is ignored by Git.
+
+## Catalog completeness
+
+The parts palette and insert/door selectors offer only products with complete integer outer dimensions (W × H × D) and a schematic illustration. Compartment measurements alone are insufficient. Existing incomplete items in imported plans remain selected as legacy entries and stay in the shopping list and JSON/CSV exports; they are not silently removed. Doors occupy a separate slot from inserts. Adding a cross insert preserves an existing compatible door, including doors stored in the insert slot by older plans. Incompatible combinations are rejected. Automatically calculated connectors remain purchasable even though their dimensions and illustrations are incomplete.
+
+Run `npm run audit:catalog` to regenerate [the product-by-product completeness inventory](catalog-audit.md) without contacting the shop. [Verified insert evidence](catalog-evidence.md) records the source pages, the distinction between outer and compartment dimensions, and door compatibility. The WB 8579 diagram shows an open shelf insert, including when its name contains the word “Tür”. Manufacturer artwork is not bundled.
+
+## Configuration tree and rendering
+
+The catalog is on the left and the configuration tree on the right. Drag compatible inserts, doors and storage bins onto a box in the tree or editor. Contents move with their host. Storage capacity uses documented manufacturer combinations; unknown clearance remains unsupported. See [storage evidence](storage-evidence.json).
+
+The 3D preview offers interactive and studio quality, front/rear/isometric cameras, clickable doors and local PNG/WebP export. The **Verbinder** control shows the automatically planned rear straps and screws in the scene and exported images. Their positions are schematic rather than drilling instructions. The same connection records supply purchasing counts and the 2D rear plan.
+
+A local room photograph can be used as a background in both views and exported 3D images. It stays in the current browser session and is not embedded in project JSON. This is an uncalibrated visual reference.
+
+Rendering uses on-demand Three.js, cached geometry and materials, procedural spruce/MDF surfaces and a locally hosted CC0 studio environment. See [asset provenance](assets/README.md). Studio mode improves raster lighting and shadows; it does not use a path tracer. The 2D editor remains available without WebGL.
+
+[Research results](catalog-research.md) cover the 86 initially incomplete products. [Drawing review](catalog-drawings.md) records illustration coverage and limitations. Run `npm run audit:drawings` to create the local visual review sheet in the Git-ignored `local/review/` directory. Manufacturer photographs and catalog extracts are reference material only and are not bundled.
+
+## Reviewing planning warnings
+
+Each warning lists the affected instances with article numbers and shop links. Select an instance to highlight it in the tree and center positioned furniture in the 2D editor. Loose articles are unpositioned top-level shopping-list entries; their warning lists each actual item, rather than a generic category.
+
+Use the checkbox to mark a warning as reviewed and accepted, or clear it to reopen the check. Acknowledgements persist in browser storage and project JSON. Projects with acknowledgements use the versioned `werkbox-project` envelope; legacy arrays remain supported. Editing the configuration invalidates acknowledgements. Accepting a warning never invents missing connector counts or changes purchasing calculations.

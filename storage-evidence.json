@@ -1,0 +1,129 @@
+{
+  "units": "mm",
+  "host": "wh5008",
+  "internal": {
+    "w": 255,
+    "h": 340,
+    "d": 335
+  },
+  "sources": [
+    "https://www.werkhaus.de/shop/holzkiste-werkbox-natur.html",
+    "https://www.werkhaus.de/shop/images/product_images/original_images/Werkbox_Keyfactbilder45.png",
+    "https://www.werkhaus.de/shop/info/werkbox-system.html"
+  ],
+  "scope": "Regular upright open undivided bay. Documented fits, no explicit manufacturer maxima or inferred nesting offsets.",
+  "unitsById": {
+    "wb8590": {
+      "outer": {
+        "w": 255,
+        "h": 170,
+        "d": 335
+      },
+      "stackable": true,
+      "documentedStackCount": 2,
+      "manufacturerMaximum": null,
+      "evidence": "photo",
+      "url": "https://www.werkhaus.de/shop/aufbewahrungsbox-transparent.html"
+    },
+    "wb8513": {
+      "outer": {
+        "w": 95,
+        "h": 115,
+        "d": 335
+      },
+      "stackable": true,
+      "documentedStackCount": 3,
+      "manufacturerMaximum": null,
+      "evidence": "text and photo",
+      "url": "https://www.werkhaus.de/shop/sortierbox-aufbewahrung-regal.html"
+    },
+    "wb8512": {
+      "outer": {
+        "w": 160,
+        "h": 165,
+        "d": 335
+      },
+      "stackable": true,
+      "documentedStackCount": 2,
+      "manufacturerMaximum": null,
+      "evidence": "text and photo",
+      "url": "https://www.werkhaus.de/shop/postkarten-und-tuetchen-sortierbox.html"
+    },
+    "wb8589": {
+      "outer": {
+        "w": 255,
+        "h": 90,
+        "d": 335
+      },
+      "stackable": true,
+      "documentedStackCount": 4,
+      "manufacturerMaximum": null,
+      "evidence": "text and photo",
+      "url": "https://www.werkhaus.de/shop/aufbewahrungsbox-stapelbar-niedrig.html"
+    }
+  },
+  "illustratedLayouts": [
+    {
+      "wb8590": 2
+    },
+    {
+      "wb8513": 3,
+      "wb8512": 2
+    },
+    {
+      "wb8589": 4
+    },
+    {
+      "wb8590": 1,
+      "wb8589": 2
+    }
+  ],
+  "layoutPhotos": [
+    "https://www.werkhaus.de/shop/images/product_images/original_images/regaleinsaetze-haushalt-aufbewahrung-werkhaus.jpg",
+    "https://www.werkhaus.de/shop/images/product_images/original_images/WB_8590__M4.jpg"
+  ],
+  "shelfChecks": {
+    "wb8562": {
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/werkbox-modul-einsatz-2er-quer.html",
+      "depth": 325,
+      "depthType": "cell",
+      "fullyContainsEither": false
+    },
+    "wb8563": {
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-3er-quer.html",
+      "depth": 325,
+      "depthType": "cell",
+      "fullyContainsEither": false
+    },
+    "wb8566": {
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-2x3-3579.html",
+      "depth": 325,
+      "depthType": "cell",
+      "fullyContainsEither": false
+    },
+    "wb8564": {
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-4er-quer-3573.html",
+      "depth": 325,
+      "depthType": "cell",
+      "fullyContainsEither": false
+    },
+    "wb8560": {
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-3er-laengs-3576.html",
+      "depth": 330,
+      "depthType": "cell",
+      "fullyContainsEither": false
+    },
+    "wb8579": {
+      "url": "https://www.werkhaus.de/shop/werkbox-regalsystem/module/einsatz-regaltuer.html",
+      "depth": 310,
+      "depthType": "outer",
+      "fullyContainsEither": false
+    },
+    "wb8567": {
+      "url": "https://www.werkhaus.de/shop/ordnen/ablagesystem/WerkBox-Module-525/WerkBox-Modul-Einsatz-Kreuz-3577.html",
+      "depth": null,
+      "depthType": null,
+      "fullyContainsEither": null
+    }
+  }
+}
