@@ -16,9 +16,13 @@ export function joineryPanels(p){
       add(x-1.5,edge,z-D/2,3,border,D,'rubber','#191b18','z')
   }
   if(p.category==='box')for(const right of [false,true]){
-    // Top/bottom tongues are horizontal; the rear panel tongues are vertical.
-    for(const y of [14.5,h-15.5])sideLoop(right,y,Math.round(d*.80),14,34)
-    for(const y of [Math.round(h*.32),Math.round(h*.68)])sideLoop(right,y,18,50,14)
+    // Each panel edge uses two identical tongues and rubber loops. The top
+    // and bottom tongues use the rear tongue proportions rotated by 90 degrees.
+    const tongueLength=50,tongueThickness=14,positions=[.32,.68]
+    for(const y of [14.5,h-15.5])for(const fraction of positions)
+      sideLoop(right,y,Math.round(d*fraction),tongueThickness,tongueLength)
+    for(const fraction of positions)
+      sideLoop(right,Math.round(h*fraction),18,tongueLength,tongueThickness)
   }
   return parts
 }

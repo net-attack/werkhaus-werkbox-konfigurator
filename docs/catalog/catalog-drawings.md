@@ -133,3 +133,5 @@ Catalog photographs and the 2027 PDF reference images are held outside the repos
 - Special box families and covers: distinct sloping profiles or footprints instead of rectangular solid proxies.
 - Standard boxes: separated panel edges, grain-oriented spruce, layered bare edges, handle slots and rectangular rubber loops around projecting tongues. Their shapes and sizes remain illustrative.
 - Rear connectors: automatic topology and purchasing counts with wood straps, spacer openings and screw heads visible in 3D and image export. Graphic dimensions are not drill coordinates.
+
+Box edge joinery uses two rear tongues and two matching rotated tongues at each top/bottom edge, with schematic black rubber loops. The shared 50 × 14 mm visual envelope is a photo-based approximation, not a manufacturer dimension or a purchasing quantity.
