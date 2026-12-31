@@ -1,3 +1,4 @@
+import {shoppingPrint} from './ui/shopping-print.js'
 import {previewFailure} from './rendering/preview-errors.js'
 import {transitionNavigation} from './ui/navigation.js'
 import {createDecorationEditor} from './ui/decoration-editor.js'
@@ -289,14 +290,15 @@ function render(){
   $('rows').innerHTML=shoppingReport.rows.map(({item,count,automatic},i)=>{
     const p=product(item),v=variant(item)
     return `<div class="row"><a href="${v.url||p.url||catalog.shop}" target="_blank" rel="noopener">${p.name} ↗</a>
-    <br><small>${v.color||'–'} · ${v.sku} · ${v.checked||'PDF 2024'}${automatic?' · automatisch':''}</small>
+    <br><small>${v.color||'–'} · ${v.sku} · ${v.checked?'Shop geprüft '+v.checked:`<a href="${catalog.source}" target="_blank" rel="noopener">Hersteller-PDF</a>`}${automatic?' · automatisch':''}</small>
     <div class="line"><span>${count} × ${money(v.price)}</span><b>${money(count*v.price)}</b>
     ${items.includes(item)?`<button data-row="${i}" title="Auswählen">⌖</button>`:''}</div></div>`
   }).join('')||'<small>Noch keine Artikel</small>'
   for(const part of shoppingReport.customParts)$('rows').insertAdjacentHTML('beforeend',`<div class="row"><b>Sitzpolster nach Maß</b><br><small>${dimensions(part)} · Sitzhöhe ${part.seatHeight} mm · kein Katalogartikel</small><br>Preis offen, separat beschaffen</div>`)
-  $('total').innerHTML='<div>Gesamtpreis *<small>PDF 2024 / Shopstand je Artikel</small></div><span>'+money(shoppingReport.total)+'</span>'+(shoppingReport.customParts.length?'<small>Zuzüglich Sitzpolster · Preis offen</small>':'')
+  $('total').innerHTML='<div>Gesamtpreis *<small>Hersteller-PDF / Shopstand je Artikel</small></div><span>'+money(shoppingReport.total)+'</span>'+(shoppingReport.customParts.length?'<small>Zuzüglich Sitzpolster · Preis offen</small>':'')
   if(groups.length>1)$('total').querySelector('small')?.append(' · '+groups.length+' Möbelgruppen')
-  $('prices').textContent='* Preise je Artikel datiert. Im Shop prüfen.'
+  $('prices').innerHTML=`* PDF-Preisquelle: <a href="${catalog.source}" target="_blank" rel="noopener">${catalog.source}</a> · Seite 4. Shoppreise mit Prüfdatum je Artikel. Vor Bestellung prüfen.`
+  renderShoppingPrint()
   const {long,short,spacer}=report.need
   $('notes').innerHTML=`<h2>Verbindungen${groups.length>1?' · aktive Gruppe':''}</h2>Lang ${long} · Kurz ${short} · Abstandhalter ${spacer}
     ${report.warnings.length?`<p><small>${report.warnings.length-activeReviewed} offen · ${activeReviewed} geprüft. Hinweise einzeln vor Ort bzw. anhand der Anleitung prüfen. Änderungen am Projekt setzen die Bestätigungen zurück.</small></p>`:''}
@@ -745,7 +747,7 @@ $('file').onchange=async e=>{
 function list(){
   return shoppingReport.rows.map(({item,count})=>{
     const v=variant(item),p=product(item)
-    return [p.name,v.color||'–',v.sku,count,money(v.price),money(v.price*count),v.checked||'PDF 2024',v.url||p.url||catalog.shop]
+    return [p.name,v.color||'–',v.sku,count,money(v.price),money(v.price*count),v.checked||catalog.source,v.url||p.url||catalog.shop]
   }).concat(shoppingReport.customParts.map(part=>['Sitzpolster nach Maß · '+dimensions(part),'Beige','Sonderteil',1,'Preis offen','Preis offen','nicht im Katalogpreis enthalten','']))
 }
 $('csv').onclick=()=>{
@@ -757,7 +759,11 @@ $('copy').onclick=async()=>{
   try{await navigator.clipboard.writeText(data);$('copy').textContent='Kopiert';setTimeout(()=>$('copy').textContent='Kopieren',1800)}
   catch{prompt('Einkaufsliste kopieren',data)}
 }
-$('print').onclick=()=>window.print()
+function renderShoppingPrint(){
+  $('shopping-print').innerHTML=shoppingPrint({name:projectFilename.replace(/\.(json|werkprojekt|werkraum)$/i,''),rows:list(),total:money(shoppingReport.total),source:catalog.source})
+}
+window.addEventListener('beforeprint',renderShoppingPrint)
+$('print').onclick=()=>{renderShoppingPrint();window.print()}
 
 
 $('room-photo-button').onclick=()=>$('room-photo-file').click()

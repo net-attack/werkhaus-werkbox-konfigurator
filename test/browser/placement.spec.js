@@ -52,3 +52,25 @@ test('a missing lazy-loaded renderer prompts a reload instead of blaming WebGL',
   await expect(page.locator('#drawing')).toBeVisible()
   await expect(page.locator('#solid')).toBeEnabled()
 })
+
+test('shopping print is visible independently of collapsed sidebars and cites the PDF URL',async({page},testInfo)=>{
+  await page.goto('/')
+  await page.locator('#sample').click()
+  const source='https://www.werkhaus.de/werkbox-regalkonfigurator-ausdrucken.pdf'
+  await expect(page.locator('#prices a')).toHaveAttribute('href',source)
+  await expect(page.locator('#total')).not.toContainText('2024')
+  // Native Ctrl+P also works when the shopping disclosure and sidebars are closed.
+  await page.locator('#panels').click()
+  await page.emulateMedia({media:'print'})
+  const sheet=page.locator('#shopping-print')
+  await expect(sheet).toBeVisible()
+  await expect(page.locator('body>main')).toBeHidden()
+  await expect(sheet.locator('tbody')).toContainText('WERKBOX')
+  await expect(sheet.locator('tfoot')).toContainText('€')
+  await expect(sheet).toContainText(source)
+  const pdf=await page.pdf({path:testInfo.outputPath('shopping-list.pdf'),preferCSSPageSize:true})
+  expect(pdf.length).toBeGreaterThan(5000)
+  await page.emulateMedia({media:'screen'})
+  await expect(sheet).toBeHidden()
+  await expect(page.locator('body>main')).toBeVisible()
+})

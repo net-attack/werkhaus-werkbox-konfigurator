@@ -49,7 +49,6 @@ footer{border-top:1px solid var(--line);justify-content:space-between;flex-wrap:
 .actions{margin-top:14px}
 #notes p{padding:9px;background:#fff2da;color:#814614;border-radius:5px}
 [hidden]{display:none!important}
-@media print{header,#left,article,#properties,.actions,button{display:none!important}main,aside,body{display:block;height:auto;overflow:visible;min-width:0}.row{break-inside:avoid}}
 :root{--green:#216348;--line:#e6e9e5;color:#192721;font-family:Inter,"Segoe UI",system-ui,sans-serif}
 body{background:#eef1ec}
 header{height:64px;background:#fff;color:inherit;border-bottom:1px solid var(--line)}
@@ -88,7 +87,6 @@ input,select{border-radius:9px;padding:8px;font-size:12px}
 #zoom{border-radius:12px}
 #scale{font-size:11px;margin:0 4px}
 #hint{font-size:11px}
-@media print{#total{position:static}main.focus #right{display:block}}
 article{overflow:hidden}
 .tile{background:white}
 #edit,#views{display:flex;gap:5px}
@@ -147,14 +145,6 @@ article{overflow:hidden}
   #connection-legend{bottom:65px;max-width:90%}
   nav{gap:5px}nav button{font-size:11px}
   #render-controls{gap:5px}#render-controls label{font-size:11px}
-}
-@media print{
-  #left{display:block;overflow:visible;height:auto}#right{display:none!important}
-  #left>section,#left #library{display:none!important}
-  #shopping-panel{display:block;max-height:none;overflow:visible}
-  #shopping-panel>summary{display:none}
-  #shopping-panel:not([open])>section{display:block}
-  main.focus #left{display:block!important}
 }
 
 .connection-review{display:block;margin:10px 0;padding:8px;border:1px solid #d6ba87;border-radius:6px;background:#fff8e9;cursor:pointer}
@@ -263,3 +253,22 @@ body[data-workflow=decoration] #room-group-fields,body[data-workflow=decoration]
 @media(max-width:1000px){body.room-planning #stage{min-height:70dvh}#room-floor-panel svg{height:210px}#workspace-tools>div{left:auto;right:0}}
 
 #room-planner #room-3d-panel{position:absolute;inset:0;border:0;border-radius:0}
+
+#prices{display:block;overflow-wrap:anywhere}
+#shopping-print{display:none}
+@media print{
+  @page{size:A4 portrait;margin:12mm}
+  html,body{height:auto;min-width:0;overflow:visible;background:#fff;color:#000}
+  body>header,body>main{display:none!important}
+  #shopping-print{display:block!important;margin:0;padding:0;border:0;font:10pt/1.35 Arial,sans-serif;color:#000;background:#fff}
+  #shopping-print h1{font-size:17pt;margin:0 0 8mm}
+  #shopping-print p{margin:4mm 0;overflow-wrap:anywhere}
+  #shopping-print table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:8pt}
+  #shopping-print th,#shopping-print td{border:1px solid #999;padding:2mm;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+  #shopping-print th:first-child{width:24%}
+  #shopping-print th:nth-child(4){width:8%}
+  #shopping-print thead{display:table-header-group}
+  #shopping-print tfoot{display:table-row-group;font-weight:bold}
+  #shopping-print tr{break-inside:avoid}
+  #shopping-print a{color:#000;text-decoration:underline}
+}
